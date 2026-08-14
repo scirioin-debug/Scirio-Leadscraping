@@ -1,0 +1,535 @@
+=== SciRio Lead Generation Tool ===
+
+[Run Brief] Tracks: T1, T2, T3, T4, T5, T6, T7, T8 | Geo: India | Quota: 100
+            Employee-count cap: <= 200
+            Budget: $2 (~133 URLs analyzed, at ~$0.015/URL)
+            Notes: Volume-focused run ($2, ~133 URLs analyzed) — stage focus dropped to draw from the full query bank (not just startup-worded queries) for maximum fresh-lead count, still filtered to 0-200 employees. Master-list dedup means already-known companies are skipped before spending budget on them.
+
+[Master list] Loaded 461 known company domains from 7 prior-run CSV(s) (849 rows) — new leads will be checked against this.
+
+Running 197 search queries...
+
+  [1/197] biopharma startup India funded 2025 ... 3 results
+  [2/197] biopharma startup India funded 2024 ... 5 results
+  [3/197] biopharma startup India funded 2023 ... 5 results
+  [4/197] biopharma startup India 2025 ... 4 results
+  [5/197] biopharma startup India 2024 ... 4 results
+  [6/197] biopharma startup India 2023 ... 4 results
+  [7/197] pharma company India research 2025 ... 8 results
+  [8/197] pharma company India research 2024 ... 8 results
+  [9/197] pharma company India research 2023 ... 7 results
+  [10/197] vaccine manufacturer India research ... 7 results
+  [11/197] biosimilar company India R&D ... 7 results
+  [12/197] rare disease orphan drug company India ... 9 results
+  [13/197] cell gene therapy company India ... 8 results
+  [14/197] Indian pharmaceutical R&D company ... 9 results
+  [15/197] diagnostics company India genomics sequencing ... 8 results
+  [16/197] genomics startup India next generation sequencing ... 7 results
+  [17/197] medical devices company India research ... 9 results
+  [18/197] medtech startup India venture capital ... 8 results
+  [19/197] CRISPR gene editing startup India ... 7 results
+  [20/197] regenerative medicine bioprinting India ... 8 results
+  [21/197] point of care diagnostics India startup ... 6 results
+  [22/197] digital health startup India AI diagnostics ... 5 results
+  [23/197] AI healthcare startup India funded ... 6 results
+  [24/197] telemedicine company India research ... 8 results
+  [25/197] patient platform India health data startup ... 7 results
+  [26/197] predictive analytics healthcare India startup ... 6 results
+  [27/197] health tech startup India raised 2025 ... 4 results
+  [28/197] health tech startup India raised 2024 ... 5 results
+  [29/197] health tech startup India raised 2023 ... 5 results
+  [30/197] CDMO contract development manufacturing India biopharmaceutical ... 7 results
+  [31/197] pharma CDMO India biologics API manufacturing ... 8 results
+  [32/197] biologics CDMO India contract manufacturing ... 8 results
+  [33/197] contract manufacturing organization India lifesciences ... 8 results
+  [34/197] clinical research organisation India CRO ... 8 results
+  [35/197] CRO India genomics next generation sequencing ... 9 results
+  [36/197] bioanalytical CRO India pharma ... 8 results
+  [37/197] preclinical CRO India drug discovery ... 8 results
+  [38/197] clinical trial management organisation India ... 9 results
+  [39/197] bioinformatics service provider India ... 7 results
+  [40/197] biotech reagent supplier India lab products ... 7 results
+  [41/197] laboratory equipment supplier India life sciences ... 9 results
+  [42/197] regulatory affairs company India pharma ... 7 results
+  [43/197] pharmacovigilance services India ... 8 results
+  [44/197] scientific consulting firm India pharma biotech ... 9 results
+  [45/197] agricultural biotech startup India funded ... 5 results
+  [46/197] industrial biotech India fermentation enzyme ... 7 results
+  [47/197] synthetic biology startup India ... 7 results
+  [48/197] environmental biotech company India sustainability ... 7 results
+  [49/197] agritech biotech India research company ... 6 results
+  [50/197] biotech company India expansion 2025 ... 8 results
+  [51/197] biotech company India expansion 2024 ... 7 results
+  [52/197] biotech company India expansion 2023 ... 7 results
+  [53/197] healthcare company India research 2025 ... 8 results
+  [54/197] healthcare company India research 2024 ... 8 results
+  [55/197] healthcare company India research 2023 ... 8 results
+  [56/197] hospital group India clinical research department ... 8 results
+  [57/197] integrative medicine company India research ... 7 results
+  [58/197] nutrition wellness startup India research ... 2 results
+  [59/197] medical tourism India hospital research ... 7 results
+  [60/197] occupational health company India research ... 9 results
+  [61/197] research institute India biosciences ... 8 results
+  [62/197] CSIR funded research organisation India ... 8 results
+  [63/197] ICMR funded research organisation India ... 8 results
+  [64/197] DBT funded biotech India ... 6 results
+  [65/197] DST funded science institute India biology ... 7 results
+  [66/197] BIRAC funded companies 2024 ... 3 results
+  [67/197] BIRAC funded companies 2023 ... 3 results
+  [68/197] IIT IISc research commercialisation biotech ... 5 results
+  [69/197] university biotech lab India spinoff ... 5 results
+  [70/197] India science technology park biosciences ... 6 results
+  [71/197] technology transfer office India life sciences ... 5 results
+  [72/197] bioincubator India startup programme ... 6 results
+  [73/197] science foundation India biosciences grant ... 8 results
+  [74/197] public health NGO India research ... 8 results
+  [75/197] environmental research organisation India biosciences ... 8 results
+  [76/197] venture capital fund India biotech life sciences portfolio ... 8 results
+  [77/197] science park India biosciences hub ... 7 results
+  [78/197] biotech cluster India Hyderabad Bangalore Pune ... 5 results
+  [79/197] life sciences startup India raised funding 2025 ... 5 results
+  [80/197] life sciences startup India raised funding 2024 ... 4 results
+  [81/197] life sciences startup India raised funding 2023 ... 4 results
+  [82/197] biotech startup India funded 2025 ... 4 results
+  [83/197] biotech startup India funded 2024 ... 5 results
+  [84/197] biotech startup India funded 2023 ... 6 results
+  [85/197] bioinformatics startup India seed funding ... 7 results
+  [86/197] site:biospectrumindia.com company profile biotech pharma India ...   [search] Failed "site:biospectrumindia.com company profile biotech pharma India": Request failed with status code 400
+0 results
+  [87/197] BioSpectrum India top pharma company 2024 research innovation ... 8 results
+  [88/197] BioSpectrum top biotech company India 2024 R&D ... 7 results
+  [89/197] BioSpectrum 20 under 20 India biotech startup 2024 ... 6 results
+  [90/197] BioSpectrum CRO CDMO India company profile 2024 ... 7 results
+  [91/197] ABLE "Association of Biotechnology Led Enterprises" member company India research ...   [search] Failed "ABLE "Association of Biotechnology Led Enterprises" member company India research": Request failed with status code 400
+0 results
+  [92/197] ABLE India biotech member company pharma diagnostics ... 6 results
+  [93/197] OPPI member company India pharma research innovation ... 7 results
+  [94/197] IPA "Indian Pharmaceutical Alliance" member company R&D ...   [search] Failed "IPA "Indian Pharmaceutical Alliance" member company R&D": Request failed with status code 400
+0 results
+  [95/197] IDMA "Indian Drug Manufacturers" member company India ...   [search] Failed "IDMA "Indian Drug Manufacturers" member company India": Request failed with status code 400
+0 results
+  [96/197] "Genome Valley" Hyderabad biotech pharma company research ...   [search] Failed ""Genome Valley" Hyderabad biotech pharma company research": Request failed with status code 400
+0 results
+  [97/197] Hyderabad pharma biotech company India R&D research innovation ... 7 results
+  [98/197] HYSEA member company Hyderabad life sciences research ... 7 results
+  [99/197] Bangalore Bengaluru biotech pharma company India research funded ... 5 results
+  [100/197] BIAL Bangalore biotech company India R&D ... 5 results
+  [101/197] Pune pharma biotech company India R&D research innovation ... 6 results
+  [102/197] Mumbai Maharashtra pharma biotech company India research ... 6 results
+  [103/197] Kerala Biotechnology Commission company India research ... 6 results
+  [104/197] Chennai biotech pharma company India research innovation ... 7 results
+  [105/197] indiabiosicence.org featured organisation research India ... 5 results
+  [106/197] "India Bioscience" award winner organisation research 2024 ...   [search] Failed ""India Bioscience" award winner organisation research 2024": Request failed with status code 400
+0 results
+  [107/197] "BioAsia" Hyderabad company India biotech pharma 2024 ...   [search] Failed ""BioAsia" Hyderabad company India biotech pharma 2024": Request failed with status code 400
+0 results
+  [108/197] "India Pharma" conference exhibitor company India 2024 ...   [search] Failed ""India Pharma" conference exhibitor company India 2024": Request failed with status code 400
+0 results
+  [109/197] FICCI health pharma biotech India member company research 2024 ... 6 results
+  [110/197] CII pharma biotech India member company R&D innovation ... 8 results
+  [111/197] BSE listed pharma biotech company India annual report R&D ... 7 results
+  [112/197] NSE SME listed life sciences company India research ... 2 results
+  [113/197] BIRAC BIG grant winner startup India biotech 2024 ... 4 results
+  [114/197] BIRAC SBIRI funded company India pharma research ... 0 results
+  [115/197] BIRAC LEAP accelerator India startup biotech 2024 ... 4 results
+  [116/197] fill finish CDMO India sterile injectable manufacturing ... 9 results
+  [117/197] biologics fill finish CDMO India small batch ... 8 results
+  [118/197] oncology CRO India clinical trials small ... 9 results
+  [119/197] GLP toxicology CRO India preclinical safety ... 8 results
+  [120/197] bioequivalence bioavailability CRO India ... 8 results
+  [121/197] cell therapy CDMO India manufacturing scale up ... 7 results
+  [122/197] peptide API CDMO India custom synthesis ... 8 results
+  [123/197] analytical testing laboratory CRO India pharma ... 7 results
+  [124/197] formulation development CDMO India small company ... 8 results
+  [125/197] boutique CRO India startup founded ... 6 results
+  [126/197] niche CDMO India specialty pharmaceuticals startup ... 7 results
+  [127/197] medical writing CRO India regulatory services company ... 7 results
+  [128/197] synthetic biology startup India seed funding 2025 ... 5 results
+  [129/197] mRNA biotech startup India research ... 6 results
+  [130/197] microbiome biotech startup India research ... 7 results
+  [131/197] precision medicine startup India genomics diagnostics ... 7 results
+  [132/197] protein engineering startup India biotech ... 5 results
+  [133/197] biotech startup India incubated accelerator 2025 ... 7 results
+  [134/197] life sciences startup India seed funding 2025 ... 3 results
+  [135/197] deep tech biotech startup India founded 2024 2025 ... 3 results
+  [136/197] biotech startup Ahmedabad Gujarat India research ... 6 results
+  [137/197] biotech startup Noida Gurgaon Delhi NCR India research ... 4 results
+  [138/197] antibody discovery company India biotech ... 8 results
+  [139/197] vaccine biotech startup India research funded ... 5 results
+  [140/197] orphan drug rare disease biotech India small company ... 8 results
+  [141/197] drug discovery platform startup India AI ... 6 results
+  [142/197] CDMO India small batch API manufacturer ... 8 results
+  [143/197] phase 1 CRO India clinical pharmacology unit ... 9 results
+  [144/197] stability testing lab India pharma contract services ... 8 results
+  [145/197] India CRO founded by scientists small team ... 7 results
+  [146/197] contract research India rare niche therapeutic area ... 9 results
+  [147/197] agri biotech startup India seed funding sustainability ... 3 results
+  [148/197] biofertilizer biopesticide startup India research company ... 6 results
+  [149/197] waste to value biotech startup India research ... 5 results
+  [150/197] diagnostic kit manufacturer India startup research ... 4 results
+  [151/197] point of care testing company India small startup ... 6 results
+  [152/197] medical device startup India research prototype ... 5 results
+  [153/197] wearable health tech startup India research India ... 4 results
+  [154/197] telehealth startup India clinical research backed ... 6 results
+  [155/197] nutraceutical research company India small startup ... 6 results
+  [156/197] ayurveda research company India science backed startup ... 6 results
+  [157/197] hospital research department India clinical trials small ... 9 results
+  [158/197] health NGO India research evidence based small organisation ... 9 results
+  [159/197] university spinoff biotech company India research ... 6 results
+  [160/197] bioincubator portfolio company India biotech startup list ... 5 results
+  [161/197] CCAMP incubated startup India biotech ... 7 results
+  [162/197] Venture Center Pune incubated biotech startup India ... 5 results
+  [163/197] T-Hub biotech startup India incubated ... 6 results
+  [164/197] biotech startup Hyderabad Genome Valley small company research ... 3 results
+  [165/197] biotech startup Bangalore Bengaluru small company founded ... 3 results
+  [166/197] clinical trial site management organisation India small ... 8 results
+  [167/197] proteomics metabolomics company India research services ... 9 results
+  [168/197] founder led biotech startup India small team research ... 3 results
+  [169/197] bootstrapped biotech startup India research small company ... 4 results
+  [170/197] seed stage biotech startup India 2025 2026 small team ... 4 results
+  [171/197] two person biotech startup India founder scientist ... 3 results
+  [172/197] independent CRO India small team owner operated ... 8 results
+  [173/197] family owned pharma manufacturer India small scale CDMO ... 8 results
+  [174/197] single site CDMO India small manufacturer research ... 7 results
+  [175/197] startup India hiring first marketing hire biotech ... 5 results
+  [176/197] early stage diagnostics startup India small team research ... 4 results
+  [177/197] college dropout founder biotech startup India ... 2 results
+  [178/197] PhD founder startup India biotech research small company ... 2 results
+  [179/197] NIDHI PRAYAS grant startup India biotech small company ... 6 results
+  [180/197] BIRAC funded small startup India 2025 research ... 3 results
+  [181/197] university incubated startup India biotech small team 2025 ... 3 results
+  [182/197] agritech biotech small startup India research founder ... 6 results
+  [183/197] small contract manufacturing pharma India startup owner ... 6 results
+  [184/197] small analytical testing lab India owner founder pharma ... 8 results
+  [185/197] independent bioinformatics consultancy India small team ... 6 results
+  [186/197] small diagnostics kit company India founder research 2025 ... 4 results
+  [187/197] health tech small startup India founder team clinical backed ... 2 results
+  [188/197] small CRO India newly founded 2024 2025 clinical research ... 8 results
+  [189/197] boutique pharmacovigilance firm India small team founder ... 7 results
+  [190/197] small regulatory affairs consultancy India pharma founder ... 8 results
+  [191/197] small peptide synthesis company India founder research ... 7 results
+  [192/197] small biotech research services company India owner ... 6 results
+  [193/197] women founder biotech startup India research small ... 4 results
+  [194/197] IIT alumni biotech startup India small team founder ... 4 results
+  [195/197] small vaccine biotech research company India founder ... 6 results
+  [196/197] small medical device startup India founder prototype 2025 ... 5 results
+  [197/197] nutraceutical small startup India founder research backed ... 4 results
+
+Total unique URLs: 910 (from 1180 raw results)
+
+[Master list] Skipped 356 URLs from companies already in a prior run's output
+
+Pre-filter: 554 → 489 URLs (dropped 65 junk results)
+
+Budget cap: analyzing 133 of the filtered URLs (dropped 356 to stay within $2)
+
+Scraping and analysing 133 URLs (concurrency: 3)...
+
+  [1/133] Scraping https://app.dealroom.co/lists/57944 ...   [2/133] Scraping https://www.iitbombay.org/page/startup-101-panelists ...   [3/133] Scraping https://qubit.capital/blog/early-stage-funding-paths-agritech-foo ... OK (3521 chars)
+  [3/133] Analysing ... OK (3521 chars)
+  [2/133] Analysing ... SKIP (not relevant)
+  [4/133] Scraping https://www.grandviewresearch.com/horizon/outlook/cell-and-gene-t ... OK (3521 chars)
+  [1/133] Analysing ... OK (1071 chars)
+  [4/133] Analysing ... SKIP (not relevant)
+  [5/133] Scraping https://www.bseindia.com/xml-data/corpfiling/AttachHis/6fe845d6-9 ... SKIP (not relevant)
+  [6/133] Scraping https://pharma-dept.gov.in/pharma-industry-promotion ... SKIP (not relevant)
+  [7/133] Scraping https://en.wikipedia.org/wiki/Indian_Institute_of_Science ... OK (2589 chars)
+  [7/133] Analysing ... OK (453 chars)
+  [5/133] Analysing ... LEAD: Indian Institute of Science [T7] [score 58/100, Tier B]
+  [8/133] Scraping https://www.mordorintelligence.com/industry-reports/rare-disease- ... LEAD: Torrent Pharmaceuticals Limited [T1] [score 56/100, Tier B]
+  [9/133] Scraping https://www.manage.gov.in/publications/discussion%20papers/MANAGE ... OK (3521 chars)
+  [8/133] Analysing ... SKIP (not relevant)
+  [10/133] Scraping https://krishbiotech.com/ ... OK (3521 chars)
+  [6/133] Analysing ... OK (3521 chars)
+  [10/133] Analysing ... SKIP (not relevant)
+  [11/133] Scraping https://cdmoworld.com/india-cdmo-biologics-capacity/ ... OK (3521 chars)
+  [11/133] Analysing ... LEAD: Krish Biotech Research Private Limited (KBRPL) [T4] [score 58/100, Tier B]
+  [12/133] Scraping https://cutshort.io/companies/healthcare ... SKIP (not relevant)
+  [13/133] Scraping https://www.ibef.org/industry/medical-devices ... OK (278 chars)
+  [9/133] Analysing ... OK (3521 chars)
+  [12/133] Analysing ... SKIP (not relevant)
+  [14/133] Scraping https://www.stepchange.earth/blog/bioe3-policy-transforming-india ... SKIP (not relevant)
+  [15/133] Scraping https://www.icriindia.com/assets/img/cii-report-on-clinical-trial ... OK (3521 chars)
+  [14/133] Analysing ... LEAD: StepChange [T5] [score 58/100, Tier B]
+  [16/133] Scraping https://www.aaaedu.in/knowledge-desk/5-successful-startup-led-by- ... OK (1793 chars)
+  [15/133] Analysing ... SKIP (no content)
+  [17/133] Scraping https://pacificbiolabs.com/in-vivo-toxicology/ ... OK (3521 chars)
+  [16/133] Analysing ... OK (3521 chars)
+  [17/133] Analysing ... LEAD: ICRI India (Institute of Clinical Research India) [T7] [score 26/100, Tier C]
+  [18/133] Scraping https://aksha.gatesfoundation.org/dialogues/reimagining-healthcar ... SKIP (not relevant)
+  [19/133] Scraping https://www.bio.org/events/bio-international-convention/exhibitor ... LEAD: Pacific BioLabs [T4] [score 59/100, Tier B]
+  [20/133] Scraping https://biopharmguy.com/links/company-by-location-cr-analytical.p ... OK (3521 chars)
+  [19/133] Analysing ... OK (3521 chars)
+  [20/133] Analysing ... OK (14996 chars)
+  [18/133] Analysing ... LEAD: Association of Biotechnology Led Enterprises (ABLE) [T7] [score 30/100, Tier C]
+  [21/133] Scraping https://ingeniagp.com/insights/indias-biotech-and-pharma-industry ... SKIP (not relevant)
+  [22/133] Scraping https://www.brickworkratings.com/Research/Drugsand%20Pharmaceutic ... SKIP (not relevant)
+  [23/133] Scraping https://www.leadsquared.com/industries/agriculture/agritech-start ... OK (3521 chars)
+  [23/133] Analysing ... OK (3521 chars)
+  [21/133] Analysing ... SKIP (not relevant)
+  [24/133] Scraping https://vasudhalifescience.com/what-is-cdmo-top-10-contract-manuf ... SKIP (not relevant)
+  [25/133] Scraping https://www.mdpi.com/2079-7737/12/7/997 ... OK (63122 chars)
+  [22/133] Analysing ... OK (341 chars)
+  [25/133] Analysing ... SKIP (not relevant)
+  [26/133] Scraping https://itic.iith.ac.in/SISFS.html ... SKIP (not relevant)
+  [27/133] Scraping https://pharmasource.global/content/guides/category-guide/peptide ... OK (3521 chars)
+  [27/133] Analysing ... OK (3521 chars)
+  [24/133] Analysing ... OK (3521 chars)
+  [26/133] Analysing ... SKIP (not relevant)
+  [28/133] Scraping https://www.startupcityindia.com/news/entrepreneurs/top-10-succes ... SKIP (not relevant)
+  [29/133] Scraping https://www.persistencemarketresearch.com/market-research/fill-fi ... LEAD: Vasudha Life Science [T4] [score 55/100, Tier C]
+  [30/133] Scraping https://www.amritatbi.com/prayas.html ... OK (3521 chars)
+  [28/133] Analysing ... OK (3521 chars)
+  [29/133] Analysing ... SKIP (not relevant)
+  [31/133] Scraping https://www.medwriters.in/post/companies-hiring-regulatory-writer ... SKIP (not relevant)
+  [32/133] Scraping https://kscste.kerala.gov.in/kerala-biotechnology-commission-kbc/ ... OK (2718 chars)
+  [30/133] Analysing ... OK (7674 chars)
+  [31/133] Analysing ... SKIP (not relevant)
+  [33/133] Scraping https://clinregs.niaid.nih.gov/country/india ... SKIP (not relevant)
+  [34/133] Scraping https://www.kenresearch.com/industry-reports/india-healthcare-it- ... OK (3521 chars)
+  [33/133] Analysing ... SKIP (not relevant)
+  [35/133] Scraping https://clinilaunchresearch.in/blog/clinical-research-organizatio ... OK (3521 chars)
+  [35/133] Analysing ... LEAD: CliniLaunch Research [T4] [score 46/100, Tier C]
+  [36/133] Scraping https://wadhwanifoundation.org/news/wadhwani-foundation-aicte-top ... OK (3521 chars)
+  [36/133] Analysing ... OK (3521 chars)
+  [32/133] Analysing ... LEAD: Wadhwani Foundation [T7] [score 62/100, Tier B]
+  [37/133] Scraping https://www.worldwide.com/ ... SKIP (not relevant)
+  [38/133] Scraping https://pharmaboardroom.com/directory/organisation-of-pharmaceuti ... OK (3521 chars)
+  [37/133] Analysing ... LEAD: Worldwide Clinical Trials [T4] [score 59/100, Tier B]
+  [39/133] Scraping https://www.lauruslabs.com/images/pdfs/Annual_Report_2025-26.pdf ... OK (236 chars)
+  [38/133] Analysing ... SKIP (not relevant)
+  [40/133] Scraping https://www.pharmacompass.com/pharma-blog/overview-of-api-custom- ... OK (1482 chars)
+  [40/133] Analysing ... SKIP (not relevant)
+  [41/133] Scraping https://msh.meity.gov.in/ ... OK (251 chars)
+  [39/133] Analysing ... SKIP (no content)
+  [42/133] Scraping https://www.healthlinejournal.org/index_pdf/552.pdf ... LEAD: Laurus Labs Limited [T4] [score 74/100, Tier B]
+  [43/133] Scraping https://www.ficci.in/press_release_details/4886 ... SKIP (no content)
+  [44/133] Scraping https://dst.gov.in/new-light-track-gene-editing ... OK (24957 chars)
+  [42/133] Analysing ... SKIP (not relevant)
+  [45/133] Scraping https://rkvy.da.gov.in/static/download/cirlular_notifications/RKV ... OK (3521 chars)
+  [44/133] Analysing ... SKIP (no content)
+  [46/133] Scraping https://www.igib.res.in/Gene_therapy ... OK (5264 chars)
+  [34/133] Analysing ... SKIP (not relevant)
+  [47/133] Scraping https://thinki.in/web ... SKIP (not relevant)
+  [48/133] Scraping https://www.cdisc.org/standards/therapeutic-areas/disease-area ... OK (3521 chars)
+  [48/133] Analysing ... OK (4160 chars)
+  [46/133] Analysing ... OK (27101 chars)
+  [47/133] Analysing ... LEAD: CDISC (Clinical Data Interchange Standards Consortium) [T7] [score 42/100, Tier C]
+  [49/133] Scraping https://www.marketresearchfuture.com/reports/india-cro-market-292 ... LEAD: Think-i [T4] [score 49/100, Tier C]
+  [50/133] Scraping https://techcrunch.com/2025/12/27/india-startup-funding-hits-11b- ... OK (3521 chars)
+  [49/133] Analysing ... LEAD: CSIR-Institute of Genomics and Integrative Biology (CSIR-IGIB) [T7] [score 76/100, Tier A]
+  [51/133] Scraping https://ijirt.org/publishedpaper/IJIRT167005_PAPER.pdf ... SKIP (not relevant)
+  [52/133] Scraping https://www.criver.com/products-services/safety-assessment/toxico ... OK (3521 chars)
+  [51/133] Analysing ... OK (3521 chars)
+  [50/133] Analysing ... OK (3521 chars)
+  [52/133] Analysing ... SKIP (not relevant)
+  [53/133] Scraping https://kscste.kerala.gov.in/service/biotechnology-development/ ... SKIP (not relevant)
+  [54/133] Scraping https://startuptalky.com/successful-women-entrepreneurs-india/ ... LEAD: Charles River Laboratories [T4] [score 59/100, Tier B]
+  [55/133] Scraping https://villgro.org/programs/startup-india-seed-fund-scheme/ ... OK (3521 chars)
+  [54/133] Analysing ... OK (3521 chars)
+  [55/133] Analysing ... SKIP (not relevant)
+  [56/133] Scraping https://www.grandviewresearch.com/industry-analysis/india-digital ... OK (3521 chars)
+  [53/133] Analysing ... OK (1068 chars)
+  [56/133] Analysing ... SKIP (not relevant)
+  [57/133] Scraping https://pmc.ncbi.nlm.nih.gov/articles/PMC12900410/ ... LEAD: Villgro Innovations Foundation [T8] [score 23/100, Tier C]
+  [58/133] Scraping https://www.iid.org.in/blogs/future-of-agri-tech-startups-in-indi ... SKIP (not relevant)
+  [59/133] Scraping https://biopharmguy.com/links/career-by-name-india.php ... OK (3521 chars)
+  [57/133] Analysing ... OK (3521 chars)
+  [59/133] Analysing ... SKIP (not relevant)
+  [60/133] Scraping https://www.biotechgate.com/the-impact-of-university-spin-offs-in ... SKIP (not relevant)
+  [61/133] Scraping https://pharmasource.global/content/cdmo-explained-an-overview-of ... OK (3521 chars)
+  [58/133] Analysing ... OK (3521 chars)
+  [60/133] Analysing ... SKIP (not relevant)
+  [62/133] Scraping https://aict-hub.co/ ... OK (3521 chars)
+  [61/133] Analysing ... SKIP (not relevant)
+  [63/133] Scraping https://builtinmumbai.in/articles/biotech-companies-in-mumbai ... OK (3521 chars)
+  [62/133] Analysing ... SKIP (not relevant)
+  [64/133] Scraping https://instem.res.in/blisc/ ... OK (3521 chars)
+  [63/133] Analysing ... SKIP (not relevant)
+  [65/133] Scraping https://www.sonisvision.in/blogs/how-to-raise-funds-for-medical-s ... SKIP (not relevant)
+  [66/133] Scraping https://www.suvidhinathlab.com/laboratory-reagents.html ... OK (3521 chars)
+  [64/133] Analysing ... OK (3521 chars)
+  [66/133] Analysing ... LEAD: Bangalore Life Science Cluster (BLiSC) / inStem – Institute for Stem Cell Science and Regenerative Medicine [T7] [score 67/100, Tier B]
+  [67/133] Scraping https://en.wikipedia.org/wiki/Pharmaceutical_industry_in_India ... OK (2589 chars)
+  [67/133] Analysing ... SKIP (not relevant)
+  [68/133] Scraping https://stemgenicglobal.com/pharmaceutical-life-sciences-recruit- ... LEAD: Suvidhinath Laboratories [T4] [score 32/100, Tier C]
+  [69/133] Scraping https://www.icra.in/CommonService/OpenMediaS3?Key=98c77d00-825a-4 ... OK (3521 chars)
+  [68/133] Analysing ... OK (9564 chars)
+  [65/133] Analysing ... SKIP (not relevant)
+  [70/133] Scraping https://www.dsir.gov.in/ ... SKIP (not relevant)
+  [71/133] Scraping https://itic.iith.ac.in/downloads/Nidhi%20Prayas%20Policy.pdf ... OK (311 chars)
+  [70/133] Analysing ... SKIP (not relevant)
+  [72/133] Scraping https://www.iitm.ac.in/research-park/iit-madras-bioincubator ... OK (3521 chars)
+  [71/133] Analysing ... SKIP (not relevant)
+  [73/133] Scraping https://www.cliniindia.com/clinical-trial-management/ ... OK (7723 chars)
+  [69/133] Analysing ... OK (3521 chars)
+  [72/133] Analysing ... SKIP (not relevant)
+  [74/133] Scraping https://wework.co.in/blogs/startups-solving-india-protein-deficie ... OK (3521 chars)
+  [73/133] Analysing ... LEAD: IIT Madras Bioincubator [T8] [score 30/100, Tier C]
+  [75/133] Scraping https://pmc.ncbi.nlm.nih.gov/articles/PMC11743411/ ... SKIP (not relevant)
+  [76/133] Scraping https://www.nexdigm.com/market-research/report-store/india-health ... OK (3521 chars)
+  [75/133] Analysing ... OK (3521 chars)
+  [74/133] Analysing ... SKIP (not relevant)
+  [77/133] Scraping https://pharmasource.global/content/guides/category-guide/fill-an ... SKIP (not relevant)
+  [78/133] Scraping https://www.vivabiotech.com/cro/antibodyproductionandcharacteriza ... OK (3521 chars)
+  [76/133] Analysing ... OK (3521 chars)
+  [77/133] Analysing ... SKIP (not relevant)
+  [79/133] Scraping https://www.myscheme.gov.in/schemes/ibrs ... OK (3521 chars)
+  [78/133] Analysing ... SKIP (not relevant)
+  [80/133] Scraping https://innovacaptab.com/docs/Industry-Report.pdf ... LEAD: Viva Biotech [T4] [score 62/100, Tier B]
+  [81/133] Scraping https://diagnostics.roche.com/global/en/products/product-category ... OK (2442 chars)
+  [80/133] Analysing ... OK (3521 chars)
+  [81/133] Analysing ... OK (3521 chars)
+  [79/133] Analysing ... LEAD: Innova Captab Limited [T4] [score 51/100, Tier B]
+  [82/133] Scraping https://biotech-careers.org/business-area/point-care-diagnostics ... SKIP (not relevant)
+  [83/133] Scraping https://inc42.com/lists/30-healthtech-startups-by-funding/ ... SKIP (not relevant)
+  [84/133] Scraping https://www.deccanherald.com/india/karnataka/bengaluru/startups-t ... OK (362 chars)
+  [82/133] Analysing ... OK (3521 chars)
+  [84/133] Analysing ... SKIP (not relevant)
+  [85/133] Scraping https://chemoxpharma.com/top-contract-manufacturing-company-in-in ... OK (3521 chars)
+  [83/133] Analysing ... SKIP (not relevant)
+  [86/133] Scraping https://ddnews.gov.in/en/indian-biotech-startups-unveil-11-new-pr ... SKIP (not relevant)
+  [87/133] Scraping https://biopharmguy.com/links/career-by-location-india.php ... OK (3521 chars)
+  [85/133] Analysing ... OK (3521 chars)
+  [87/133] Analysing ... SKIP (not relevant)
+  [88/133] Scraping https://entrackr.com/report/healthtech-startups-net-113-bn-in-202 ... LEAD: Chemox Pharma Private Limited [T4] [score 50/100, Tier B]
+  [89/133] Scraping https://www.ficcihealthawards.com/pdf/Over-the-Years.pdf ... OK (3521 chars)
+  [88/133] Analysing ... OK (3521 chars)
+  [86/133] Analysing ... SKIP (not relevant)
+  [90/133] Scraping https://www.ctri.nic.in/ ... SKIP (not relevant)
+  [91/133] Scraping https://www.camphorsolutions.com/top-10-health-tech-startups-in-i ... OK (20008 chars)
+  [89/133] Analysing ... OK (3521 chars)
+  [91/133] Analysing ... SKIP (not relevant)
+  [92/133] Scraping https://www.6wresearch.com/industry-report/india-gene-therapy-con ... SKIP (not relevant)
+  [93/133] Scraping https://pharma-dept.gov.in/sites/default/files/Final%20Report-Sur ... OK (5342 chars)
+  [90/133] Analysing ... SKIP (not relevant)
+  [94/133] Scraping https://pharma.economictimes.indiatimes.com/news/pharma-industry/ ... OK (3521 chars)
+  [92/133] Analysing ... OK (3521 chars)
+  [94/133] Analysing ... SKIP (not relevant)
+  [95/133] Scraping https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/Upload ... OK (3521 chars)
+  [93/133] Analysing ... SKIP (not relevant)
+  [96/133] Scraping https://www.rho.co/blog/vcs-in-life-science ... SKIP (not relevant)
+  [97/133] Scraping http://dst.gov.in/sites/default/files/Certified%20Test%20Faciliti ... OK (3521 chars)
+  [96/133] Analysing ... SKIP (not relevant)
+  [98/133] Scraping https://www.imarcgroup.com/india-next-generation-sequencing-marke ... OK (3521 chars)
+  [97/133] Analysing ... OK (3521 chars)
+  [98/133] Analysing ... SKIP (not relevant)
+  [99/133] Scraping https://www.thakur-foundation.org/public-health.php ... SKIP (not relevant)
+  [100/133] Scraping https://www.imarcgroup.com/india-orphan-drugs-market ... OK (3521 chars)
+  [99/133] Analysing ... OK (3521 chars)
+  [100/133] Analysing ... SKIP (not relevant)
+  [101/133] Scraping https://www.arlakbiotech.com/20-pharma-companies-in-hyderabad/ ... SKIP (not relevant)
+  [102/133] Scraping https://www.wipo.int/en/web/wipo-magazine/articles/pioneering-ind ... OK (2496 chars)
+  [102/133] Analysing ... OK (379 chars)
+  [95/133] Analysing ... SKIP (not relevant)
+  [103/133] Scraping https://www.labiotech.eu/in-depth/genome-valley-india/ ... LEAD: Xome Life Sciences Pvt. Ltd. [T2] [score 66/100, Tier B]
+  [104/133] Scraping https://en.wikipedia.org/wiki/Department_of_Science_and_Technolog ... OK (3521 chars)
+  [101/133] Analysing ... OK (3521 chars)
+  [103/133] Analysing ... OK (2589 chars)
+  [104/133] Analysing ... SKIP (not relevant)
+  [105/133] Scraping https://www.bain.com/insights/healthcare-innovation-in-india/ ... SKIP (not relevant)
+  [106/133] Scraping https://cdsco.gov.in/opencms/opencms/en/bioequi_bioavail/ ... LEAD: Arlak Biotech [T1] [score 38/100, Tier C]
+  [107/133] Scraping https://www.biopharminternational.com/view/sai-life-sciences-esta ... OK (3521 chars)
+  [105/133] Analysing ... SKIP (not relevant)
+  [108/133] Scraping https://www.cii.in/sectors.aspx?SectorID=S000000029 ... OK (3521 chars)
+  [107/133] Analysing ... OK (29820 chars)
+  [108/133] Analysing ... LEAD: Sai Life Sciences [T4] [score 80/100, Tier A]
+  [109/133] Scraping https://cdmoworld.com/sterile-fill-finish-cdmo-emerging-markets-i ... SKIP (not relevant)
+  [110/133] Scraping https://www.bionicsscientific.com/?srsltid=AfmBOopiulJzg0aLNXRULC ... OK (3503 chars)
+  [110/133] Analysing ... OK (3521 chars)
+  [109/133] Analysing ... LEAD: Bionics Scientific Technologies (P) Ltd. [T4] [score 37/100, Tier C]
+  [111/133] Scraping https://greyb.com/blog/ai-drug-discovery-startups/ ... SKIP (not relevant)
+  [112/133] Scraping https://www.sciencedirect.com/science/article/abs/pii/S0142961222 ... OK (29335 chars)
+  [106/133] Analysing ... OK (3329 chars)
+  [112/133] Analysing ... SKIP (not relevant)
+  [113/133] Scraping https://ficci.in/sector/health ... OK (3521 chars)
+  [111/133] Analysing ... SKIP (not relevant)
+  [114/133] Scraping https://kitven.in/funds/kitven-fund3 ... SKIP (no content)
+  [115/133] Scraping https://www.merckgroup.com/in-en/expertise/pharmaceutical-researc ... SKIP (not relevant)
+  [116/133] Scraping https://ysioscapital.com/ ... SKIP (no content)
+  [117/133] Scraping https://aim.gov.in/established-atal.php ... OK (3521 chars)
+  [114/133] Analysing ... SKIP (not relevant)
+  [118/133] Scraping https://www.jnu.ac.in/sbt ... OK (3521 chars)
+  [116/133] Analysing ... LEAD: Ysios Capital [T8] [score 10/100, Tier C]
+  [119/133] Scraping https://newsonair.gov.in/india-launches-first-indigenous-crispr-g ... OK (3521 chars)
+  [118/133] Analysing ... OK (7142 chars)
+  [117/133] Analysing ... SKIP (not relevant)
+  [120/133] Scraping https://www.ghlindia.com/biotech ... LEAD: School of Biotechnology, Jawaharlal Nehru University [T7] [score 57/100, Tier B]
+  [121/133] Scraping https://www.investindia.gov.in/team-india-blogs/indias-clinical-t ... OK (1077 chars)
+  [121/133] Analysing ... OK (3521 chars)
+  [120/133] Analysing ... SKIP (not relevant)
+  [122/133] Scraping https://www.psbloansin59minutes.com/knowledge-hub/sisfs-scheme-gu ... OK (3521 chars)
+  [119/133] Analysing ... SKIP (not relevant)
+  [123/133] Scraping https://www.baincapitallifesciences.com/ ... SKIP (not relevant)
+  [124/133] Scraping https://www.dnb.co.in/file/publications/indias-leading-healthcare ... OK (3521 chars)
+  [122/133] Analysing ... SKIP (no content)
+  [125/133] Scraping https://www.anuhpharma.com/rnd-facility.html ... SKIP (not relevant)
+  [126/133] Scraping https://rxpropellant.com/wp-content/uploads/2024/09/Bengaluru-Lif ... OK (2924 chars)
+  [123/133] Analysing ... LEAD: Bain Capital Life Sciences [T8] [score 15/100, Tier C]
+  [127/133] Scraping https://www.asiapharmaceutics.info/index.php/ajp/article/view/559 ... OK (2476 chars)
+  [125/133] Analysing ... OK (1798 chars)
+  [126/133] Analysing ... LEAD: Anuh Pharma Ltd. [T1] [score 49/100, Tier C]
+  [128/133] Scraping https://hysea.in/existing-members/ ... LEAD: Rx Propellant [T8] [score 25/100, Tier C]
+  [129/133] Scraping https://www.rural21.com/english/dossier/detail/article/indias-bio ... OK (26390 chars)
+  [127/133] Analysing ... OK (3521 chars)
+  [129/133] Analysing ... SKIP (not relevant)
+  [130/133] Scraping https://www.medicaltourism.com/destinations/india ... SKIP (not relevant)
+  [131/133] Scraping https://programs.t-hub.co/niper/ ... OK (3521 chars)
+  [128/133] Analysing ... OK (2790 chars)
+  [130/133] Analysing ... SKIP (not relevant)
+  [132/133] Scraping https://pmc.ncbi.nlm.nih.gov/articles/PMC12216851/ ... OK (3521 chars)
+  [132/133] Analysing ... SKIP (not relevant)
+  [133/133] Scraping https://pubs.acs.org/doi/10.1021/acs.jmedchem.6c00244 ... OK (944 chars)
+  [133/133] Analysing ... OK (3521 chars)
+  [131/133] Analysing ... SKIP (not relevant)
+SKIP (not relevant)
+SKIP (not relevant)
+[Master list] Dropped 3 more leads matching a company already on file (name/email match)
+[Employee filter] Dropped 11 leads above 200 employees
+
+Enriching 5 Tier A/B leads via Apollo + Prospeo + PDL + LinkedIn-index+SMTP (free)...
+
+  [verify_email] Outbound port 25 appears blocked on this network — skipping SMTP verification for this run.
+  Pacific BioLabs → Michael Yakes [unverified] [prospeo]
+  Krish Biotech Research Private Limited (KBRPL) → Pinaki Bhattacharyya [unverified] [prospeo]
+  StepChange → Shreyashi Basu Roy [unverified] [prospeo]
+  School of Biotechnology, Jawaharlal Nehru University → Manmeet Kaur [unverified] [prospeo]
+  Chemox Pharma Private Limited → Tirth Gadhiya [unverified] [prospeo]
+
+Searching for timing signals on 2 leads with no news data...
+
+  Pacific BioLabs → null
+
+**Reasoning:** The search results mention Pacific BioLabs in various contexts (market reports, a preclinical study, historical obituary, service comparisons) but contain no concrete timing signals—no funding amounts/dates, product launch dates, partnership announcements, expansion details, or job postings. The only date reference ("October 2025") applies to Intertek, not Pacific BioLabs.
+
+==================================================
+RUN SUMMARY
+==================================================
+URLs found          : 910
+After pre-filter    : 133
+Relevant leads      : 32
+After compliance    : 32 (0 suppressed)
+After deduplication : 18
+
+Tier A (75-100, priority) : 0
+Tier B (50-74, nurture)   : 5
+Tier C (<50, park/drop)   : 13
+
+Contacts found      : 5 / 18 leads
+Verified email rate : 20% (1 verified / 5 with contact)
+
+By campaign track:
+  T4: 8
+  T8: 5
+  T7: 4
+  T5: 1
+
+Dry tracks (0 Tier A/B leads) : T1, T2, T3, T6, T8
+  → Consider broadening search queries or adjusting scoring for these tracks.
+CSV saved → scirio-leads.csv (195 leads)
+New leads this run  : 18
+Master sheet total  : 195 (was 177 before this run)
+This run's leads also saved separately -> scirio-leads-batch-2026-08-04-2.csv (18 leads)
+
+Done. Open scirio-leads.csv in Google Sheets or Excel.
+

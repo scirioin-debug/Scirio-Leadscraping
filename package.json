@@ -1,0 +1,19 @@
+{
+  "name": "scirio-lead-gen",
+  "version": "1.0.0",
+  "description": "Lead generation tool for SciRio targeting bioscience organisations in India",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "node --watch src/main.js",
+    "overseas": "node src/main_overseas.js",
+    "overseas:wave2": "node src/main_overseas.js src/search_overseas_wave2.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.100.1",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "p-limit": "^6.1.0"
+  }
+}

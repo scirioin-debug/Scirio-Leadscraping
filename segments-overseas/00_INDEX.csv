@@ -1,0 +1,22 @@
+segment,filename,total,strong,medium,weak,with_contact
+"Biopharma, Vaccines & Advanced Therapeutics",01_Biopharma_Vaccines_Advanced_Therapeutics.csv,9,7,2,0,0
+Rare Diseases & Orphan Drug Developers,02_Rare_Diseases_Orphan_Drug_Developers.csv,1,0,1,0,0
+Diagnostics & Genomics,03_Diagnostics_Genomics.csv,15,12,3,0,4
+Medical Devices & MedTech Solutions,04_Medical_Devices_MedTech_Solutions.csv,1,1,0,0,0
+Regenerative Medicine & 3D Bioprinting Startups,05_Regenerative_Medicine_3D_Bioprinting_Startups.csv,5,4,1,0,0
+"AI, Data Science & Predictive Analytics in Healthcare",06_AI_Data_Science_Predictive_Analytics_in_Healthcare.csv,12,3,9,0,4
+Telemedicine & Remote Care Ecosystem,07_Telemedicine_Remote_Care_Ecosystem.csv,8,0,8,0,2
+Patient Communities & Support Platforms,08_Patient_Communities_Support_Platforms.csv,5,0,5,0,1
+"Enabling Platforms, CROs & B2B Services (incl. CDMOs, suppliers)",09_Enabling_Platforms_CROs_B2B_Services.csv,11,2,9,0,0
+Environmental & Sustainability Biotech,10_Environmental_Sustainability_Biotech.csv,5,3,2,0,0
+"Agricultural, Industrial & Environmental Biotech",11_Agricultural_Industrial_Environmental_Biotech.csv,14,5,9,0,2
+Health Infrastructure & Facility Management,12_Health_Infrastructure_Facility_Management.csv,1,0,0,1,0
+Medical Tourism Facilitators,13_Medical_Tourism_Facilitators.csv,2,0,2,0,0
+Workplace Health & Occupational Safety Solutions,14_Workplace_Health_Occupational_Safety_Solutions.csv,3,0,3,0,2
+Traditional & Integrative Medicine Startups,15_Traditional_Integrative_Medicine_Startups.csv,4,0,4,0,1
+"Nutrition, Wellness & Lifestyle",16_Nutrition_Wellness_Lifestyle.csv,8,2,6,0,2
+Academic & Research Orgs,17_Academic_Research_Orgs.csv,5,4,1,0,2
+Healthcare NGOs & Foundations,18_Healthcare_NGOs_Foundations.csv,10,1,9,0,2
+"Healthcare Policy, Advocacy & Think Tanks",19_Healthcare_Policy_Advocacy_Think_Tanks.csv,13,2,11,0,2
+Healthcare Education & Training Providers,20_Healthcare_Education_Training_Providers.csv,5,1,4,0,2
+Specialized Healthcare Finance & Micro-Insurance Providers,21_Specialized_Healthcare_Finance_Micro_Insurance_Providers.csv,4,0,3,1,1

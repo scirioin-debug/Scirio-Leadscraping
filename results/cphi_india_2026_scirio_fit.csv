@@ -1,0 +1,643 @@
+company_name,country,booth,business_scale,company_type,fit_score,fit_tier
+Actylis,India,1M62,SME,CDMO/CRO,100,A - High fit
+Clearsynth,India,2J10,SME,CDMO/CRO,100,A - High fit
+Crius Life Science Pvt Ltd,India,1C39,SME,CDMO/CRO,100,A - High fit
+CRO Splendid Lab Pvt. Ltd.,India,1K64,SME,CDMO/CRO,100,A - High fit
+CTX Life Sciences Pvt Ltd,India,2C55,SME,CDMO/CRO,100,A - High fit
+Eurocrit Labs International Pvt Ltd,India,1B20,SME,CDMO/CRO,100,A - High fit
+Generex Pharmassist Pvt Ltd,India,2D19,SME,CDMO/CRO,100,A - High fit
+GPHC / Glocare,India,1f20,SME,CDMO/CRO,100,A - High fit
+Knowell Pharma Solutions (LLP),India,1J45,SME,CDMO/CRO,100,A - High fit
+Kronox Lab Sciences Ltd,India,1L61,SME,CDMO/CRO,100,A - High fit
+Molsyns Research,India,2D57,SME,CDMO/CRO,100,A - High fit
+Nifty Labs Pvt.Ltd,India,2I54,SME,CDMO/CRO,100,A - High fit
+Nixi Laboratories Pvt Ltd,India,1A10,SME,CDMO/CRO,100,A - High fit
+Percos India Pvt Ltd,India,1B42,SME,CDMO/CRO,100,A - High fit
+Pharmaffiliates Private Limited,India,2D37,SME,CDMO/CRO,100,A - High fit
+Resonance Laboratories Pvt. Ltd,India,2N57,SME,CDMO/CRO,100,A - High fit
+A R Life sciences Pvt Ltd,India,2G07,SME,Ingredient/Supplier,95,A - High fit
+A. G. Organica Pvt Ltd,India,2I02,SME,Ingredient/Supplier,95,A - High fit
+Aadi Giri Pvt Ltd,India,2K21,SME,Ingredient/Supplier,95,A - High fit
+Aarambh Life Sciences,India,2M44,SME,Biotech/R&D,95,A - High fit
+Aastrid International Private Limited.,India,2D48,SME,Ingredient/Supplier,95,A - High fit
+Accent Biosciences Pvt Ltd,India,2M43,SME,Biotech/R&D,95,A - High fit
+Accent Microcell Limited,India,1K19,SME,Ingredient/Supplier,95,A - High fit
+Accuprec Research Labs Pvt Ltd,India,2O57,SME,Biotech/R&D,95,A - High fit
+Acutaas Chemicals Ltd,India,2B15,SME,Ingredient/Supplier,95,A - High fit
+Addii Biotech Pvt Ltd,India,1A30,SME,Biotech/R&D,95,A - High fit
+Aditya Chemicals,India,2K26,SME,Ingredient/Supplier,95,A - High fit
+Advent Chembio Pvt Ltd,India,1M53,SME,Ingredient/Supplier,95,A - High fit
+Akshar Molecules,India,1C57,SME,Ingredient/Supplier,95,A - High fit
+Alcedo Pharma Chem Pvt Ltd,India,1J26,SME,Ingredient/Supplier,95,A - High fit
+Alchem International Private Limited,India,2I34,SME,Ingredient/Supplier,95,A - High fit
+Alder Biochem Pvt Ltd,India,1B14,SME,Ingredient/Supplier,95,A - High fit
+Alex Pharmachem Pvt Ltd,India,2C57,SME,Ingredient/Supplier,95,A - High fit
+Alkali Metals Ltd.,India,1I50,SME,Ingredient/Supplier,95,A - High fit
+Alkaloids Bioactives Pvt Ltd,India,2G56,SME,Ingredient/Supplier,95,A - High fit
+Allastir Pvt Ltd,India,2J30,SME,Ingredient/Supplier,95,A - High fit
+AMN Life Science pvt ltd,India,1F33,SME,Ingredient/Supplier,95,A - High fit
+Amvigor Organics Pvt Ltd,India,2K13,SME,Ingredient/Supplier,95,A - High fit
+Androst Biotech India Pvt Ltd,India,2K58,SME,Biotech/R&D,95,A - High fit
+Angia Rx Life Sciences Pvt Ltd,India,1B51,SME,Biotech/R&D,95,A - High fit
+Anmol Chemicals Pvt Ltd,India,1L41,SME,Ingredient/Supplier,95,A - High fit
+ANNEXE CHEM PVT LTD,India,2B33,SME,Ingredient/Supplier,95,A - High fit
+Anshul Specialty Molecules Pvt Ltd,India,2C26,SME,Ingredient/Supplier,95,A - High fit
+Anthem Biosciences Pvt Ltd,India,2C02,SME,Biotech/R&D,95,A - High fit
+AOS Products Pvt. Ltd.,India,1G34,SME,Ingredient/Supplier,95,A - High fit
+Arihant Innochem Pvt. Ltd.,India,1H02,SME,Ingredient/Supplier,95,A - High fit
+Aril Bioscience Pvt Ltd,India,2L09,SME,Biotech/R&D,95,A - High fit
+Aromatics,India,1L42,SME,Ingredient/Supplier,95,A - High fit
+ASG Biochem Pvt. Ltd.,India,2M38,SME,Ingredient/Supplier,95,A - High fit
+Atlas Chemical Industries,India,1H49,SME,Ingredient/Supplier,95,A - High fit
+Aviran Pharmachem Pvt Ltd,India,2A63,SME,Ingredient/Supplier,95,A - High fit
+Aykon Bioscience Pvt Ltd,India,1C41,SME,Biotech/R&D,95,A - High fit
+BCM Corporation,India,2B44,SME,Ingredient/Supplier,95,A - High fit
+Bharat Rasayan,India,1J61,SME,Ingredient/Supplier,95,A - High fit
+Bills Biotech Pvt Ltd,India,2J56,SME,Biotech/R&D,95,A - High fit
+Bioaltus Laboratories Pvt Ltd,India,2H53,SME,Biotech/R&D,95,A - High fit
+Biolaxi Enzymes Pvt. Ltd,India,2O51,SME,Biotech/R&D,95,A - High fit
+Biozenta Lifescience Pvt. Ltd.,India,1C27,SME,Biotech/R&D,95,A - High fit
+Cadchem Laboratories Ltd,India,2J44,SME,Ingredient/Supplier,95,A - High fit
+Calibre Chemicals Pvt Ltd,India,1D38,SME,Ingredient/Supplier,95,A - High fit
+Canberra Chemicals,India,1G15,SME,Ingredient/Supplier,95,A - High fit
+Captavis Biocare Pvt Ltd,India,1A37,SME,Biotech/R&D,95,A - High fit
+CBC Corporation (I) Pvt. Ltd.,India,2G02,SME,Ingredient/Supplier,95,A - High fit
+Cellutech Pharma Pvt Ltd,India,1M36,SME,Ingredient/Supplier,95,A - High fit
+Chematek Finechemicals India Pvt. Limited,India,1K46,SME,Ingredient/Supplier,95,A - High fit
+Chemclone Industries Pvt Ltd,India,1K50,SME,Ingredient/Supplier,95,A - High fit
+Chemet,India,2G16,SME,Ingredient/Supplier,95,A - High fit
+Chromachemie Laboratory Private Limited,India,1G42,SME,Ingredient/Supplier,95,A - High fit
+CJS Speciality Chemicals Pvt Ltd,India,1K49,SME,Ingredient/Supplier,95,A - High fit
+CleanChem Laboratories LLP,India,1G57,SME,Ingredient/Supplier,95,A - High fit
+Cosmas Research Lab Ltd,India,1C37,SME,Ingredient/Supplier,95,A - High fit
+CU-V-KAR Genetic Medicine Pvt. Ltd.,India,1B10,SME,Biotech/R&D,95,A - High fit
+D. R. Johns Lab Pvt Ltd,India,1D64,SME,Ingredient/Supplier,95,A - High fit
+Daga Global Chemicals Pvt Ltd,India,1L53,SME,Ingredient/Supplier,95,A - High fit
+Dhara Lifescience Pvt Ltd,India,1H26,SME,Ingredient/Supplier,95,A - High fit
+Doshion Polyscience Pvt. Ltd.,India,1J19,SME,Ingredient/Supplier,95,A - High fit
+Eastern Chemicals,India,2H26,SME,Ingredient/Supplier,95,A - High fit
+Element Chemilink Pvt Ltd,India,2B38,SME,Ingredient/Supplier,95,A - High fit
+Elppe Chemicals Pvt Ltd,India,2O53,SME,Ingredient/Supplier,95,A - High fit
+Esschem Pvt. Ltd.,India,2B03,SME,Ingredient/Supplier,95,A - High fit
+Expresolv Limited,India,1H44,SME,Ingredient/Supplier,95,A - High fit
+Fermentis Life Sciences Pvt. Ltd.,India,2L11,SME,Biotech/R&D,95,A - High fit
+Flagship Biotech International Pvt. Ltd.,India,1G59,SME,Biotech/R&D,95,A - High fit
+Flavaroma Flavours & Fragrances Pvt Ltd,India,1J34,SME,Ingredient/Supplier,95,A - High fit
+Gangotri Inorganic Pvt Ltd,India,1J38,SME,Ingredient/Supplier,95,A - High fit
+Global Calcium,India,2I48,SME,Ingredient/Supplier,95,A - High fit
+GLP Pharma Standards,India,2N55,SME,Ingredient/Supplier,95,A - High fit
+Glukem Biocare Pvt Ltd,India,2D53,SME,Biotech/R&D,95,A - High fit
+Hari Orgochem Pvt Ltd,India,1M63,SME,Ingredient/Supplier,95,A - High fit
+Harman Finochem Ltd.,India,2J47,SME,Ingredient/Supplier,95,A - High fit
+Health Biotech Ltd,India,1A20,SME,Biotech/R&D,95,A - High fit
+Hi Tech BioSciences India Pvt Ltd,India,1B37,SME,Biotech/R&D,95,A - High fit
+Himachal Polyolefins Ltd,India,1K38,SME,Ingredient/Supplier,95,A - High fit
+Hindustan Phosphates Pvt Ltd.,India,1K02,SME,Ingredient/Supplier,95,A - High fit
+Hindustan Platinum,India,2I08,SME,Ingredient/Supplier,95,A - High fit
+Honour Lab Limited,India,2K16,SME,Ingredient/Supplier,95,A - High fit
+Horster Lifescience Pvt Ltd,India,2N56,SME,Ingredient/Supplier,95,A - High fit
+HYGRO CHEMICALS PHARMTEK PVT LTD,India,2F53,SME,Ingredient/Supplier,95,A - High fit
+ICBio Clinical Research Pvt. Ltd.,India,1D62,SME,Biotech/R&D,95,A - High fit
+Imkemex Life Science Pvt Ltd,India,1H20,SME,Ingredient/Supplier,95,A - High fit
+Intech Organics Ltd,India,1M51,SME,Ingredient/Supplier,95,A - High fit
+Inventys Research Company Pvt. Ltd.,India,2K29,SME,Biotech/R&D,95,A - High fit
+Iris Ingredients,India,1K44,SME,Ingredient/Supplier,95,A - High fit
+Jay Finechem Private Limited,India,1L50,SME,Ingredient/Supplier,95,A - High fit
+Jigs Chemical Ltd,India,1G33,SME,Ingredient/Supplier,95,A - High fit
+K P Manish Global Ingredients Pvt Ltd,India,2B02,SME,Ingredient/Supplier,95,A - High fit
+Kalpsutra Chemicals Pvt Ltd,India,1G46,SME,Ingredient/Supplier,95,A - High fit
+Kalyani Mine Products Pvt Ltd,India,1J33,SME,Ingredient/Supplier,95,A - High fit
+Kanchan Rasyan,India,1K42,SME,Ingredient/Supplier,95,A - High fit
+Kenko Corporation India Pvt. Ltd,India,2H02,SME,Ingredient/Supplier,95,A - High fit
+Kimia Biosciences Limited,India,2C38,SME,Biotech/R&D,95,A - High fit
+KK India Petroleum Specialties Pvt Ltd,India,1J28,SME,Ingredient/Supplier,95,A - High fit
+Koel Colours Pvt Ltd.,India,1I34,SME,Ingredient/Supplier,95,A - High fit
+Krishna Enzytech / Collagen Lifesciences,India,2L13,SME,Biotech/R&D,95,A - High fit
+Kumar Organics Products Ltd,India,2F43,SME,Ingredient/Supplier,95,A - High fit
+Lake Chemicals Pvt Ltd,India,2B47,SME,Ingredient/Supplier,95,A - High fit
+LIFESPAN PRIVATE LIMITED,India,1F52,SME,Ingredient/Supplier,95,A - High fit
+Lohum Catalysts Pvt Ltd,India,2J25,SME,Ingredient/Supplier,95,A - High fit
+Lucent Biotech Ltd,India,1C62,SME,Biotech/R&D,95,A - High fit
+Lux Flavours,India,1G01,SME,Ingredient/Supplier,95,A - High fit
+MacChem Products (India) Pvt. Ltd.,India,2H51,SME,Ingredient/Supplier,95,A - High fit
+Malhotra Organic Chemicals,India,1M45,SME,Ingredient/Supplier,95,A - High fit
+Maple Biotech Pvt Ltd,India,1I44,SME,Biotech/R&D,95,A - High fit
+Marine Hydrocolloids,India,2J57,SME,Ingredient/Supplier,95,A - High fit
+Maruti Petrochem,India,1M61,SME,Ingredient/Supplier,95,A - High fit
+Mascot Health Series Pvt. Ltd,India,1A42,SME,Ingredient/Supplier,95,A - High fit
+Maya Biotech Pvt Ltd,India,1D30,SME,Biotech/R&D,95,A - High fit
+Merit Organics Ltd,India,1G53,SME,Ingredient/Supplier,95,A - High fit
+Meteoric Biopharmaceuticals Pvt Ltd,India,2A10,SME,Biotech/R&D,95,A - High fit
+Micro Orgo Chem,India,2A16,SME,Ingredient/Supplier,95,A - High fit
+MLA Industries Private Limited,India,1M54,SME,Ingredient/Supplier,95,A - High fit
+Mobelchem Specialty Pvt Ltd,India,1K62,SME,Ingredient/Supplier,95,A - High fit
+Modern Fine Chemicals - Lanolin,India,1J41,SME,Ingredient/Supplier,95,A - High fit
+Molkem Chemicals,India,2I25,SME,Ingredient/Supplier,95,A - High fit
+MSB Chemical Ltd,India,1M50,SME,Ingredient/Supplier,95,A - High fit
+MSC Chemicals,India,2G15,SME,Ingredient/Supplier,95,A - High fit
+Nandlal Bankatlal Pvt Ltd,India,2K43,SME,Ingredient/Supplier,95,A - High fit
+Neelikon Food Dyes And Chemicals Limited,India,1J44,SME,Ingredient/Supplier,95,A - High fit
+Neelkanth Finechem LLP,India,1M51,SME,Ingredient/Supplier,95,A - High fit
+Neelkanth Minechem,India,1L34,SME,Ingredient/Supplier,95,A - High fit
+Neer Chemicals,India,2O55,SME,Ingredient/Supplier,95,A - High fit
+Neocat Pvt Ltd,India,2J24,SME,Ingredient/Supplier,95,A - High fit
+NGL Fine Chem Ltd,India,2L48,SME,Ingredient/Supplier,95,A - High fit
+Nishchem International Pvt Ltd,India,2J59,SME,Ingredient/Supplier,95,A - High fit
+Norex Flavours Pvt Ltd,India,2A33,SME,Ingredient/Supplier,95,A - High fit
+Nosch Labs Pvt. Ltd.,India,2H25,SME,Ingredient/Supplier,95,A - High fit
+Novo Excipients Pvt Ltd.,India,1K21,SME,Ingredient/Supplier,95,A - High fit
+P.D. Polychem Pvt. Ltd.,India,2I38,SME,Ingredient/Supplier,95,A - High fit
+Pacific Organics Pvt Ltd,India,1M57,SME,Ingredient/Supplier,95,A - High fit
+Panchsheel Organics Ltd.,India,2K44,SME,Ingredient/Supplier,95,A - High fit
+Patel Chem Specialities P Ltd,India,1M46,SME,Ingredient/Supplier,95,A - High fit
+Pellucid Lifesciences Pvt Ltd,India,2A30,SME,Biotech/R&D,95,A - High fit
+Pharmonix Biologicals Pvt Ltd,India,1I15,SME,Biotech/R&D,95,A - High fit
+Pioma Chemicals,India,1J02,SME,Ingredient/Supplier,95,A - High fit
+Plica Vaccines Pvt Ltd,India,1B46,SME,Biotech/R&D,95,A - High fit
+Praanaa Discoveries Pvt Ltd,India,1K26,SME,Biotech/R&D,95,A - High fit
+Pragna Group,India,1G54,SME,Ingredient/Supplier,95,A - High fit
+Prasol Chemicals Pvt Ltd,India,1G43,SME,Ingredient/Supplier,95,A - High fit
+Premier Intermediates Ltd,India,1K61,SME,Ingredient/Supplier,95,A - High fit
+Pure Chem Pvt Ltd,India,2B60,SME,Ingredient/Supplier,95,A - High fit
+Puresynth Research Chemicals Pvt Ltd,India,2H60,SME,Ingredient/Supplier,95,A - High fit
+R L Fine Chem Pvt. Ltd,India,2A19,SME,Ingredient/Supplier,95,A - High fit
+R. R. Innovative Pvt Ltd,India,1J58,SME,Ingredient/Supplier,95,A - High fit
+Ravian Life Science Pvt. Ltd,India,1F64,SME,Ingredient/Supplier,95,A - High fit
+Real Chemsys Products Pvt Limited,India,1G58,SME,Ingredient/Supplier,95,A - High fit
+Rely Chem,India,2C58,SME,Ingredient/Supplier,95,A - High fit
+Roha Dyechem Pvt Ltd,India,1I41,SME,Ingredient/Supplier,95,A - High fit
+RP Industries,India,2B59,SME,Ingredient/Supplier,95,A - High fit
+S. A. Ingredients Private Limited,India,1I29,SME,Ingredient/Supplier,95,A - High fit
+S. K. CHEMICAL INDUSTRIES (MUMBAI) PVT LTD,India,1L63,SME,Ingredient/Supplier,95,A - High fit
+Sabiha Research & Development Ltd,India,1L62,SME,Biotech/R&D,95,A - High fit
+Safecon Lifesciences Pvt Ltd,India,1B21,SME,Ingredient/Supplier,95,A - High fit
+Salicylates & Chemicals (P) Ltd,India,1H09,SME,Ingredient/Supplier,95,A - High fit
+Salvi Chemical Industries Ltd,India,2C55,SME,Ingredient/Supplier,95,A - High fit
+Sandhya Group,India,1H37,SME,Ingredient/Supplier,95,A - High fit
+Sanzyme Biologics Pvt Ltd,India,2F58,SME,Biotech/R&D,95,A - High fit
+Sarv Bio Labs Pvt Ltd,India,2J37,SME,Biotech/R&D,95,A - High fit
+Scope Ingredients Pvt Ltd,India,1G10,SME,Ingredient/Supplier,95,A - High fit
+SFA Food And Pharma Ingredients Pvt Ltd,India,1K27,SME,Ingredient/Supplier,95,A - High fit
+Shivangan Food and Pharma,India,1J42,SME,Ingredient/Supplier,95,A - High fit
+Shree Ganesh Chemicals,India,1F44,SME,Ingredient/Supplier,95,A - High fit
+3F Industries Limited,India,1M58,SME,Pharma/API Mfr,90,A - High fit
+A&C Pharma Specialities LLP,India,2B25,SME,Pharma/API Mfr,90,A - High fit
+Aalidhra Pharmachem Pvt. Ltd.,India,2A59,SME,Pharma/API Mfr,90,A - High fit
+Abhisheik Formulations Pvt Ltd,India,1C63,SME,Pharma/API Mfr,90,A - High fit
+Able Pharma,India,1C58,SME,Pharma/API Mfr,90,A - High fit
+Acme Lifetech LLP,India,1B56,SME,Pharma/API Mfr,90,A - High fit
+Activin Chemicals and Pharmaceuticals Pvt Ltd,India,1B64,SME,Pharma/API Mfr,90,A - High fit
+Admac Lifesciences Ltd,India,1C56,SME,Pharma/API Mfr,90,A - High fit
+Agron Remedies Pvt. Ltd.,India,1F60,SME,Pharma/API Mfr,90,A - High fit
+Alivus Lifesciences Ltd,India,2D05,SME,Pharma/API Mfr,90,A - High fit
+Alka Laboratories Private Ltd.,India,2F59,SME,Pharma/API Mfr,90,A - High fit
+Alkaloids Pvt Ltd,India,2F47,SME,Pharma/API Mfr,90,A - High fit
+Allchem Lifescience Ltd,India,1H54,SME,Pharma/API Mfr,90,A - High fit
+Allcure Remedies,India,1C49,SME,Pharma/API Mfr,90,A - High fit
+AMGIS LIFESCIENCE LTD,India,2K52,SME,Pharma/API Mfr,90,A - High fit
+Ami Lifescience Pvt. Ltd.,India,2C19,SME,Pharma/API Mfr,90,A - High fit
+Amnos Lifescience Pvt Ltd,India,1F50,SME,Pharma/API Mfr,90,A - High fit
+Anlon Healthcare Pvt. Ltd.,India,2B19,SME,Pharma/API Mfr,90,A - High fit
+Anuh Pharma Ltd,India,2H29,SME,Pharma/API Mfr,90,A - High fit
+APC Pharmaceuticals & Chemicals,India,2J27,SME,Pharma/API Mfr,90,A - High fit
+Apitoria Pharma Pvt Ltd,India,2H18,SME,Pharma/API Mfr,90,A - High fit
+Aquadry Pharma Pvt Ltd,India,1H29,SME,Pharma/API Mfr,90,A - High fit
+Archerchem Healthcare Ltd,India,2L52,SME,Pharma/API Mfr,90,A - High fit
+Aurochem Laboratories (I) Pvt. Ltd,India,1B44,SME,Pharma/API Mfr,90,A - High fit
+Axa Parenterals Ltd,India,1C44,SME,Pharma/API Mfr,90,A - High fit
+Bacfo Pharmaceuticals India Ltd,India,1D43,SME,Pharma/API Mfr,90,A - High fit
+Bal Pharma Ltd,India,1A36,SME,Pharma/API Mfr,90,A - High fit
+Balaji Steroids & Hormones Pvt Ltd,India,2L59,SME,Pharma/API Mfr,90,A - High fit
+Basil Drugs and Pharmaceuticals Pvt,India,2G55,SME,Pharma/API Mfr,90,A - High fit
+BDR Pharmaceuticals International Pvt Ltd,India,2F26,SME,Pharma/API Mfr,90,A - High fit
+Beta Drugs Ltd,India,1C03,SME,Pharma/API Mfr,90,A - High fit
+Bharat Sterile Pvt Ltd,India,2N47,SME,Pharma/API Mfr,90,A - High fit
+Bioaltus Pharmaceuticals Pvt Ltd,India,1B13,SME,Pharma/API Mfr,90,A - High fit
+Biodeal Pharmaceuticals Ltd.,India,1B15,SME,Pharma/API Mfr,90,A - High fit
+Brooks Laboratories Limited,India,1C40,SME,Pharma/API Mfr,90,A - High fit
+Calrax Healthcare Pvt Ltd,India,1C63,SME,Pharma/API Mfr,90,A - High fit
+Canton Laboratories Pvt. Ltd,India,2C48,SME,Pharma/API Mfr,90,A - High fit
+Cdymax (India) Pharma Pvt. Ltd.,India,2J48,SME,Pharma/API Mfr,90,A - High fit
+Central Drug House,India,2F44,SME,Pharma/API Mfr,90,A - High fit
+Cerata Pharmaceuticals LLP,India,2L47,SME,Pharma/API Mfr,90,A - High fit
+Chemino Pharma Ltd,India,2N51,SME,Pharma/API Mfr,90,A - High fit
+Chemox Pharma Pvt Ltd,India,2H54,SME,Pharma/API Mfr,90,A - High fit
+Ciron Drugs & Pharmaceuticals Pvt Ltd,India,1F45,SME,Pharma/API Mfr,90,A - High fit
+Cleargreens Pharmaceuticals Pvt. Ltd.,India,2K10,SME,Pharma/API Mfr,90,A - High fit
+Coat & Coat Pharma Pvt Ltd,India,1M33,SME,Pharma/API Mfr,90,A - High fit
+Combitic Global Caplet Pvt Ltd,India,1C21,SME,Pharma/API Mfr,90,A - High fit
+Consern Pharma Ltd,India,1G45,SME,Pharma/API Mfr,90,A - High fit
+Copmed Pharmaceuticals Pvt Ltd,India,1C16,SME,Pharma/API Mfr,90,A - High fit
+Coral Drugs Pvt. Ltd.,India,2F48,SME,Pharma/API Mfr,90,A - High fit
+Corel Pharma Chem,India,1J22,SME,Pharma/API Mfr,90,A - High fit
+Curetech Formulations Pvt Ltd,India,1A62,SME,Pharma/API Mfr,90,A - High fit
+Daffodil Pharmachem Pvt Ltd,India,1I43,SME,Pharma/API Mfr,90,A - High fit
+Dayaram Healthcare,India,1I38,SME,Pharma/API Mfr,90,A - High fit
+Dhruv Remedies Pvt Ltd,India,1L58,SME,Pharma/API Mfr,90,A - High fit
+Doyo Remedies Pvt Ltd,India,1A29,SME,Pharma/API Mfr,90,A - High fit
+DPB Pharmaceuticals Ltd,India,2G26,SME,Pharma/API Mfr,90,A - High fit
+Embellish Pharmatech Pvt. Ltd.,India,1K30,SME,Pharma/API Mfr,90,A - High fit
+Envee Drugs Pvt Ltd.,India,2B01,SME,Pharma/API Mfr,90,A - High fit
+Esson Pharma Pvt Ltd,India,2K53,SME,Pharma/API Mfr,90,A - High fit
+Euploid Pharmaceuticals Pvt Ltd,India,1A52,SME,Pharma/API Mfr,90,A - High fit
+Evolet Pharmaceutical Pvt Ltd,India,1C48,SME,Pharma/API Mfr,90,A - High fit
+Exemed Pharmaceuticals,India,1C38,SME,Pharma/API Mfr,90,A - High fit
+Farmachem Life Pvt Ltd,India,2D60,SME,Pharma/API Mfr,90,A - High fit
+Fido Pharma Pvt. Ltd.,India,2A20,SME,Pharma/API Mfr,90,A - High fit
+Finecure Pharmaceuticals Ltd.,India,1B16,SME,Pharma/API Mfr,90,A - High fit
+Flax Laboratories Pvt Ltd,India,2B37,SME,Pharma/API Mfr,90,A - High fit
+Fortune Pharmaceuticals India Pvt Ltd,India,1A45,SME,Pharma/API Mfr,90,A - High fit
+Galaxy Laboratories Pvt Ltd,India,1H59,SME,Pharma/API Mfr,90,A - High fit
+Gangwal Healthcare Private Limited,India,1I10,SME,Pharma/API Mfr,90,A - High fit
+Getwell Pharma India Pvt Ltd,India,1A41,SME,Pharma/API Mfr,90,A - High fit
+Global Pharma,India,2J52,SME,Pharma/API Mfr,90,A - High fit
+Globela Pharma Pvt Ltd,India,1C33,SME,Pharma/API Mfr,90,A - High fit
+Gonane Pharma,India,2M48,SME,Pharma/API Mfr,90,A - High fit
+Gracious Pharmaceuticals Pvt Ltd,India,1F56,SME,Pharma/API Mfr,90,A - High fit
+Hanuchem Laboratories,India,1D41,SME,Pharma/API Mfr,90,A - High fit
+Hema Pharmaceuticals Pvt. Ltd.,India,2M58,SME,Pharma/API Mfr,90,A - High fit
+Higgs Healthcare Ltd,India,1A46,SME,Pharma/API Mfr,90,A - High fit
+Hiral Labs Ltd,India,1B41,SME,Pharma/API Mfr,90,A - High fit
+Hitech Formulation Pvt Ltd,India,1C46,SME,Pharma/API Mfr,90,A - High fit
+HNV Pharma Limited,India,1B52,SME,Pharma/API Mfr,90,A - High fit
+HRV Global Lifesciences Pvt Ltd,India,2I26,SME,Pharma/API Mfr,90,A - High fit
+I M Healthcare Pvt Ltd,India,1B29,SME,Pharma/API Mfr,90,A - High fit
+Ideal Cures Pvt Ltd,India,1G26,SME,Pharma/API Mfr,90,A - High fit
+Indisuan Pharmaceuticals Pvt Ltd,India,2A29,SME,Pharma/API Mfr,90,A - High fit
+Infinium Pharmachem Ltd,India,2K60,SME,Pharma/API Mfr,90,A - High fit
+Inhalation Health Pvt Ltd,India,2G30,SME,Pharma/API Mfr,90,A - High fit
+Innova Captab Ltd,India,1F21,SME,Pharma/API Mfr,90,A - High fit
+Invision Pharma Ltd,India,1B25,SME,Pharma/API Mfr,90,A - High fit
+Iskon Remedies,India,1A23,SME,Pharma/API Mfr,90,A - High fit
+Jai Lara Drugs Private Limited,India,2J53,SME,Pharma/API Mfr,90,A - High fit
+Jamkas Pharmaceuticals Pvt Ltd,India,1A58,SME,Pharma/API Mfr,90,A - High fit
+Jenerx Pharma Soultions Pvt Ltd,India,2M53,SME,Pharma/API Mfr,90,A - High fit
+Jinay Pharmaceuticals Pvt Ltd,India,1H57,SME,Pharma/API Mfr,90,A - High fit
+K A Malle Pharmaceuticals Ltd.,India,2D29,SME,Pharma/API Mfr,90,A - High fit
+Kekule Pharma Limited,India,2L37,SME,Pharma/API Mfr,90,A - High fit
+Kesar Drugs Pvt Ltd,India,1L49,SME,Pharma/API Mfr,90,A - High fit
+Krisba Healthcare Pvt Ltd,India,2L05,SME,Pharma/API Mfr,90,A - High fit
+La Renon Healthcare Private Limited,India,1A38,SME,Pharma/API Mfr,90,A - High fit
+Life Chem Pharma,India,2A60,SME,Pharma/API Mfr,90,A - High fit
+Livkon Pharmaceuticals Pvt Ltd,India,1C28,SME,Pharma/API Mfr,90,A - High fit
+Livmore Life Sciences Pvt Ltd,India,2L54,SME,Pharma/API Mfr,90,A - High fit
+Logos Pharma,India,1A26,SME,Pharma/API Mfr,90,A - High fit
+M.B. Sugars & Pharmaceuticals Pvt Ltd,India,1G20,SME,Pharma/API Mfr,90,A - High fit
+Maharshi Pharma Chem Pvt Ltd,India,2H52,SME,Pharma/API Mfr,90,A - High fit
+Mahima Life sciences Pvt Ltd,India,2K47,SME,Pharma/API Mfr,90,A - High fit
+Mahrshee Laboratories Pvt Ltd,India,2C60,SME,Pharma/API Mfr,90,A - High fit
+Malladi Drugs and Pharmaceuticals Ltd.,India,2I29,SME,Pharma/API Mfr,90,A - High fit
+Marc Laboratories Ltd.,India,1A28,SME,Pharma/API Mfr,90,A - High fit
+Matrix Pharma Corp,India,2H16,SME,Pharma/API Mfr,90,A - High fit
+Meck Pharmaceuticals & Chemicals Pvt Ltd,India,2B46,SME,Pharma/API Mfr,90,A - High fit
+Medi Pharma Drug House,India,2G03,SME,Pharma/API Mfr,90,A - High fit
+Medilux Laboratories Pvt Ltd,India,2K34,SME,Pharma/API Mfr,90,A - High fit
+Meenaxy Pharma Pvt Ltd,India,2N43,SME,Pharma/API Mfr,90,A - High fit
+Megsan Labs Pvt Ltd,India,1L64,SME,Pharma/API Mfr,90,A - High fit
+MEHTA API PVT LTD,India,2M52,SME,Pharma/API Mfr,90,A - High fit
+Mehta Medicare Pvt Ltd,India,2A25,SME,Pharma/API Mfr,90,A - High fit
+Mehta Pharmaceutical Industries,India,2F29,SME,Pharma/API Mfr,90,A - High fit
+Melody Healthcare Pvt. Ltd.,India,2K37,SME,Pharma/API Mfr,90,A - High fit
+Meridian Medicare Ltd,India,1A33,SME,Pharma/API Mfr,90,A - High fit
+Metrochem API Pvt Ltd.,India,2C29,SME,Pharma/API Mfr,90,A - High fit
+Microwin Labs Pvt Ltd,India,1B49,SME,Pharma/API Mfr,90,A - High fit
+MLM Pharma (P) Ltd,India,2J58,SME,Pharma/API Mfr,90,A - High fit
+Mody Chemi Pharma Ltd,India,1I49,SME,Pharma/API Mfr,90,A - High fit
+MSC Amino Pharma Pvt Ltd,India,2G17,SME,Pharma/API Mfr,90,A - High fit
+MSN Laboratories Pvt. Ltd.,India,1D16,SME,Pharma/API Mfr,90,A - High fit
+Multani Pharmaceuticals Ltd,India,1C52,SME,Pharma/API Mfr,90,A - High fit
+Nam Group Of Industries Pvt Ltd,India,2L55,SME,Pharma/API Mfr,90,A - High fit
+Nanz Med Science Pharma Pvt Ltd,India,1F25,SME,Pharma/API Mfr,90,A - High fit
+Naxcuure Healthcare Ltd,India,1C42,SME,Pharma/API Mfr,90,A - High fit
+Nitika Pharmaceutical Specialities Pvt Ltd,India,1I22,SME,Pharma/API Mfr,90,A - High fit
+Novapure Healthcare Pvt Ltd,India,1I57,SME,Pharma/API Mfr,90,A - High fit
+Oceanic Pharmachem Pvt. Ltd.,India,2C15,SME,Pharma/API Mfr,90,A - High fit
+Om Pharmaceutical Industries,India,2G54,SME,Pharma/API Mfr,90,A - High fit
+Orbit Lifescience,India,1B28,SME,Pharma/API Mfr,90,A - High fit
+Orex Pharma Pvt Ltd,India,2K12,SME,Pharma/API Mfr,90,A - High fit
+Orgo Pharma & Fuels,India,2L56,SME,Pharma/API Mfr,90,A - High fit
+Osper Formulations Pvt Ltd,India,1C53,SME,Pharma/API Mfr,90,A - High fit
+Prachem Laboratories Pvt Ltd,India,2H56,SME,Pharma/API Mfr,90,A - High fit
+Prachin Pharmachem Pvt Ltd,India,1I06,SME,Pharma/API Mfr,90,A - High fit
+Qalys Pharma LLP,India,1A55,SME,Pharma/API Mfr,90,A - High fit
+Quad Lifesciences (P) Ltd,India,2N45,SME,Pharma/API Mfr,90,A - High fit
+Qualikems Lifesciences Pvt Ltd,India,1G64,SME,Pharma/API Mfr,90,A - High fit
+Rakshit Pharmaceuticals Limited,India,2F25,SME,Pharma/API Mfr,90,A - High fit
+Rampex Labs Pvt Ltd,India,2C61,SME,Pharma/API Mfr,90,A - High fit
+Raspa Pharma Pvt Ltd,India,2B62,SME,Pharma/API Mfr,90,A - High fit
+Ratnatris Pharmaceuticals Pvt Ltd,India,1B30,SME,Pharma/API Mfr,90,A - High fit
+Relco Pharma Chem Pvt Ltd,India,1I37,SME,Pharma/API Mfr,90,A - High fit
+Rivpra Formulations Pvt. Ltd.,India,1B01,SME,Pharma/API Mfr,90,A - High fit
+Rosefinch Pharmaceutique Pvt Ltd,India,1A39,SME,Pharma/API Mfr,90,A - High fit
+Royal Pharma,India,2F56,SME,Pharma/API Mfr,90,A - High fit
+Rraynex Pharmaceuticals Pvt Ltd,India,1A50,SME,Pharma/API Mfr,90,A - High fit
+Ruskin ChemiPharm,India,2F33,SME,Pharma/API Mfr,90,A - High fit
+S. A. Pharmachem Pvt. Ltd.,India,1G19,SME,Pharma/API Mfr,90,A - High fit
+Sagar Life Sciences Pvt Ltd,India,1G50,SME,Pharma/API Mfr,90,A - High fit
+Salud Care Group of Companies,India,1B19,SME,Pharma/API Mfr,90,A - High fit
+Salus Pharmaceuticals,India,2J43,SME,Pharma/API Mfr,90,A - High fit
+Salvavidas Pharmaceuticals Pvt Ltd,India,1F53,SME,Pharma/API Mfr,90,A - High fit
+Sanctus Global Formulations Ltd,India,1F16,SME,Pharma/API Mfr,90,A - High fit
+Sanjivani Pharma,India,2C52,SME,Pharma/API Mfr,90,A - High fit
+Saptagir Laboratories Pvt. Ltd.,India,2I44,SME,Pharma/API Mfr,90,A - High fit
+Scott-Edil Pharmacia Ltd,India,1D22,SME,Pharma/API Mfr,90,A - High fit
+Sekhmet Pharmaventures Pvt. Ltd.,India,2I06,SME,Pharma/API Mfr,90,A - High fit
+Shakti Lifescience Pvt Ltd,India,2F16,SME,Pharma/API Mfr,90,A - High fit
+Shamshree Lifesciences Ltd,India,1D37,SME,Pharma/API Mfr,90,A - High fit
+Shodhana Laboratories Pvt Ltd,India,2G01,SME,Pharma/API Mfr,90,A - High fit
+CCCMHPIE,China,2G38 & 2G44,SME,Ingredient/Supplier,83,A - High fit
+"Hangzhou Proserre Chemical Co.,Ltd.",China,2M54,SME,Ingredient/Supplier,83,A - High fit
+Amster Microcell Private Limited,India,1L38,SME,Equipment/Tech,80,A - High fit
+Bharat Coats,India,1L44,SME,Equipment/Tech,80,A - High fit
+Capsugel Healthcare Private Limited,India,1H10,SME,Equipment/Tech,80,A - High fit
+Catalogic Technologies LLP,India,1H64,SME,Equipment/Tech,80,A - High fit
+Cocreate Global Technologies Pvt Ltd,India,1A51,SME,Equipment/Tech,80,A - High fit
+Daicel Chiral Technologies (India) Pvt Ltd,India,1A34,Enterprise,CDMO/CRO,80,A - High fit
+Dynarx Technology (India) Ltd,India,2K30,SME,Equipment/Tech,80,A - High fit
+Grodium Technologies Pvt Ltd,India,1B54,SME,Equipment/Tech,80,A - High fit
+Himedia Laboratories Pvt. Ltd.,India,1D42,SME,Equipment/Tech,80,A - High fit
+Indo Rama Engineers,India,1B27,SME,Equipment/Tech,80,A - High fit
+Industrial Metal Powders ( I ) Pvt.Ltd,India,2A32,SME,Equipment/Tech,80,A - High fit
+Influx Healthtech Ltd.,India,2C43,SME,Equipment/Tech,80,A - High fit
+Micron Platers,India,2L44,SME,Equipment/Tech,80,A - High fit
+Om Sai Pharma Pack,India,1B05,SME,Equipment/Tech,80,A - High fit
+Piramal Pharma Solutions,India,2C33,Enterprise,CDMO/CRO,80,A - High fit
+Pontika Aerotech Limited,India,1D10,SME,Equipment/Tech,80,A - High fit
+R.S. Foils Pvt Ltd,India,1B57,SME,Equipment/Tech,80,A - High fit
+"Beijing Lunarsun Pharmaceutical Co., Ltd.",China,2A47,SME,Pharma/API Mfr,78,A - High fit
+BLD Pharmatech (India) Pvt Ltd,China,1H50,SME,Pharma/API Mfr,78,A - High fit
+AAK India Private Limited,India,1J43,Enterprise,Ingredient/Supplier,75,A - High fit
+Advanced Enzyme Technologies Ltd,India,2C25,Enterprise,Biotech/R&D,75,A - High fit
+Advenza Global Limited,India,1F57,Enterprise,Ingredient/Supplier,75,A - High fit
+AGC Asia Pacific India Pvt. Ltd.,India,2B43,Enterprise,Ingredient/Supplier,75,A - High fit
+Ambe Phytoextracts Pvt Ltd,India,2J15,SME,Nutraceutical/Herbal,75,A - High fit
+Arihantanam Lifecare Pvt Ltd,India,2I57,SME,Nutraceutical/Herbal,75,A - High fit
+Asian Flavours & Fragrances Bombay,India,1K28,SME,Nutraceutical/Herbal,75,A - High fit
+Azelis (India) Pvt Ltd,India,1H38,Enterprise,Ingredient/Supplier,75,A - High fit
+BASF India Limited,India,1H30,Enterprise,Ingredient/Supplier,75,A - High fit
+Bio-gen Extracts Pvt Ltd,India,2I10,SME,Nutraceutical/Herbal,75,A - High fit
+Bioextract,India,2J02,SME,Nutraceutical/Herbal,75,A - High fit
+Bluecraft Agro Pvt Ltd,India,1K16,SME,Nutraceutical/Herbal,75,A - High fit
+Botanic Healthcare Pvt. Ltd.,India,2K17,SME,Nutraceutical/Herbal,75,A - High fit
+Brenntag Ingredients (India) Pvt Ltd,India,1J30,Enterprise,Ingredient/Supplier,75,A - High fit
+Clariant India Pvt Ltd,India,1I16,Enterprise,Ingredient/Supplier,75,A - High fit
+CMG Herbals,India,2K59,SME,Nutraceutical/Herbal,75,A - High fit
+Colorcon Asia Pvt Ltd,India,1I04,Enterprise,Ingredient/Supplier,75,A - High fit
+Croda India Company Pvt. Ltd.,India,1H21,Enterprise,Ingredient/Supplier,75,A - High fit
+Deepak Fertilisers and Petrochemicals Corp Ltd,India,1K29,Enterprise,Ingredient/Supplier,75,A - High fit
+Diligent Life Care,India,2C51,SME,Nutraceutical/Herbal,75,A - High fit
+DuPont,India,1J37,Enterprise,Ingredient/Supplier,75,A - High fit
+Elvia Care Pvt Ltd,India,1A25,SME,Nutraceutical/Herbal,75,A - High fit
+"Ennature Biopharma, A division of India Glycols Ltd",India,2B36,Enterprise,Biotech/R&D,75,A - High fit
+Evonik India Pvt. Ltd.,India,1J15,Enterprise,Ingredient/Supplier,75,A - High fit
+Fermenta Biotech Limited,India,2K38,Enterprise,Biotech/R&D,75,A - High fit
+Gattefosse India Pvt. Ltd.,India,1H25,Enterprise,Ingredient/Supplier,75,A - High fit
+Glowria Lifecare Pvt Ltd,India,1C57,SME,Nutraceutical/Herbal,75,A - High fit
+Healthcaps India Ltd,India,1D39,SME,Nutraceutical/Herbal,75,A - High fit
+Herbal Creations,India,2J19,SME,Nutraceutical/Herbal,75,A - High fit
+Herbo Nutra Extract Private Limited,India,2J17,SME,Nutraceutical/Herbal,75,A - High fit
+HFL Healthcare And Wellness Pvt Ltd,India,1A54,SME,Nutraceutical/Herbal,75,A - High fit
+Himalayan Nutraceuticals Pvt Ltd,India,2K11,SME,Nutraceutical/Herbal,75,A - High fit
+Hindustan Mint & Agro Products Pvt. Ltd.,India,2K06,SME,Nutraceutical/Herbal,75,A - High fit
+JK Botanicals Pvt Ltd,India,2K10,SME,Nutraceutical/Herbal,75,A - High fit
+JRS Pharma,India,1H16,Enterprise,Ingredient/Supplier,75,A - High fit
+Jubilant Ingrevia Ltd,India,1I26,Enterprise,Ingredient/Supplier,75,A - High fit
+K. Patel Phyto Extractions Pvt Ltd,India,2I16,SME,Nutraceutical/Herbal,75,A - High fit
+Konark Herbals & Health Care Pvt Ltd,India,2I20,SME,Nutraceutical/Herbal,75,A - High fit
+Kuraray India Pvt Ltd,India,1I63,Enterprise,Ingredient/Supplier,75,A - High fit
+Lactonova Nutripharm Pvt. Ltd.,India,1A61,SME,Nutraceutical/Herbal,75,A - High fit
+Livlong Nutraceuticals Ltd,India,2K09,SME,Nutraceutical/Herbal,75,A - High fit
+Lotus Nutra Herbs,India,2J22,SME,Nutraceutical/Herbal,75,A - High fit
+Merck Life Science Pvt Ltd,India,1I28,Enterprise,Ingredient/Supplier,75,A - High fit
+Natural Capsules Ltd,India,2I58,SME,Nutraceutical/Herbal,75,A - High fit
+Natural Remedies Pvt Ltd,India,2J18,SME,Nutraceutical/Herbal,75,A - High fit
+Nitta Gelatin India Ltd,India,1C29,Enterprise,Ingredient/Supplier,75,A - High fit
+Nutralike Formulation Pvt Ltd,India,1A63,SME,Nutraceutical/Herbal,75,A - High fit
+Nutriley Healthcare Pvt. Ltd.,India,1A15,SME,Nutraceutical/Herbal,75,A - High fit
+Prakruti Products Pvt Ltd,India,1C30,SME,Nutraceutical/Herbal,75,A - High fit
+Psychocare Health Pvt Ltd.,India,1B53,SME,Nutraceutical/Herbal,75,A - High fit
+Rumit Life Care,India,2C53,SME,Nutraceutical/Herbal,75,A - High fit
+S. D. Fine Chem Limited,India,1M32,Enterprise,Ingredient/Supplier,75,A - High fit
+Shankar Nutricon Private Limited,India,2K15,SME,Nutraceutical/Herbal,75,A - High fit
+Aarti Pharmalabs Ltd,India,2F38,Enterprise,Pharma/API Mfr,70,A - High fit
+ACE International Limited,India,2F18,Enterprise,Pharma/API Mfr,70,A - High fit
+Aether Industries Limited,India,1D44,Enterprise,Pharma/API Mfr,70,A - High fit
+Akums Drugs & Pharmaceuticals Limited,India,1D01,Enterprise,Pharma/API Mfr,70,A - High fit
+Alembic Pharmaceuticals Limited,India,2H33,Enterprise,Pharma/API Mfr,70,A - High fit
+Anupam Rasayan India Ltd,India,1J46,Enterprise,Pharma/API Mfr,70,A - High fit
+Atul Limited,India,1H46,Enterprise,Pharma/API Mfr,70,A - High fit
+Auro Laboratories Limited,India,2B30,Enterprise,Pharma/API Mfr,70,A - High fit
+Bajaj Healthcare Ltd,India,2H06,Enterprise,Pharma/API Mfr,70,A - High fit
+Bliss GVS Pharma Ltd.,India,1C34,Enterprise,Pharma/API Mfr,70,A - High fit
+Cadila Pharmaceuticals Limited,India,2K54,Enterprise,Pharma/API Mfr,70,A - High fit
+Calyx Chemicals & Pharmaceuticals Ltd,India,2M47,Enterprise,Pharma/API Mfr,70,A - High fit
+Central Drug House (P) Ltd,India,1L46,Enterprise,Pharma/API Mfr,70,A - High fit
+Century Pharmaceuticals Ltd,India,2G33,Enterprise,Pharma/API Mfr,70,A - High fit
+Concord Biotech Ltd,India,2J29,Enterprise,Pharma/API Mfr,70,A - High fit
+Divis Laboratories Limited,India,2J38,Enterprise,Pharma/API Mfr,70,A - High fit
+Dr. Reddys Laboratories Ltd,India,2G02,Enterprise,Pharma/API Mfr,70,A - High fit
+Gandhar Oil Refinery (India) Ltd,India,1J57,Enterprise,Pharma/API Mfr,70,A - High fit
+Gufic Biosciences Ltd,India,1B09,Enterprise,Pharma/API Mfr,70,A - High fit
+Hab Pharmaceuticals and Research Ltd,India,1B39,Enterprise,Pharma/API Mfr,70,A - High fit
+Hamdard Laboratories India,India,1B50,Enterprise,Pharma/API Mfr,70,A - High fit
+Hetero Labs Limited,India,2H04,Enterprise,Pharma/API Mfr,70,A - High fit
+HOF Pharmaceuticals Ltd,India,1B58,Enterprise,Pharma/API Mfr,70,A - High fit
+Indo Amines Ltd,India,1I66,Enterprise,Pharma/API Mfr,70,A - High fit
+IOL Chemicals and Pharmaceuticals Limited,India,2H10,Enterprise,Pharma/API Mfr,70,A - High fit
+Kores(India) Limited - Pharmaceuticals & Chemicals Division,India,2I53,Enterprise,Pharma/API Mfr,70,A - High fit
+Lactose India Limited,India,1G29,Enterprise,Pharma/API Mfr,70,A - High fit
+Lee Pharma Ltd.,India,2A15,Enterprise,Pharma/API Mfr,70,A - High fit
+Loxim Industries Limited,India,2N53,Enterprise,Pharma/API Mfr,70,A - High fit
+Meghmani LLP,India,2I33,Enterprise,Pharma/API Mfr,70,A - High fit
+Morepen Laboratories Limited,India,2A03,Enterprise,Pharma/API Mfr,70,A - High fit
+Neogen Chemicals Ltd.,India,1H34,Enterprise,Pharma/API Mfr,70,A - High fit
+Neon Laboratories Ltd,India,1D29,Enterprise,Pharma/API Mfr,70,A - High fit
+Neuland Laboratories Ltd.,India,2D38,Enterprise,Pharma/API Mfr,70,A - High fit
+Rajasthan Antibiotics Ltd.,India,2I52,Enterprise,Pharma/API Mfr,70,A - High fit
+Sami-Sabinsa Group Limited,India,2K04,Enterprise,Pharma/API Mfr,70,A - High fit
+Shilpa Pharma Lifesciences Ltd,India,1C26,Enterprise,Pharma/API Mfr,70,A - High fit
+Bachem,Switzerland,2F54,Enterprise,CDMO/CRO,68,B - Medium fit
+Cambrex IEP GmBH,Germany,2D54,Enterprise,CDMO/CRO,68,B - Medium fit
+Hovione,Portugal,1F34,Enterprise,CDMO/CRO,68,B - Medium fit
+Ankit Pulps & Boards Pvt. Ltd.,India,1H11,SME,Other,65,B - Medium fit
+Indivirtus Healthcare Services Pvt Ltd,India,1A19,SME,Other,65,B - Medium fit
+Lifescience Intellipedia Pvt Ltd,India,1F48,SME,Other,65,B - Medium fit
+Metina PharmConsulting Private Limited,India,1F46,SME,Other,65,B - Medium fit
+Rihim Pharma Consultancy Pvt Ltd,India,1B30,SME,Other,65,B - Medium fit
+Shree Ganesh Remedies Ltd,India,1H45,SME,Other,65,B - Medium fit
+Shree Venkatesh International Limited,India,1C51,SME,Other,65,B - Medium fit
+Shreeji Industries,India,1L37,SME,Other,65,B - Medium fit
+Shreenath Chemicals,India,1K54,SME,Other,65,B - Medium fit
+Shreya Life Science Pvt Ltd,India,1C64,SME,Other,65,B - Medium fit
+Shubham Pharmachem Pvt. Ltd.,India,2D25,SME,Other,65,B - Medium fit
+Sigachi Industries Ltd,India,2A02,SME,Other,65,B - Medium fit
+Sigma Softgel Pvt Ltd,India,1G49,SME,Other,65,B - Medium fit
+Signet Excipients Private Limited,India,1G02,SME,Other,65,B - Medium fit
+Simson Pharma Limited,India,1L57,SME,Other,65,B - Medium fit
+Singhania & Sons Pvt Ltd,India,1H22,SME,Other,65,B - Medium fit
+Sinopharm Weiqida Pharmacuetical Co Ltd,India,2D33,SME,Other,65,B - Medium fit
+Skanttr Lifescience LLP,India,2N52,SME,Other,65,B - Medium fit
+SKJ Healthcare Pvt Ltd,India,2D52,SME,Other,65,B - Medium fit
+Skymap Pharmaceuticals Pvt. Ltd.,India,1C15,SME,Other,65,B - Medium fit
+Smilax Laboratories Ltd,India,2D43,SME,Other,65,B - Medium fit
+Smruthi Organics Ltd,India,2A46,SME,Other,65,B - Medium fit
+SMS Pharmaceuticals Ltd.,India,2G20,SME,Other,65,B - Medium fit
+Sneha Medicare Pvt. Ltd.,India,2D34,SME,Other,65,B - Medium fit
+Snesmi Techno Pvt Ltd,India,1K06,SME,Other,65,B - Medium fit
+SNJ Labs Pvt Ltd,India,2F37,SME,Other,65,B - Medium fit
+Sohan Healthcare Pvt Ltd,India,2A31,SME,Other,65,B - Medium fit
+Soujanya Lifescience (A division of Soujanya Color Pvt Ltd),India,2L39,SME,Other,65,B - Medium fit
+SPC Lifesciences Ltd,India,2M37,SME,Other,65,B - Medium fit
+Spectrasynth Pharmachem Pvt Ltd.,India,1L48,SME,Other,65,B - Medium fit
+Spectrochem Pvt Ltd,India,1D34,SME,Other,65,B - Medium fit
+Spraycel Coatings,India,1G09,SME,Other,65,B - Medium fit
+Spring Bio Solution,India,2L43,SME,Other,65,B - Medium fit
+Star Bio Pharma,India,2L15,SME,Other,65,B - Medium fit
+Steerlife,India,1B61,SME,Other,65,B - Medium fit
+Stellar Formulations Industries Pvt Ltd,India,1F58,SME,Other,65,B - Medium fit
+Steribio Lifescience Pvt Ltd,India,1A53,SME,Other,65,B - Medium fit
+Sterile India Pvt. Ltd.,India,2C37,SME,Other,65,B - Medium fit
+Sudarshan Pharma Industries Limited,India,2N37,SME,Other,65,B - Medium fit
+Sudeep Pharma Ltd,India,1K34,SME,Other,65,B - Medium fit
+Sujata Nutri Pharma Pvt Ltd,India,2K48,SME,Other,65,B - Medium fit
+Sun Moon Pharmaceuticals Pvt Ltd,India,2D58,SME,Other,65,B - Medium fit
+Sundyota Numandis Probioceuticals Pvt Ltd,India,1C43,SME,Other,65,B - Medium fit
+Super Formulations Pvt Ltd,India,1C61,SME,Other,65,B - Medium fit
+Superchem Nutri Formulations,India,1F49,SME,Other,65,B - Medium fit
+Supermax Drugs & Pharmaceuticals Pvt Ltd,India,1B22,SME,Other,65,B - Medium fit
+Supermax Laboratories,India,1D26,SME,Other,65,B - Medium fit
+Supriya Lifescience Ltd.,India,2C03,SME,Other,65,B - Medium fit
+Survival Technologies Limited,India,1I60,SME,Other,65,B - Medium fit
+Surya Life Sciences Ltd,India,2I30,SME,Other,65,B - Medium fit
+Swadev Chemicals Pvt Ltd,India,1I61,SME,Other,65,B - Medium fit
+Swati Spentose Pvt. Ltd.,India,2B16,SME,Other,65,B - Medium fit
+Swiss Parenterals Limited,India,1C02,SME,Other,65,B - Medium fit
+Synergene Active Ingredients Pvt Ltd,India,2A64,SME,Other,65,B - Medium fit
+Synokem Pharmaceuticals Ltd.,India,1A01,SME,Other,65,B - Medium fit
+Synthimed Labs Pvt Ltd,India,2H30,SME,Other,65,B - Medium fit
+Synzeal Research Pvt Ltd,India,2J26,SME,Other,65,B - Medium fit
+Tablets (India) Limited,India,1B40,SME,Other,65,B - Medium fit
+Tagoor Laboratories Pvt Ltd,India,2H55,SME,Other,65,B - Medium fit
+Teena Biolabs Pvt Ltd,India,2K32,SME,Other,65,B - Medium fit
+Teva Pharmaceutical & Chemical Industries India Pvt. Ltd.,India,2I04,SME,Other,65,B - Medium fit
+The Moleculez,India,2J54,SME,Other,65,B - Medium fit
+Theon Pharmaceuticals Ltd.,India,1A03,SME,Other,65,B - Medium fit
+Thykn (India) International,India,2L51,SME,Other,65,B - Medium fit
+Tirumala Inorganics,India,2H59,SME,Other,65,B - Medium fit
+Tirupati Lifesciences Pvt. Ltd.,India,1C04,SME,Other,65,B - Medium fit
+Titan Biotech Ltd.,India,2B10,SME,Other,65,B - Medium fit
+Titan Laboratories Pvt. Ltd.,India,1B34,SME,Other,65,B - Medium fit
+Tokyo Chemical Industry (India) Pvt Ltd,India,1M49,SME,Other,65,B - Medium fit
+Tooba Pharmaceuticals Pvt Ltd,India,2M46,SME,Other,65,B - Medium fit
+Transchem Corporation Pharma P.L.,India,1M37,SME,Other,65,B - Medium fit
+Ultima Speciality Chemicals Pvt Ltd,India,1K58,SME,Other,65,B - Medium fit
+Unichemie International Pvt Ltd,India,2A41,SME,Other,65,B - Medium fit
+Unicure Remedies Pvt. Ltd.,India,1C60,SME,Other,65,B - Medium fit
+Unilab Chemicals and Pharmaceuticals Pvt. Ltd.,India,2D47,SME,Other,65,B - Medium fit
+Unimark Remedies Ltd (Shamrock Group),India,2M51,SME,Other,65,B - Medium fit
+Unique Biotech Limited,India,1G38,SME,Other,65,B - Medium fit
+Unnati Pharmaceuticals Pvt Ltd,India,2B34,SME,Other,65,B - Medium fit
+Vaishali Pharma Ltd,India,1A16,SME,Other,65,B - Medium fit
+Val Organics Pvt Ltd,India,1J50,SME,Other,65,B - Medium fit
+Valens Pharmachem Pvt Ltd,India,2J55,SME,Other,65,B - Medium fit
+Vamsi Labs Ltd,India,2G59,SME,Other,65,B - Medium fit
+Vartika Chemicals & Pharmaceuticals Pvt. Ltd.,India,1F10,SME,Other,65,B - Medium fit
+Vasa Pharmachem Pvt Ltd,India,1K43,SME,Other,65,B - Medium fit
+Vasudha Life Science Pvt Ltd,India,1B62,SME,Other,65,B - Medium fit
+Vasudha Pharma Chem Limited,India,2L38,SME,Other,65,B - Medium fit
+Venkatasai Life Sciences Pvt Ltd,India,2G53,SME,Other,65,B - Medium fit
+Vibcare Healthcare Pvt. Ltd.,India,1A22,SME,Other,65,B - Medium fit
+Vidhi Specialty Food Ingredients Limited,India,1G27,SME,Other,65,B - Medium fit
+Vikram Starch,India,1K22,SME,Other,65,B - Medium fit
+Vikram Thermo India Ltd,India,1G30,SME,Other,65,B - Medium fit
+VIMAL INTERTRADE PVT.LTD.,India,1J20,SME,Other,65,B - Medium fit
+Vineeth Precious Catalysts Pvt. Ltd.,India,1M41,SME,Other,65,B - Medium fit
+Virchow Group,India,2B04,SME,Other,65,B - Medium fit
+Virupaksha Organics Ltd.,India,2H34,SME,Other,65,B - Medium fit
+Viswaat Chemicals Ltd.,India,1K53,SME,Other,65,B - Medium fit
+Vital Chemtech Ltd,India,1I46,SME,Other,65,B - Medium fit
+Vital Syntheticlabs Pvt Ltd,India,1H58,SME,Other,65,B - Medium fit
+Vital Therapeutics & Formulations Pvt. Ltd.,India,1D25,SME,Other,65,B - Medium fit
+VXL Life Sciences,India,2D59,SME,Other,65,B - Medium fit
+Wanksons Chemical Industries Pvt. Ltd.,India,1K63,SME,Other,65,B - Medium fit
+West Bengal Chemical Industries Ltd,India,2G04,SME,Other,65,B - Medium fit
+Yaksh Pharma,India,2H60,SME,Other,65,B - Medium fit
+Yasham Speciality Ingredients Pvt Ltd,India,1J16,SME,Other,65,B - Medium fit
+Yashashvi Rasayan Pvt Ltd,India,1H60,SME,Other,65,B - Medium fit
+Yaxon Biocare Pvt. Ltd.,India,1A13,SME,Other,65,B - Medium fit
+Yogi Intermediates Pvt Ltd,India,1J54,SME,Other,65,B - Medium fit
+Zazen Healthcare Pvt Ltd,India,1G63,SME,Other,65,B - Medium fit
+Zeiss Pharmaceuticals Pvt Ltd,India,1D21,SME,Other,65,B - Medium fit
+Zenzi Pharmaceuticals Ind Ltd,India,1F54,SME,Other,65,B - Medium fit
+Zeon Lifesciences Ltd,India,1B33,SME,Other,65,B - Medium fit
+Zim Laboratories Ltd,India,1C22,SME,Other,65,B - Medium fit
+"Amano Enzyme Asia Pacific Co., Ltd",Thailand,2J12,Enterprise,Biotech/R&D,63,B - Medium fit
+Chori Co Ltd,Japan,2D55,Enterprise,Ingredient/Supplier,63,B - Medium fit
+DFE Pharma GMBH & Co. KG,Germany,1G16,Enterprise,Ingredient/Supplier,63,B - Medium fit
+IFF Health Sciences,United States,1D27,Enterprise,Ingredient/Supplier,63,B - Medium fit
+Kerry,Thailand,1I21 & 2I18,Enterprise,Ingredient/Supplier,63,B - Medium fit
+Linnea SA,Switzerland,2F08,Enterprise,Ingredient/Supplier,63,B - Medium fit
+Olon,Italy,2F04,Enterprise,Ingredient/Supplier,63,B - Medium fit
+Roquette Health & Pharma Solutions,United States,1I12,Enterprise,Ingredient/Supplier,63,B - Medium fit
+Abhaya International LLP,India,2J16,SME,Trading/Distribution,60,B - Medium fit
+ACG Associated Capsules Pvt. Ltd.,India,1J10,Enterprise,Equipment/Tech,60,B - Medium fit
+Aggarwwal Exports,India,1J64,SME,Trading/Distribution,60,B - Medium fit
+Al-Can Exports (P) Ltd.,India,2K55,SME,Trading/Distribution,60,B - Medium fit
+Aptar Pharma India Pvt.Ltd,India,1C25,Enterprise,Equipment/Tech,60,B - Medium fit
+ARBROWN India Trading Pvt. Ltd.,India,2C44,SME,Trading/Distribution,60,B - Medium fit
+Avantika Medex Pvt Ltd,India,1C54,SME,Trading/Distribution,60,B - Medium fit
+Barentz India Pvt Ltd,India,1I02,SME,Trading/Distribution,60,B - Medium fit
+Chemex Global,India,2M56,SME,Trading/Distribution,60,B - Medium fit
+Chemkart India Ltd,India,2J04,SME,Trading/Distribution,60,B - Medium fit
+Chemtrade Global Impex LLP,India,2B29,SME,Trading/Distribution,60,B - Medium fit
+Chukan Butsu (Exim) India Pvt Ltd,India,1L52,SME,Trading/Distribution,60,B - Medium fit
+Clarivate,India,2K57,Enterprise,Equipment/Tech,60,B - Medium fit
+Cosmos International,India,2B45,SME,Trading/Distribution,60,B - Medium fit
+Del Trade International Pvt Ltd,India,2D09,SME,Trading/Distribution,60,B - Medium fit
+Devson Impex Pvt Ltd,India,1I19,SME,Trading/Distribution,60,B - Medium fit
+East African India Overseas,India,1D33,SME,Trading/Distribution,60,B - Medium fit
+Eurofins,India,2D44,Enterprise,Equipment/Tech,60,B - Medium fit
+G. C. INT'L,India,1J49,SME,Trading/Distribution,60,B - Medium fit
+Gopaldas Visram & Co. Ltd.,India,1C50,SME,Trading/Distribution,60,B - Medium fit
+Gorang International,India,2G18,SME,Trading/Distribution,60,B - Medium fit
+GTZ (India) Pvt Ltd,India,2I51,SME,Trading/Distribution,60,B - Medium fit
+K. Sevantilal & Co.,India,2I43,SME,Trading/Distribution,60,B - Medium fit
+Kawarlal & Co,India,1G28,SME,Trading/Distribution,60,B - Medium fit
+Marush Overseas Pvt Ltd,India,2A62,SME,Trading/Distribution,60,B - Medium fit
+Masuu Global Solutions,India,2I59,SME,Trading/Distribution,60,B - Medium fit
+Pacific Agencies India Exim LLP,India,1J62,SME,Trading/Distribution,60,B - Medium fit
+Raivat Impex Pvt Ltd,India,2K14,SME,Trading/Distribution,60,B - Medium fit
+Shah TC Distribution LLP,India,2C09,SME,Trading/Distribution,60,B - Medium fit
+Shah TC International LLP,India,2C47,SME,Trading/Distribution,60,B - Medium fit
+Akron Pharma Inc,United States,1F30,Enterprise,Pharma/API Mfr,58,B - Medium fit
+Biophore Pharma Inc,United States,2D03,Enterprise,Pharma/API Mfr,58,B - Medium fit
+Boai NKY Pharmaceuticals Ltd,China,2A45,Enterprise,Pharma/API Mfr,58,B - Medium fit
+Hovid,Malaysia,1F02,Enterprise,Pharma/API Mfr,58,B - Medium fit
+Octapharma AG,Switzerland,1K41,Enterprise,Pharma/API Mfr,58,B - Medium fit
+Hexagon Nutrition Ltd,India,1A64,Enterprise,Nutraceutical/Herbal,55,B - Medium fit
+SMC Ltd,United States,1F28,SME,Other,53,B - Medium fit
+"SMS Corporation Company.,Ltd.",Thailand,1K24,SME,Other,53,B - Medium fit
+SPI Pharma,United States,1I20,SME,Other,53,B - Medium fit
+Symbiotica Speciality Ingredient,Malaysia,2K56,SME,Other,53,B - Medium fit
+"Synthgene Biotech (Yixing) Co., Ltd",China,2K61,SME,Other,53,B - Medium fit
+Tateyama Kasei Shoji Co Ltd,Japan,2F24,SME,Other,53,B - Medium fit
+TekNirvana,United States,1G22,SME,Other,53,B - Medium fit
+TLC Pharmaceutical Standards Ltd,Canada,1F31,SME,Other,53,B - Medium fit
+Tournaire,France,2I37,SME,Other,53,B - Medium fit
+"Xinxiang Runyu Material Co.,Ltd.",China,2A42,SME,Other,53,B - Medium fit
+"Xinxiang Tuoxin Pharmaceutical Co.,Ltd.",China,2A44,SME,Other,53,B - Medium fit
+Zhejiang Guobang Pharmaceutical Co. Ltd,China,2A37,SME,Other,53,B - Medium fit
+Zhejiang Shindai Chemicals Co Ltd,China,2N54,SME,Other,53,B - Medium fit
+"Zhongnuo Caring Pharmaceutical Development(Suzhou)Co.,Ltd",China,2A48,SME,Other,53,B - Medium fit
+Zytex Biotech Pvt Ltd,,,SME,Other,53,B - Medium fit
+Amoli Enterprises Ltd,Hong Kong,2I56,SME,Trading/Distribution,48,B - Medium fit
+CCPIT Sub-Council of Chemical Industry,China,Pavilion,SME,Trading/Distribution,48,B - Medium fit
+Elsevier,Netherlands,1B24,Enterprise,Equipment/Tech,48,B - Medium fit
+ICE S.p.A,Italy,2G25,Enterprise,Equipment/Tech,48,B - Medium fit
+Kimia a Trading division of HG&Co Ltd,United Kingdom,2F34,SME,Trading/Distribution,48,B - Medium fit
+Metalco-Alupack,Italy,2F55,Enterprise,Equipment/Tech,48,B - Medium fit
+Connell Bros Company (India) Pvt Ltd,India,1K25,Enterprise,Trading/Distribution,40,C - Low fit
+DKSH India Pvt. Ltd.,India,1H15,Enterprise,Trading/Distribution,40,C - Low fit
+IMCD,India,2D26,Enterprise,Trading/Distribution,40,C - Low fit
+Nagase India Pvt. Ltd.,India,2J28,Enterprise,Trading/Distribution,40,C - Low fit
+EDQM - Council of Europe,France,2F02,Enterprise,Other,33,C - Low fit

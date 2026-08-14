@@ -1,0 +1,10 @@
+# SciRio Suppression List — opt-outs and existing clients
+# Format: domain.com  OR  contact@company.com  (one per line)
+# Lines starting with # are ignored.
+# Update this file whenever a company opts out or becomes a client.
+#
+# ── Existing clients (add domain when onboarded) ─────────────────────
+#
+# ── Opted-out contacts ────────────────────────────────────────────────
+#
+# ── Direct competitors ────────────────────────────────────────────────

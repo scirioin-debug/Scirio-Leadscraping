@@ -1,0 +1,497 @@
+=== SciRio Dubai/UAE Lead Generation ===
+
+[Run Brief] Tracks: T1, T2, T3, T4, T5, T6, T7, T8 | Budget: $3 (~250 URLs analyzed)
+
+[Master list] 543 known company domains loaded (all prior scirio-leads*.csv, incl. Dubai).
+
+Running 81 Dubai/UAE search queries...
+
+  [1/81] "Dubai Science Park" tenant company biotech pharma ...   [search] Failed ""Dubai Science Park" tenant company biotech pharma": Request failed with status code 400
+0 results
+  [2/81] "Dubai Science Park" partner directory life sciences ...   [search] Failed ""Dubai Science Park" partner directory life sciences": Request failed with status code 400
+0 results
+  [3/81] DuBiotech company Dubai Science Park biotech ... 8 results
+  [4/81] "Dubai Healthcare City" licensed company directory clinical ...   [search] Failed ""Dubai Healthcare City" licensed company directory clinical": Request failed with status code 400
+0 results
+  [5/81] DHCC Dubai Healthcare City facility diagnostics medical ... 6 results
+  [6/81] "Dubai Silicon Oasis" health tech startup Dtec ...   [search] Failed ""Dubai Silicon Oasis" health tech startup Dtec": Request failed with status code 400
+0 results
+  [7/81] Dtec Dubai health tech startup accelerator ... 7 results
+  [8/81] in5 Dubai health tech startup incubator ... 7 results
+  [9/81] "in5 Health" startup company Dubai ...   [search] Failed ""in5 Health" startup company Dubai": Request failed with status code 400
+0 results
+  [10/81] JAFZA pharma manufacturer medical distribution company ... 8 results
+  [11/81] "Dubai Industrial City" pharma manufacturing company ...   [search] Failed ""Dubai Industrial City" pharma manufacturing company": Request failed with status code 400
+0 results
+  [12/81] DMCC company biotech pharma diagnostics supplier ... 9 results
+  [13/81] "Sharjah Research Technology and Innovation Park" SRTIP company ...   [search] Failed ""Sharjah Research Technology and Innovation Park" SRTIP company": Request failed with status code 400
+0 results
+  [14/81] SRTIP Sharjah biotech life sciences startup ... 6 results
+  [15/81] Hub71 Abu Dhabi health tech biotech startup ... 8 results
+  [16/81] "Masdar City" biotech sustainability agritech company ...   [search] Failed ""Masdar City" biotech sustainability agritech company": Request failed with status code 400
+0 results
+  [17/81] KEZAD Abu Dhabi pharma manufacturing life sciences company ... 6 results
+  [18/81] "Dubai Future Foundation" Area 2071 health biotech cohort ...   [search] Failed ""Dubai Future Foundation" Area 2071 health biotech cohort": Request failed with status code 400
+0 results
+  [19/81] M42 Abu Dhabi health company genomics diagnostics ... 7 results
+  [20/81] Khalifa University spinoff biotech company Abu Dhabi ... 7 results
+  [21/81] Dubai Chamber of Commerce member biotech pharma healthcare company ... 7 results
+  [22/81] MOHAP licensed pharmaceutical manufacturer UAE ... 9 results
+  [23/81] DHA licensed healthcare facility company Dubai ... 9 results
+  [24/81] MOHAP licensed medical device company UAE ... 9 results
+  [25/81] "Arab Health" exhibitor list biotech pharma company 2025 ...   [search] Failed ""Arab Health" exhibitor list biotech pharma company 2025": Request failed with status code 400
+0 results
+  [26/81] "Arab Health" exhibitor diagnostics medical device company ...   [search] Failed ""Arab Health" exhibitor diagnostics medical device company": Request failed with status code 400
+0 results
+  [27/81] "Medlab Middle East" exhibitor diagnostics laboratory company ...   [search] Failed ""Medlab Middle East" exhibitor diagnostics laboratory company": Request failed with status code 400
+0 results
+  [28/81] DUPHAT exhibitor pharmaceutical company UAE 2025 ... 7 results
+  [29/81] GITEX health biotech track exhibitor company Dubai ... 8 results
+  [30/81] "World Governments Summit" health biotech participant company UAE ...   [search] Failed ""World Governments Summit" health biotech participant company UAE": Request failed with status code 400
+0 results
+  [31/81] AIM Congress exhibitor healthcare biotech company UAE ... 8 results
+  [32/81] MAGNiTT UAE biotech healthtech startup funded ... 7 results
+  [33/81] MAGNiTT Dubai health tech startup funding round ... 8 results
+  [34/81] MENA biotech startup UAE Crunchbase funded ... 1 results
+  [35/81] UAE life sciences startup funded 2025 ... 7 results
+  [36/81] Dubai biotech startup funded seed series A ... 7 results
+  [37/81] pharmaceutical manufacturer UAE Dubai regional headquarters ... 8 results
+  [38/81] biopharma company Dubai UAE research ... 8 results
+  [39/81] pharma company MEA regional headquarters Dubai marketing ... 7 results
+  [40/81] vaccine manufacturer distributor UAE Dubai ... 9 results
+  [41/81] generics manufacturer UAE pharma company ... 8 results
+  [42/81] rare disease orphan drug company UAE Dubai ... 7 results
+  [43/81] diagnostics company UAE Dubai genomics laboratory ... 9 results
+  [44/81] genomics testing laboratory Dubai UAE company ... 9 results
+  [45/81] medical device company UAE Dubai distributor manufacturer ... 9 results
+  [46/81] medtech startup UAE Dubai funded ... 5 results
+  [47/81] point of care diagnostics company UAE ... 8 results
+  [48/81] digital health startup Dubai UAE funded ... 6 results
+  [49/81] telemedicine company UAE Dubai ... 9 results
+  [50/81] AI healthcare startup Dubai UAE ... 8 results
+  [51/81] patient platform health data startup UAE ... 7 results
+  [52/81] CRO clinical research organisation UAE Dubai ... 8 results
+  [53/81] CDMO contract manufacturing pharma UAE Dubai ... 8 results
+  [54/81] contract research organisation Dubai company ... 8 results
+  [55/81] clinical trial management company UAE ... 9 results
+  [56/81] regulatory affairs consultancy pharma UAE Dubai ... 6 results
+  [57/81] pharmacovigilance services company UAE ... 8 results
+  [58/81] medical affairs consultancy UAE Dubai pharma ... 6 results
+  [59/81] lab equipment reagent supplier UAE Dubai ... 9 results
+  [60/81] biotech reagent supplier Middle East UAE ... 9 results
+  [61/81] food security agritech startup UAE Dubai funded ... 5 results
+  [62/81] water technology desalination company UAE Dubai ... 7 results
+  [63/81] sustainability biotech company UAE Dubai ... 6 results
+  [64/81] vertical farming agritech company UAE Dubai ... 8 results
+  [65/81] industrial biotech company UAE fermentation ... 8 results
+  [66/81] hospital group Dubai UAE clinical research department ... 7 results
+  [67/81] medical tourism company Dubai UAE hospital ... 9 results
+  [68/81] longevity wellness clinic Dubai UAE company ... 7 results
+  [69/81] nutrition wellness startup UAE Dubai ... 4 results
+  [70/81] clinic group UAE Dubai research evidence based ... 9 results
+  [71/81] university research institute UAE Dubai biosciences ... 8 results
+  [72/81] health foundation NGO UAE Dubai research ... 8 results
+  [73/81] technology transfer office UAE university life sciences ... 8 results
+  [74/81] health policy think tank UAE Dubai ... 8 results
+  [75/81] venture capital fund UAE Dubai healthtech biotech portfolio ... 8 results
+  [76/81] accelerator incubator UAE Dubai health biotech programme ... 8 results
+  [77/81] global pharma company MEA regional headquarters Dubai office ... 7 results
+  [78/81] medtech diagnostics company MEA regional headquarters Dubai ... 7 results
+  [79/81] multinational healthcare company Dubai regional office medical affairs ... 6 results
+  [80/81] medical communications agency Dubai UAE pharma client ... 7 results
+  [81/81] healthcare marketing agency UAE Dubai ... 6 results
+
+Total unique URLs: 436 (from 505 raw results)
+
+[Master list] Skipped 24 URLs already in a prior run's output
+
+Pre-filter: 412 -> 404 URLs (dropped 8 junk)
+
+Budget cap: analyzing 250 URLs (dropped 154 to stay within $3)
+
+Scraping and analysing 250 URLs (concurrency: 3)...
+
+  [1/250] Scraping https://dubaiinvestments.com/what-we-do/globalpharma?c=healt ...   [2/250] Scraping https://www.dha.gov.ae/en ...   [3/250] Scraping https://gitexfuturehealth.com/ ... OK (3521 chars)
+  [3/250] Analysing ... OK (3521 chars)
+  [2/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [4/250] Scraping https://dubaihealth.ae/service/telemedicine ... SKIP (not relevant / not a recognised type)
+  [5/250] Scraping https://adragos-pharma.com/cdmo-what-is-it-and-how-it-benefi ... OK (3521 chars)
+  [5/250] Analysing ... OK (5337 chars)
+  [1/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [6/250] Scraping https://bioinst.com/en/ ... LEAD: Globalpharma [T1] Tier 2 (Pharma Manufacturer)
+  [7/250] Scraping https://srtip.ae/sharjah-innovation-park-srtip-targets-inter ... OK (3521 chars)
+  [6/250] Analysing ... OK (3521 chars)
+  [4/250] Analysing ... OK (3521 chars)
+  [7/250] Analysing ... LEAD: Bioscience Institute [T2] Tier 1 (Genomic Research Organisation)
+  [8/250] Scraping https://dubaihealth.ae/giving ... SKIP (not relevant / not a recognised type)
+  [9/250] Scraping https://emiratesbiotech.com/ ... LEAD: Sharjah Research, Technology and Innovation Park (SRTI Park) [T8] Tier 3 (Free Zone/Science Park)
+  [10/250] Scraping https://www.greenqueen.com.hk/vivici-the-every-company-preci ... OK (3521 chars)
+  [9/250] Analysing ... LEAD: Emirates Biotech [T5] Tier 2 (Agri/Industrial Biotech)
+  [11/250] Scraping https://danteomics.com/2023/01/26/dante-genomics-iso15189-du ... OK (3521 chars)
+  [8/250] Analysing ... OK (3521 chars)
+  [10/250] Analysing ... LEAD: Dubai Health [T6] Tier 2 (Hospital Group)
+  [12/250] Scraping https://www.daffodilsw.com/healthcare-software-development-c ... LEAD: Abu Dhabi Investment Office (AGWA cluster) [T8] Tier 3 (Incubator/Accelerator)
+  [13/250] Scraping https://shop.cgenomix.com/archives/54936/top-universities-fo ... OK (1383 chars)
+  [12/250] Analysing ... OK (3521 chars)
+  [13/250] Analysing ... OK (3521 chars)
+  [11/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [14/250] Scraping https://www.mediclinic.ae/en/corporate/virtual-health-servic ... LEAD: Daffodil Software [T3] Tier 2 (Digital Health Platform)
+  [15/250] Scraping https://mepharma.ae/services/regulatory-affairs/ ... LEAD: Dante Omics (formerly Dante Genomics) [T2] Tier 1 (Genomic Research Organisation)
+  [16/250] Scraping https://firstgenomix.ae/ ... OK (5825 chars)
+  [14/250] Analysing ... OK (3521 chars)
+  [16/250] Analysing ... LEAD: Mediclinic Middle East [T3] Tier 2 (Digital Health Platform)
+  [17/250] Scraping https://dtec.ae/ventures/resources/ ... OK (3521 chars)
+  [15/250] Analysing ... LEAD: First Genomix [T2] Tier 1 (Genomic Research Organisation)
+  [18/250] Scraping https://renuhealthclinic.com/preventive-medicine-in-dubai/ ... LEAD: MEPHARMA Consultancy DWC LLC [T4] Tier 1 (Service Provider)
+  [19/250] Scraping https://www.dha.gov.ae/en/medical-listing/professionals ... OK (3521 chars)
+  [17/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [20/250] Scraping https://www.amhealthhub.com/ ... OK (3521 chars)
+  [18/250] Analysing ... LEAD: RENU Health Clinic [T6] Tier 2 (Hospital Group)
+  [21/250] Scraping https://wellfound.com/startups/l/united-arab-emirates/health ... OK (3521 chars)
+  [20/250] Analysing ... LEAD: AM Health Hub [T6] Tier 1 (Service Provider)
+  [22/250] Scraping https://hydrauae.com/ ... OK (220 chars)
+  [21/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [23/250] Scraping https://www.mediclinic.ae/en/corporate/medical-tourism.html ... OK (3521 chars)
+  [19/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [24/250] Scraping https://exhibitorsdata.com/product/duphat-exhibitor-list/?sr ... OK (28530 chars)
+  [23/250] Analysing ... OK (13694 chars)
+  [22/250] Analysing ... LEAD: Mediclinic Middle East [T6] Tier 2 (Hospital Group)
+  [25/250] Scraping https://healthcareworld.com/uaes-life-sciences-boom-driving- ... LEAD: Hydra Scientific Chemicals Trading [T4] Tier 1 (Product Supplier)
+  [26/250] Scraping https://healthcaremarketing.ae/ ... OK (3521 chars)
+  [25/250] Analysing ... OK (3521 chars)
+  [24/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [27/250] Scraping https://growthlist.co/uae-startups/ ... SKIP (not relevant / not a recognised type)
+  [28/250] Scraping https://www.mdxb.mit.edu/ ... OK (15887 chars)
+  [26/250] Analysing ... OK (3521 chars)
+  [27/250] Analysing ... OK (8648 chars)
+  [28/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [29/250] Scraping https://www.dic.ae/offerings/in5-centres ... SKIP (not relevant / not a recognised type)
+  [30/250] Scraping https://www.forte-healthcare.com/what-is-a-dha-license-in-th ... LEAD: MITdesignX MDXB [T8] Tier 3 (Incubator/Accelerator)
+  [31/250] Scraping https://www.lusha.com/company-search/biotechnology-research/ ... OK (3521 chars)
+  [29/250] Analysing ... OK (3521 chars)
+  [31/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [32/250] Scraping https://www.doh.gov.ae/en/research/Abu-Dhabi-Health-Research ... SKIP (not relevant / not a recognised type)
+  [33/250] Scraping https://renuhealthclinic.com/longevity-medicine-in-dubai/ ... OK (3521 chars)
+  [30/250] Analysing ... OK (3521 chars)
+  [33/250] Analysing ... LEAD: Forte Healthcare [T4] Tier 3 (Marketing/Medical-Comms Agency)
+  [34/250] Scraping https://www.hub71.com/latest-news/blog/how-hub71's-ai-startu ... LEAD: RENU Health Clinic [T6] Tier 2 (Hospital Group)
+  [35/250] Scraping https://dubaihealth.ae/innovations ... OK (3521 chars)
+  [34/250] Analysing ... LEAD: Hub71 [T8] Tier 3 (Incubator/Accelerator)
+  [36/250] Scraping https://www.sharjah.ac.ae/Research/Departments/Technology-Tr ... OK (3521 chars)
+  [32/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [37/250] Scraping https://www.ku.ac.ae/khalifa-university-secures-60-patents-i ... OK (3521 chars)
+  [35/250] Analysing ... LEAD: Dubai Health [T6] Tier 2 (Hospital Group)
+  [38/250] Scraping https://thesaypharma.ae/ ... OK (2187 chars)
+  [36/250] Analysing ... OK (3521 chars)
+  [38/250] Analysing ... OK (3521 chars)
+  [37/250] Analysing ... LEAD: THESAY Pharma [T4] Tier 1 (Product Supplier)
+  [39/250] Scraping https://www.inderscienceonline.com/doi/abs/10.1504/IJTM.2018 ... LEAD: University of Sharjah – Technology Transfer Office [T7] Tier 3 (University/Research Institute)
+  [40/250] Scraping https://magnitt.com/startups/medical-technology-44708 ... LEAD: Khalifa University of Science and Technology [T7] Tier 3 (University/Research Institute)
+  [41/250] Scraping https://www.urac.org/urac-international/dubai/ ... OK (3521 chars)
+  [39/250] Analysing ... OK (3521 chars)
+  [40/250] Analysing ... OK (1989 chars)
+  [41/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [42/250] Scraping https://clineco.io/companies/pdc-cro ... SKIP (not relevant / not a recognised type)
+  [43/250] Scraping https://sijil.ae/en/compare/dubai-science-park-vs-srtip/biot ... SKIP (not relevant / not a recognised type)
+  [44/250] Scraping https://saudi-accelerator.com/meet-saudi-biotechnology-accel ... OK (3521 chars)
+  [43/250] Analysing ... OK (3521 chars)
+  [44/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [45/250] Scraping https://theaeonclinic.com/ ... SKIP (not relevant / not a recognised type)
+  [46/250] Scraping https://www.menarini.com/en-us/news/news-detail/menarini-ina ... OK (5927 chars)
+  [42/250] Analysing ... LEAD: PDC CRO [T4] Tier 1 (CRO)
+  [47/250] Scraping https://www.consultancy-me.com/rankings/top-consulting-firms ... OK (3521 chars)
+  [46/250] Analysing ... OK (3521 chars)
+  [45/250] Analysing ... LEAD: Menarini MEA (Regional Headquarters, Dubai) [T1] Tier 2 (Regional HQ (Medical Affairs))
+  [48/250] Scraping https://masdarcity.ae/tech-and-innovation/life-sciences ... LEAD: AEON Clinic [T6] Tier 2 (Hospital Group)
+  [49/250] Scraping https://uaebrandhub.com/sharjah-research-technology-and-inno ... OK (3521 chars)
+  [48/250] Analysing ... OK (3521 chars)
+  [49/250] Analysing ... LEAD: Sharjah Research Technology and Innovation Park (SRTIP) [T8] Tier 3 (Free Zone/Science Park)
+  [50/250] Scraping https://aspire-technology.net/ai-data-platforms-and-sovereig ... LEAD: Masdar City Free Zone [T8] Tier 3 (Free Zone/Science Park)
+  [51/250] Scraping https://www.bdhme.com/wp-content/uploads/2023/08/BDH-ME-FZ-L ... OK (1622 chars)
+  [51/250] Analysing ... LEAD: BDH Middle East FZ LLC [T4] Tier 1 (Product Supplier)
+  [52/250] Scraping https://magnitt.com/news/magnitt-s-shortlist-of-healthcare-s ... OK (3521 chars)
+  [47/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [53/250] Scraping https://www.dubaifuture.ae/initiatives/future-design-and-acc ... OK (3521 chars)
+  [52/250] Analysing ... OK (3521 chars)
+  [50/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [54/250] Scraping https://connect-comms.com/careers/medical-writer/ ... SKIP (not relevant / not a recognised type)
+  [55/250] Scraping https://primedubai.com/service/dubai-biotechnology-research- ... OK (3521 chars)
+  [53/250] Analysing ... OK (3238 chars)
+  [54/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [56/250] Scraping https://www.khalifafund.ae/ ... LEAD: Connect Communications [T4] Tier 3 (Marketing/Medical-Comms Agency)
+  [57/250] Scraping https://www.forbesmiddleeast.com/industry/healthcare/menas-m ... OK (3521 chars)
+  [56/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [58/250] Scraping https://medigrow.ae/ ... OK (3521 chars)
+  [57/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [59/250] Scraping https://www.apexinstrument.me/laboratory-equipments/ ... OK (3521 chars)
+  [58/250] Analysing ... OK (3521 chars)
+  [59/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [60/250] Scraping https://inchub.ae/dtec-accelerator-dubai/ ... LEAD: Apex Instrument (division of Apex Gulf Trading LLC) [T4] Tier 1 (Product Supplier)
+  [61/250] Scraping https://www.dubaichambercommerce.com/en/ ... OK (3521 chars)
+  [60/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [62/250] Scraping https://u.ae/en/information-and-services/health-and-fitness/ ... OK (2479 chars)
+  [61/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [63/250] Scraping https://greeneration.ae/the-future-of-vertical-farming-in-th ... OK (6673 chars)
+  [63/250] Analysing ... LEAD: Greeneration [T5] Tier 2 (Agri/Industrial Biotech)
+  [64/250] Scraping https://duphat.ae/duphat-exhibitors-2025/ ... OK (3521 chars)
+  [64/250] Analysing ... LEAD: ACROBiosystems [T4] Tier 1 (Product Supplier)
+  [65/250] Scraping https://epygen.com/ ... OK (3521 chars)
+  [65/250] Analysing ... LEAD: Epygen Labs FZ LLC [T5] Tier 2 (Agri/Industrial Biotech)
+  [66/250] Scraping https://www.techsciresearch.com/report/uae-contract-manufact ... OK (2430 chars)
+  [66/250] Analysing ... OK (6737 chars)
+  [62/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [67/250] Scraping http://u.ae/en/information-and-services/health-and-fitness/t ... SKIP (not relevant / not a recognised type)
+  [68/250] Scraping https://mohap.gov.ae/documents/20117/1212145/Licensing+of+a+ ... SKIP (no content)
+  [69/250] Scraping https://biotech-careers.org/business-area/point-care-diagnos ... SKIP (no content)
+  [70/250] Scraping https://www.enterprise-ireland.com/en/news/irish-medtech-com ... OK (3521 chars)
+  [70/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [71/250] Scraping https://magnitt.com/ ... OK (3521 chars)
+  [55/250] Analysing ... OK (3521 chars)
+  [71/250] Analysing ... OK (207 chars)
+  [69/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [72/250] Scraping https://www.tamimi.com/law-update-articles/dubai-health-care ... SKIP (not relevant / not a recognised type)
+  [73/250] Scraping https://www.g42.ai/resources/news/g42-healthcare-and-khalifa ... SKIP (not relevant / not a recognised type)
+  [74/250] Scraping https://worldaiexpo.io/ai-healthcare-conference-dubai-uae-mi ... OK (10908 chars)
+  [74/250] Analysing ... OK (3521 chars)
+  [73/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [75/250] Scraping https://www.saviorhire.com/post/top-tech-startups-in-uae ... LEAD: G42 Healthcare [T3] Tier 2 (Digital Health Platform)
+  [76/250] Scraping https://www.openvc.app/investor-lists/venture-capital-firms- ... OK (3521 chars)
+  [72/250] Analysing ... OK (3521 chars)
+  [75/250] Analysing ... OK (3521 chars)
+  [76/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [77/250] Scraping https://srtip.ae/ ... LEAD: Dubai Healthcare City (DHCC) [T8] Tier 3 (Free Zone/Science Park)
+  [78/250] Scraping https://m42.ae/what-we-do/integrated-health-solutions/ ... SKIP (not relevant / not a recognised type)
+  [79/250] Scraping https://infive.ae/in5-tech/ ... SKIP (no content)
+  [80/250] Scraping https://jre.ae/advisory/free-zones/dubai-science-park ... OK (3521 chars)
+  [77/250] Analysing ... OK (3521 chars)
+  [80/250] Analysing ... LEAD: Sharjah Research Technology and Innovation Park (SRTI Park) [T8] Tier 3 (Free Zone/Science Park)
+  [81/250] Scraping https://adricorp.biz/ ... OK (3521 chars)
+  [78/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [82/250] Scraping https://m42.ae/ ... OK (3521 chars)
+  [81/250] Analysing ... LEAD: M42 [T6] Tier 2 (Hospital Group)
+  [83/250] Scraping https://www.vistaroyal.ae/uae.php ... LEAD: Adricorp FZCO [T2] Tier 1 (Product Supplier)
+  [84/250] Scraping https://www.visitorslist.com/duphat/ ... OK (3521 chars)
+  [83/250] Analysing ... OK (3521 chars)
+  [84/250] Analysing ... OK (3521 chars)
+  [82/250] Analysing ... LEAD: Royal Vista Trading [T4] Tier 1 (Product Supplier)
+  [85/250] Scraping https://www.clevelandclinicabudhabi.ae/en/health-library/hea ... SKIP (not relevant / not a recognised type)
+  [86/250] Scraping https://www.visitdubai.com/en/mice/events-calendar/aim-congr ... LEAD: M42 [T6] Tier 2 (Hospital Group)
+  [87/250] Scraping https://www.bdhme.com/ ... OK (1570 chars)
+  [87/250] Analysing ... OK (3521 chars)
+  [85/250] Analysing ... OK (3521 chars)
+  [86/250] Analysing ... LEAD: Cleveland Clinic Abu Dhabi [T6] Tier 2 (Hospital Group)
+  [88/250] Scraping https://dubaisouthbh.com/blogs/raise-venture-capital-dubai ... LEAD: BDH Middle East [T4] Tier 1 (Product Supplier)
+  [89/250] Scraping https://www.bionixus.com/pharmaceutical-companies-uae ... SKIP (not relevant / not a recognised type)
+  [90/250] Scraping https://duphat.ae/conference-program-day-1/ ... OK (3521 chars)
+  [89/250] Analysing ... OK (2408 chars)
+  [88/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [91/250] Scraping https://www.baupharma.com/blogs-posts/pharmacovigilance-requ ... SKIP (not relevant / not a recognised type)
+  [92/250] Scraping https://www.clevelandclinicabudhabi.ae/en/departments/resear ... OK (3521 chars)
+  [92/250] Analysing ... LEAD: Cleveland Clinic Abu Dhabi [T6] Tier 2 (Hospital Group)
+  [93/250] Scraping https://www.dubaichambers.com/en/w/dubai-chamber-of-commerce ... OK (3521 chars)
+  [90/250] Analysing ... OK (3521 chars)
+  [91/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [94/250] Scraping https://www.mediclinic.ae/en/corporate/research-at-mediclini ... LEAD: Baupharma [T4] Tier 1 (Service Provider)
+  [95/250] Scraping https://www.markaicorporateservices.com/blogs/the-rise-of-ag ... OK (3521 chars)
+  [95/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [96/250] Scraping https://neoscience.ae/Pointofcare.php ... OK (24137 chars)
+  [94/250] Analysing ... LEAD: Mediclinic Middle East [T6] Tier 2 (Hospital Group)
+  [97/250] Scraping https://m42.ae/what-we-do/integrated-health-solutions/emirat ... OK (1693 chars)
+  [96/250] Analysing ... LEAD: Neo-Science [T4] Tier 1 (Product Supplier)
+  [98/250] Scraping https://www.mbg.ae/ ... OK (3521 chars)
+  [97/250] Analysing ... OK (4173 chars)
+  [98/250] Analysing ... OK (21820 chars)
+  [93/250] Analysing ... LEAD: M42 [T6] Tier 2 (Hospital Group)
+  [99/250] Scraping https://www.investindubai.gov.ae/en/why-dubai/start-ups-and- ... LEAD: Molecular Biology & Genomics Centre (MBG Centre) [T2] Tier 1 (Genomic Research Organisation)
+  [100/250] Scraping https://www.prnewswire.com/in/news-releases/menarini-inaugur ... SKIP (not relevant / not a recognised type)
+  [101/250] Scraping https://qservegroup.com/en/united-arab-emirates-medical-devi ... OK (391 chars)
+  [99/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [102/250] Scraping https://www.uaeu.ac.ae/en/research/research-and-sponsored-pr ... OK (3521 chars)
+  [101/250] Analysing ... OK (3521 chars)
+  [100/250] Analysing ... LEAD: Menarini MEA [T1] Tier 2 (Regional HQ (Medical Affairs))
+  [103/250] Scraping https://www.kezadgroup.com/ ... LEAD: Qserve Group [T4] Tier 1 (CRO)
+  [104/250] Scraping https://mbrsg.ae/research ... OK (3521 chars)
+  [103/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [105/250] Scraping https://chughtaiclinic.ae/ ... OK (3521 chars)
+  [105/250] Analysing ... LEAD: Chughtai Clinic Dubai [T6] Tier 2 (Hospital Group)
+  [106/250] Scraping https://pra-me.com/ ... OK (2483 chars)
+  [104/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [107/250] Scraping https://www.aimcongress.com/speakers-2026 ... OK (3521 chars)
+  [102/250] Analysing ... OK (3521 chars)
+  [107/250] Analysing ... LEAD: United Arab Emirates University (UAEU) [T7] Tier 3 (University/Research Institute)
+  [108/250] Scraping https://burjeel.com/best-telemedicine-apps-uae-2025/ ... OK (3521 chars)
+  [106/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [109/250] Scraping https://www.ctifacts.com/mea ... LEAD: Professional Regulatory Affairs (PRA) [T4] Tier 1 (Service Provider)
+  [110/250] Scraping https://usuaebusiness.org/wp-content/uploads/2021/02/Technol ... OK (3521 chars)
+  [109/250] Analysing ... OK (3521 chars)
+  [110/250] Analysing ... LEAD: CTI Clinical Trial and Consulting Services (MEA / Clinart MEA) [T4] Tier 1 (Clinical Research Organisation)
+  [111/250] Scraping https://www.thesaygen.com/ ... SKIP (not relevant / not a recognised type)
+  [112/250] Scraping https://mpchealthcare.com/ ... OK (3521 chars)
+  [111/250] Analysing ... LEAD: SayGen Genetics [T2] Tier 2 (MedTech/Diagnostics Firm)
+  [113/250] Scraping https://taxadepts.com/uae-life-sciences-tech-investment-2025 ... OK (3521 chars)
+  [112/250] Analysing ... OK (3521 chars)
+  [108/250] Analysing ... OK (3521 chars)
+  [113/250] Analysing ... LEAD: Modern Pharmaceutical LLC (MPC Healthcare) [T4] Tier 1 (Service Provider)
+  [114/250] Scraping https://www.dhcc.ae/media/news/eisai-pharmaceuticals-launche ... LEAD: Burjeel Holdings [T6] Tier 2 (Hospital Group)
+  [115/250] Scraping https://u.ae/en/information-and-services/health-and-fitness/ ... SKIP (not relevant / not a recognised type)
+  [116/250] Scraping https://www.corallabsuae.com/ ... OK (2648 chars)
+  [116/250] Analysing ... LEAD: Coral Laboratories & Chemicals Trading LLC [T4] Tier 1 (Product Supplier)
+  [117/250] Scraping https://www.mediaoffice.ae/en/news/2022/April/06-04/Dubai-Ch ... OK (3521 chars)
+  [114/250] Analysing ... LEAD: Eisai Pharmaceuticals MENA [T1] Tier 2 (Regional HQ (Medical Affairs))
+  [118/250] Scraping https://ontimehealthcare.com/healthcare-facility-licensing/ ... OK (3521 chars)
+  [117/250] Analysing ... OK (3521 chars)
+  [118/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [119/250] Scraping https://clutch.co/ae/pr-firms/healthcare-industry ... LEAD: OnTime Healthcare [T4] Tier 1 (Service Provider)
+  [120/250] Scraping https://nyuad.nyu.edu/en/research/research-institute-centers ... OK (919 chars)
+  [119/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [121/250] Scraping https://magnitt.com/research/2024-UAE-Venture-Investment-Pre ... OK (3521 chars)
+  [120/250] Analysing ... OK (3521 chars)
+  [121/250] Analysing ... LEAD: NYU Abu Dhabi Research Institute [T7] Tier 3 (University/Research Institute)
+  [122/250] Scraping http://www.dtec.ae/ ... SKIP (not relevant / not a recognised type)
+  [123/250] Scraping https://visionofresearch.ae/ ... OK (3521 chars)
+  [122/250] Analysing ... OK (2430 chars)
+  [115/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [124/250] Scraping https://dhcc.ae/ar/patient/community-directory/clinical-outp ... SKIP (not relevant / not a recognised type)
+  [125/250] Scraping https://www.ku.ac.ae/academics/college-of-medicine-and-healt ... OK (3521 chars)
+  [123/250] Analysing ... OK (3521 chars)
+  [124/250] Analysing ... LEAD: Vision of Research [T4] Tier 1 (CRO)
+  [126/250] Scraping https://www.epc.ae/ ... LEAD: Dubai Healthcare City Authority (DHCC) [T8] Tier 3 (Free Zone/Science Park)
+  [127/250] Scraping https://magnitt.com/news/top-7-funded-digital-healthcare-sta ... OK (3521 chars)
+  [125/250] Analysing ... OK (3521 chars)
+  [127/250] Analysing ... LEAD: Khalifa University of Science and Technology [T7] Tier 3 (University/Research Institute)
+  [128/250] Scraping https://agiomix.com/ ... SKIP (not relevant / not a recognised type)
+  [129/250] Scraping https://healthcare-marketing.agency/ ... OK (3521 chars)
+  [126/250] Analysing ... OK (3521 chars)
+  [128/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [130/250] Scraping https://www.arabianbusiness.com/abnews/dubai-chamber-of-comm ... LEAD: Agiomix [T2] Tier 1 (Genomic Research Organisation)
+  [131/250] Scraping https://www.prlog.org/13099342-top-clinical-research-compani ... OK (3521 chars)
+  [129/250] Analysing ... OK (1810 chars)
+  [130/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [132/250] Scraping https://doctorsclinicdubai.ae/ ... OK (3521 chars)
+  [131/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [133/250] Scraping https://www.hub71.com/latest-news/press-release/abu-dhabi-la ... OK (3521 chars)
+  [132/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [134/250] Scraping https://magnitt.com/news/2022ytd-top-healthcare-funding-roun ... OK (3521 chars)
+  [133/250] Analysing ... LEAD: Doctors Clinic Diagnostic Center (DCDC) [T6] Tier 2 (Hospital Group)
+  [135/250] Scraping https://magnitt.com/news/takalam-1m-pre-seed-53181 ... OK (3521 chars)
+  [134/250] Analysing ... LEAD: Hub71 [T8] Tier 3 (Incubator/Accelerator)
+  [136/250] Scraping https://www.globalpharma.ae/ ... SKIP (not relevant / not a recognised type)
+  [137/250] Scraping https://rfz.ae/uae-freezone-company-formation/dubai-freezone ... OK (3521 chars)
+  [135/250] Analysing ... LEAD: Takalam [T3] Tier 2 (Digital Health Platform)
+  [138/250] Scraping https://pharmamedicconsultancy.com/ ... OK (3521 chars)
+  [138/250] Analysing ... OK (216 chars)
+  [137/250] Analysing ... LEAD: Pharma Medica Consultancy [T4] Tier 1 (Service Provider)
+  [139/250] Scraping https://verticalfarmingshow.com/top-farms-in-uae.html ... LEAD: Dubai Biotechnology & Research Park (Dubai Science Park) [T8] Tier 3 (Free Zone/Science Park)
+  [140/250] Scraping https://www.mistdirectory.ae/pharmaceuticals-in-dubai/ ... OK (8472 chars)
+  [139/250] Analysing ... LEAD: Emirates Bustanica [T5] Tier 2 (Agri/Industrial Biotech)
+  [141/250] Scraping https://www.apexinstrument.me/advanced-life-sciences-and-med ... OK (3521 chars)
+  [140/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [142/250] Scraping https://lifespansportsmed.com/ ... OK (3521 chars)
+  [141/250] Analysing ... OK (3521 chars)
+  [142/250] Analysing ... LEAD: Apex Instrument (division of Apex Gulf Trading LLC) [T4] Tier 1 (Product Supplier)
+  [143/250] Scraping https://www.abudhabistartup.com/programs/incentive-program/h ... LEAD: Lifespan Sports Medicine & Wellness Clinic [T6] Tier 2 (Hospital Group)
+  [144/250] Scraping https://www.zulekhahospitals.com/dubai/medical-tourism ... OK (3521 chars)
+  [143/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [145/250] Scraping https://nacns.org/advocacy-policy/advocacy-resources/health- ... OK (3521 chars)
+  [144/250] Analysing ... OK (367 chars)
+  [145/250] Analysing ... LEAD: Zulekha Healthcare Group [T6] Tier 2 (Hospital Group)
+  [146/250] Scraping https://hawkridgecorp.com/services/registration-of-pharma-pr ... SKIP (not relevant / not a recognised type)
+  [147/250] Scraping https://med-tech.world/dubai/ ... OK (3521 chars)
+  [146/250] Analysing ... OK (3521 chars)
+  [147/250] Analysing ... LEAD: Hawkridge Group [T4] Tier 1 (Service Provider)
+  [148/250] Scraping https://m42.ae/media-resources/talks/genomic-screening-from- ... SKIP (not relevant / not a recognised type)
+  [149/250] Scraping https://ngobase.org/ciwa/AE.DU.DU/HLT/health-ngos-charities- ... OK (3521 chars)
+  [148/250] Analysing ... LEAD: M42 [T6] Tier 2 (Hospital Group)
+  [150/250] Scraping https://www.mubadalacapital.ae/ventures ... OK (66633 chars)
+  [149/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [151/250] Scraping https://www.gitex.com/News/gitex-global-announces-the-launch ... OK (3521 chars)
+  [151/250] Analysing ... OK (3109 chars)
+  [150/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [152/250] Scraping https://www.michaelpage.ae/jobs/healthcare-pharmaceutical ... LEAD: Mubadala Capital [T8] Tier 3 (VC/PE Firm)
+  [153/250] Scraping https://uaeresearchmap.ae/tech-transfer ... OK (3521 chars)
+  [152/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [154/250] Scraping https://www.dha.gov.ae/uploads/112021/97738f8d-7e7e-4448-a53 ... OK (1804 chars)
+  [153/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [155/250] Scraping https://www.mslabuae.com/ ... OK (3521 chars)
+  [155/250] Analysing ... LEAD: Metaverse Scientific Laboratory (MS Lab UAE) [T4] Tier 1 (Product Supplier)
+  [156/250] Scraping https://www.venturesouq.com/ ... OK (3521 chars)
+  [156/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [157/250] Scraping https://www.etihadcargo.com/en/news/abu-dhabi-is-underway-to ... OK (3521 chars)
+  [136/250] Analysing ... SKIP (no content)
+  [158/250] Scraping https://leaderlifesciences.com/ksa/genomics-and-molecular-di ... LEAD: Global Pharma [T1] Tier 2 (Pharma Manufacturer)
+  [159/250] Scraping https://www.jafza.ae/resource-centre/media/news/jafzas-strat ... OK (371 chars)
+  [158/250] Analysing ... LEAD: Leader Life Sciences [T2] Tier 1 (Product Supplier)
+  [160/250] Scraping https://ssbzh.ae/about-us/about-m42/ ... OK (1786 chars)
+  [154/250] Analysing ... OK (2813 chars)
+  [160/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [161/250] Scraping https://m42.ae/who-we-are/about-m42/ ... LEAD: Mubadala Health Dubai (Sheikh Shakhbout Medical City / SSBZH) [T6] Tier 2 (Hospital Group)
+  [162/250] Scraping https://medigence.com/united-arab-emirates/medical-tourism ... OK (3521 chars)
+  [161/250] Analysing ... OK (3521 chars)
+  [162/250] Analysing ... SKIP (no content)
+  [163/250] Scraping https://www.doh.gov.ae/en/research/CROs-approved-list ... LEAD: MediGence [T6] Tier 2 (Digital Health Platform)
+  [164/250] Scraping https://lab-suppliers.com/ ... LEAD: M42 [T6] Tier 2 (Hospital Group)
+  [165/250] Scraping https://blog.johner-institute.com/regulatory-affairs/united- ... OK (3521 chars)
+  [164/250] Analysing ... LEAD: Laboratory Scientific Supplies (LSS) [T4] Tier 1 (Product Supplier)
+  [166/250] Scraping https://www.cnn.com/world/dubai-gigafarm-biggest-vertical-fa ... OK (3521 chars)
+  [165/250] Analysing ... OK (3402 chars)
+  [163/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [167/250] Scraping https://www.ketigencehealth.com/about ... OK (3521 chars)
+  [166/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [168/250] Scraping https://dubaihealth.ae/ ... SKIP (not relevant / not a recognised type)
+  [169/250] Scraping https://www.valueinhealthjournal.com/article/S1098-3015(13)0 ... OK (2623 chars)
+  [167/250] Analysing ... LEAD: Ketigence Health (FZE) [T4] Tier 3 (Marketing/Medical-Comms Agency)
+  [170/250] Scraping https://infive.ae/startups-2/ ... SKIP (no content)
+  [171/250] Scraping https://www.adgm.com/business-areas/tech-startup ... OK (3521 chars)
+  [171/250] Analysing ... OK (3521 chars)
+  [169/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [172/250] Scraping https://www.digitalnexa.com/specialist-marketing-services/he ... OK (3521 chars)
+  [168/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [173/250] Scraping https://www.consultancy-me.com/news/10199/middle-east-a-risi ... LEAD: Dubai Health [T6] Tier 2 (Hospital Group)
+  [174/250] Scraping https://dmcc.ae/ ... OK (3521 chars)
+  [173/250] Analysing ... OK (3521 chars)
+  [172/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [175/250] Scraping https://www.dhcc.ae/patient/community-directory ... SKIP (not relevant / not a recognised type)
+  [176/250] Scraping https://www.jafza.ae/resource-centre/media/news/jafzas-healt ... OK (3521 chars)
+  [174/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [177/250] Scraping https://magnitt.com/startups/rocket-health-65726 ... OK (3521 chars)
+  [175/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [178/250] Scraping https://www.propertyfinder.ae/blog/pharmaceutical-companies- ... OK (3521 chars)
+  [177/250] Analysing ... LEAD: Rocket Health [T3] Tier 2 (Digital Health Platform)
+  [179/250] Scraping https://m42.ae/what-we-do/integrated-health-solutions/iros/ ... OK (3521 chars)
+  [178/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [180/250] Scraping https://nmc.ae/en/research ... OK (3521 chars)
+  [179/250] Analysing ... OK (3521 chars)
+  [180/250] Analysing ... LEAD: NMC Healthcare [T6] Tier 2 (Hospital Group)
+  [181/250] Scraping https://www.kenresearch.com/uae-pharmaceutical-contract-manu ... LEAD: IROS (Integrated Research & Outcomes Solutions) — part of M42 [T4] Tier 1 (CRO)
+  [182/250] Scraping https://www.dubaichambercommerce.com/en/business-groups-busi ... OK (3521 chars)
+  [181/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [183/250] Scraping https://srtip.ae/why-spark/ ... OK (3521 chars)
+  [176/250] Analysing ... LEAD: Jebel Ali Free Zone Authority (Jafza) [T8] Tier 3 (Free Zone/Science Park)
+  [184/250] Scraping https://www.magazine.medicaltourism.com/article/uae-launches ... OK (3521 chars)
+  [183/250] Analysing ... OK (3009 chars)
+  [184/250] Analysing ... LEAD: Sharjah Research, Technology and Innovation Park (SRTI Park / SPark) [T8] Tier 3 (Free Zone/Science Park)
+  [185/250] Scraping https://www.ku.ac.ae/btc ... SKIP (not relevant / not a recognised type)
+  [186/250] Scraping https://mohap.gov.ae/en/w/licensing-of-a-pharmaceutical-faci ... OK (3409 chars)
+  [185/250] Analysing ... OK (22379 chars)
+  [182/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [187/250] Scraping https://www.americanwellnesscenter.ae/Medical-Health-Service ... LEAD: Center for Biotechnology, Khalifa University [T7] Tier 3 (University/Research Institute)
+  [188/250] Scraping https://www.uaeu.ac.ae/en/research/centers/ ... OK (22572 chars)
+  [187/250] Analysing ... SKIP (no content)
+  [189/250] Scraping https://www.kenresearch.com/united-arab-emirates-orphan-drug ... LEAD: American Wellness Center [T6] Tier 2 (Hospital Group)
+  [190/250] Scraping https://startad.ae/programs/healthx/ ... OK (3521 chars)
+  [190/250] Analysing ... LEAD: startAD [T8] Tier 3 (Incubator/Accelerator)
+  [191/250] Scraping https://medprix.ae/ ... OK (3521 chars)
+  [188/250] Analysing ... LEAD: United Arab Emirates University (UAEU) [T7] Tier 3 (University/Research Institute)
+  [192/250] Scraping https://www.neomedicine.ae/ ... OK (3521 chars)
+  [189/250] Analysing ... OK (3521 chars)
+  [192/250] Analysing ... OK (3521 chars)
+  [191/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [193/250] Scraping https://americancenteruae.com/research/ ... SKIP (not relevant / not a recognised type)
+  [194/250] Scraping https://www.worldhealthexpo.com/events/healthcare/dubai/atte ... SKIP (not relevant / not a recognised type)
+  [195/250] Scraping https://www.innova-cro.com/cro-dubai-uae ... OK (2619 chars)
+  [195/250] Analysing ... OK (3521 chars)
+  [193/250] Analysing ... LEAD: INNOVA CRO [T4] Tier 1 (CRO)
+  [196/250] Scraping https://ha.ae/home/media-center/news/hamdan-foundation-advan ... OK (3521 chars)
+  [194/250] Analysing ... SKIP (not relevant / not a recognised type)
+  [197/250] Scraping https://www.metlife.ae/en/telemedicine/ ... LEAD: American Center for Psychiatry and Neurology (ACPN) [T4] Tier 1 (Clinical Research Organisation)
+  [198/250] Scraping https://oraseyacapital.com/ ... 

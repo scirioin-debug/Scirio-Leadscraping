@@ -1,0 +1,41 @@
+[
+  {
+    "isRelevant": true,
+    "companyName": "Notrox Research",
+    "companyType": "CRO",
+    "industryArea": "CRO - Clinical Research Organization",
+    "campaignTrack": "T4",
+    "country": "India",
+    "companySize": "51-200",
+    "companyLinkedin": null,
+    "hasResearchSignal": true,
+    "website": "https://www.pharmaceutical-technology.com/uncategorized/notrox-research/",
+    "dateAdded": "2026-07-06"
+  },
+  {
+    "isRelevant": true,
+    "companyName": "Kapiva",
+    "companyType": "Established Company",
+    "industryArea": "Ayurveda, Traditional Wellness Innovation, Herbal/Natural Health Products",
+    "campaignTrack": "T1",
+    "country": "India",
+    "companySize": "51-200",
+    "companyLinkedin": null,
+    "hasResearchSignal": true,
+    "website": "https://innovation.kapiva.in/",
+    "dateAdded": "2026-07-06"
+  },
+  {
+    "isRelevant": true,
+    "companyName": "Centre for Cellular and Molecular Platforms (C-CAMP)",
+    "companyType": "Science Park",
+    "industryArea": "Life Sciences Incubator & Biotech Ecosystem",
+    "campaignTrack": "T7",
+    "country": "India",
+    "companySize": "51-200",
+    "companyLinkedin": null,
+    "hasResearchSignal": true,
+    "website": "https://www.startupgrantsindia.com/providers/c-camp-bangalore",
+    "dateAdded": "2026-07-06"
+  }
+]

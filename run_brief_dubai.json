@@ -1,0 +1,5 @@
+{
+  "tracks": ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8"],
+  "budgetUsd": 3,
+  "notes": "Dubai primary, rest of UAE (Abu Dhabi, Sharjah, RAK) secondary, per spec. Company-only output, rule-based tier, no contacts this pass."
+}

@@ -1,0 +1,604 @@
+=== SciRio Overseas Scraping Agent (SG / MY / ID) ===
+
+[Dedup] Loaded 141 companies from prior overseas master list.
+
+[Wave 2] Running 139 search queries (segment + association + city-level)...
+
+  [1/139] (Singapore) clinical stage biopharma firm Singapore ... 8 results
+  [2/139] (Singapore) gene therapy manufacturer Singapore ... 9 results
+  [3/139] (Singapore) orphan drug developer Singapore ... 9 results
+  [4/139] (Singapore) rare disease therapeutics company Singapore ... 9 results
+  [5/139] (Singapore) rare disease research foundation Singapore ... 8 results
+  [6/139] (Singapore) pharmaceutical logistics provider Singapore ... 9 results
+  [7/139] (Singapore) cold chain pharma distributor Singapore ... 9 results
+  [8/139] (Singapore) molecular diagnostics company Singapore ... 9 results
+  [9/139] (Singapore) genome sequencing lab Singapore ... 9 results
+  [10/139] (Singapore) medtech device manufacturer Singapore ... 9 results
+  [11/139] (Singapore) medical device innovation company Singapore ... 9 results
+  [12/139] (Singapore) surgical device startup Singapore ... 8 results
+  [13/139] (Singapore) stem cell therapy company Singapore ... 9 results
+  [14/139] (Singapore) 3D bioprinting company Singapore ... 9 results
+  [15/139] (Singapore) healthtech AI diagnostics startup Singapore ... 8 results
+  [16/139] (Singapore) clinical decision support software company Singapore ... 9 results
+  [17/139] (Singapore) virtual care platform company Singapore ... 9 results
+  [18/139] (Singapore) remote patient monitoring startup Singapore ... 7 results
+  [19/139] (Singapore) chronic disease patient app Singapore ... 9 results
+  [20/139] (Singapore) patient engagement platform startup Singapore ... 8 results
+  [21/139] (Singapore) clinical research organisation company Singapore ... 9 results
+  [22/139] (Singapore) biologics contract manufacturer Singapore ... 9 results
+  [23/139] (Singapore) lab reagent supplier company Singapore ... 8 results
+  [24/139] (Singapore) biodegradable materials biotech company Singapore ... 7 results
+  [25/139] (Singapore) green chemistry biotech startup Singapore ... 8 results
+  [26/139] (Singapore) precision agriculture biotech company Singapore ... 8 results
+  [27/139] (Singapore) industrial enzyme biotech company Singapore ... 8 results
+  [28/139] (Singapore) sustainable aquaculture biotech startup Singapore ... 6 results
+  [29/139] (Singapore) hospital facility management company Singapore ... 9 results
+  [30/139] (Singapore) healthcare infrastructure operator Singapore ... 8 results
+  [31/139] (Singapore) regional healthcare network operator Singapore ... 9 results
+  [32/139] (Singapore) community hospital group Singapore ... 9 results
+  [33/139] (Singapore) medical travel facilitator company Singapore ... 9 results
+  [34/139] (Singapore) health tourism agency Singapore ... 9 results
+  [35/139] (Singapore) occupational health services provider Singapore ... 9 results
+  [36/139] (Singapore) corporate wellness health company Singapore ... 9 results
+  [37/139] (Singapore) herbal medicine research company Singapore ... 9 results
+  [38/139] (Singapore) integrative health clinic startup Singapore ... 7 results
+  [39/139] (Singapore) functional nutrition startup Singapore ... 8 results
+  [40/139] (Singapore) personalised nutrition company Singapore ... 9 results
+  [41/139] (Singapore) life sciences research centre Singapore ... 9 results
+  [42/139] (Singapore) university biotech research lab Singapore ... 9 results
+  [43/139] (Singapore) health foundation nonprofit organisation Singapore ... 8 results
+  [44/139] (Singapore) patient advocacy nonprofit Singapore ... 7 results
+  [45/139] (Singapore) health policy research institute Singapore ... 8 results
+  [46/139] (Singapore) healthcare think tank organisation Singapore ... 8 results
+  [47/139] (Singapore) clinical training provider company Singapore ... 9 results
+  [48/139] (Singapore) medical education startup Singapore ... 8 results
+  [49/139] (Singapore) health microinsurance provider Singapore ... 9 results
+  [50/139] (Singapore) healthcare fintech company Singapore ... 8 results
+  [51/139] (Malaysia) clinical stage biopharma firm Malaysia ... 9 results
+  [52/139] (Malaysia) gene therapy manufacturer Malaysia ... 9 results
+  [53/139] (Malaysia) orphan drug developer Malaysia ... 9 results
+  [54/139] (Malaysia) rare disease therapeutics company Malaysia ... 8 results
+  [55/139] (Malaysia) rare disease research foundation Malaysia ... 8 results
+  [56/139] (Malaysia) pharmaceutical logistics provider Malaysia ... 9 results
+  [57/139] (Malaysia) cold chain pharma distributor Malaysia ... 9 results
+  [58/139] (Malaysia) molecular diagnostics company Malaysia ... 9 results
+  [59/139] (Malaysia) genome sequencing lab Malaysia ... 9 results
+  [60/139] (Malaysia) medtech device manufacturer Malaysia ... 9 results
+  [61/139] (Malaysia) medical device innovation company Malaysia ... 8 results
+  [62/139] (Malaysia) surgical device startup Malaysia ... 7 results
+  [63/139] (Malaysia) stem cell therapy company Malaysia ... 9 results
+  [64/139] (Malaysia) 3D bioprinting company Malaysia ... 7 results
+  [65/139] (Malaysia) healthtech AI diagnostics startup Malaysia ... 7 results
+  [66/139] (Malaysia) clinical decision support software company Malaysia ... 9 results
+  [67/139] (Malaysia) virtual care platform company Malaysia ... 7 results
+  [68/139] (Malaysia) remote patient monitoring startup Malaysia ... 6 results
+  [69/139] (Malaysia) chronic disease patient app Malaysia ... 9 results
+  [70/139] (Malaysia) patient engagement platform startup Malaysia ... 5 results
+  [71/139] (Malaysia) clinical research organisation company Malaysia ... 8 results
+  [72/139] (Malaysia) biologics contract manufacturer Malaysia ... 8 results
+  [73/139] (Malaysia) lab reagent supplier company Malaysia ... 9 results
+  [74/139] (Malaysia) biodegradable materials biotech company Malaysia ... 6 results
+  [75/139] (Malaysia) green chemistry biotech startup Malaysia ... 7 results
+  [76/139] (Malaysia) precision agriculture biotech company Malaysia ... 8 results
+  [77/139] (Malaysia) industrial enzyme biotech company Malaysia ... 8 results
+  [78/139] (Malaysia) sustainable aquaculture biotech startup Malaysia ... 7 results
+  [79/139] (Malaysia) hospital facility management company Malaysia ... 9 results
+  [80/139] (Malaysia) healthcare infrastructure operator Malaysia ... 8 results
+  [81/139] (Malaysia) regional healthcare network operator Malaysia ... 8 results
+  [82/139] (Malaysia) community hospital group Malaysia ... 9 results
+  [83/139] (Malaysia) medical travel facilitator company Malaysia ... 8 results
+  [84/139] (Malaysia) health tourism agency Malaysia ... 9 results
+  [85/139] (Malaysia) occupational health services provider Malaysia ... 8 results
+  [86/139] (Malaysia) corporate wellness health company Malaysia ... 9 results
+  [87/139] (Malaysia) herbal medicine research company Malaysia ... 9 results
+  [88/139] (Malaysia) integrative health clinic startup Malaysia ... 9 results
+  [89/139] (Malaysia) functional nutrition startup Malaysia ... 8 results
+  [90/139] (Malaysia) personalised nutrition company Malaysia ... 9 results
+  [91/139] (Malaysia) life sciences research centre Malaysia ... 9 results
+  [92/139] (Malaysia) university biotech research lab Malaysia ... 6 results
+  [93/139] (Malaysia) health foundation nonprofit organisation Malaysia ... 8 results
+  [94/139] (Malaysia) patient advocacy nonprofit Malaysia ... 8 results
+  [95/139] (Malaysia) health policy research institute Malaysia ... 7 results
+  [96/139] (Malaysia) healthcare think tank organisation Malaysia ... 9 results
+  [97/139] (Malaysia) clinical training provider company Malaysia ... 8 results
+  [98/139] (Malaysia) medical education startup Malaysia ... 8 results
+  [99/139] (Malaysia) health microinsurance provider Malaysia ... 9 results
+  [100/139] (Malaysia) healthcare fintech company Malaysia ... 9 results
+  [101/139] (Indonesia) healthtech AI diagnostics startup Indonesia ... 7 results
+  [102/139] (Indonesia) clinical decision support software company Indonesia ... 7 results
+  [103/139] (Indonesia) virtual care platform company Indonesia ... 8 results
+  [104/139] (Indonesia) remote patient monitoring startup Indonesia ... 8 results
+  [105/139] (Indonesia) chronic disease patient app Indonesia ... 8 results
+  [106/139] (Indonesia) patient engagement platform startup Indonesia ... 8 results
+  [107/139] (Indonesia) biodegradable materials biotech company Indonesia ... 8 results
+  [108/139] (Indonesia) green chemistry biotech startup Indonesia ... 5 results
+  [109/139] (Indonesia) precision agriculture biotech company Indonesia ... 8 results
+  [110/139] (Indonesia) industrial enzyme biotech company Indonesia ... 9 results
+  [111/139] (Indonesia) sustainable aquaculture biotech startup Indonesia ... 8 results
+  [112/139] (Singapore) BioSingapore member company biotech ... 9 results
+  [113/139] (Singapore) A*STAR spin-off startup biotech company ... 8 results
+  [114/139] (Singapore) Enterprise Singapore health tech grant company ... 7 results
+  [115/139] (Singapore) Singapore medtech startup accelerator portfolio ... 8 results
+  [116/139] (Malaysia) MedTech Malaysia member company ... 9 results
+  [117/139] (Malaysia) Bioeconomy Corporation Malaysia BioNexus status company ... 8 results
+  [118/139] (Malaysia) Cradle Fund Malaysia biotech startup portfolio ... 8 results
+  [119/139] (Malaysia) MaGIC Malaysia health startup accelerator ... 8 results
+  [120/139] (Malaysia) MDEC Malaysia digital health startup company ... 7 results
+  [121/139] (Indonesia) Indonesia digital health startup funding company ... 8 results
+  [122/139] (Indonesia) Indonesia agritech biotech startup company ... 8 results
+  [123/139] (Indonesia) Indonesia telemedicine startup company ... 8 results
+  [124/139] (Malaysia) biotech healthtech startup company Kuala Lumpur ... 7 results
+  [125/139] (Malaysia) CRO CDMO contract research company Kuala Lumpur ... 8 results
+  [126/139] (Malaysia) biotech healthtech startup company Penang ... 8 results
+  [127/139] (Malaysia) CRO CDMO contract research company Penang ... 9 results
+  [128/139] (Malaysia) biotech healthtech startup company Selangor ... 7 results
+  [129/139] (Malaysia) CRO CDMO contract research company Selangor ... 8 results
+  [130/139] (Malaysia) biotech healthtech startup company Johor Bahru ... 8 results
+  [131/139] (Malaysia) CRO CDMO contract research company Johor Bahru ... 9 results
+  [132/139] (Indonesia) biotech healthtech startup company Jakarta ... 7 results
+  [133/139] (Indonesia) CRO CDMO contract research company Jakarta ... 9 results
+  [134/139] (Indonesia) biotech healthtech startup company Bandung ... 6 results
+  [135/139] (Indonesia) CRO CDMO contract research company Bandung ... 9 results
+  [136/139] (Indonesia) biotech healthtech startup company Surabaya ... 7 results
+  [137/139] (Indonesia) CRO CDMO contract research company Surabaya ... 9 results
+  [138/139] (Indonesia) biotech healthtech startup company Yogyakarta ... 8 results
+  [139/139] (Indonesia) CRO CDMO contract research company Yogyakarta ... 9 results
+
+Total unique URLs: 979 (from 1138 raw results)
+
+Pre-filter: 979 -> 957 URLs (dropped 22 junk)
+
+Scraping and analysing 957 URLs (concurrency: 3)...
+
+  [1/957] (Singapore) Scraping https://www.moe.gov.sg/sgis/sponsoring-organisations/industr ...   [2/957] (Singapore) Scraping https://biopharmguy.com/links/company-by-location-singapore. ...   [3/957] (Singapore) Scraping https://builtinsingapore.com/articles/biotech-companies-in-s ... OK (2713 chars)
+  [1/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [4/957] (Singapore) Scraping https://www.edb.gov.sg/en/our-industries/biotechnology-pharm ... OK (3521 chars)
+  [2/957] Analysing ... OK (3521 chars)
+  [3/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [5/957] (Singapore) Scraping https://app.biopharmiq.com/company-lists-all/list-of-biotech ... SKIP (no content)
+  [6/957] (Singapore) Scraping https://www.amgen.com.sg/ ... SKIP (model_flagged_not_relevant)
+  [7/957] (Singapore) Scraping https://www.fiercebiotech.com/biotech/20-years-singapore-sti ... OK (3521 chars)
+  [6/957] Analysing ... OK (318 chars)
+  [5/957] Analysing ... OK (1730 chars)
+  [7/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [8/957] (Singapore) Scraping https://www.f6s.com/companies/biotech/singapore/co ... SKIP (model_flagged_not_relevant)
+  [9/957] (Singapore) Scraping https://www.sginnovate.com/blog/guide-singapores-cell-gene-t ... SKIP (model_flagged_not_relevant)
+  [10/957] (Singapore) Scraping https://www.aseanbriefing.com/news/cell-and-gene-therapy-man ... OK (896 chars)
+  [8/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [11/957] (Singapore) Scraping https://www.miltenyibiotec.com/SG-en/applications/cell-and-g ... OK (3521 chars)
+  [10/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [12/957] (Singapore) Scraping https://cris.sg/news-and-events/media-releases/230804-actris ... OK (3521 chars)
+  [12/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [13/957] (Singapore) Scraping https://www.sgs.com/en-sg/services/cell-and-gene-therapies ... OK (3521 chars)
+  [9/957] Analysing ... OK (379 chars)
+  [13/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [14/957] (Singapore) Scraping https://actris.sg/ ... SKIP (model_flagged_not_relevant)
+  [15/957] (Singapore) Scraping https://app.biopharmiq.com/company-lists-all/list-of-gene-th ... OK (3521 chars)
+  [14/957] Analysing ... OK (1893 chars)
+  [11/957] Analysing ... OK (294 chars)
+  [15/957] Analysing ... LEAD: Advanced Cell Therapy and Research Institute, Singapore (ACTRIS) [Regenerative Medicine & 3D Bioprinting Startups] relevance=strong
+  [16/957] (Singapore) Scraping https://www.scgcell.com/ ... LEAD: Biosyngen [Biopharma, Vaccines & Advanced Therapeutics] relevance=medium
+  [17/957] (Singapore) Scraping https://www.edb.gov.sg/en/business-insights/insights/new-man ... SKIP (model_flagged_not_relevant)
+  [18/957] (Singapore) Scraping https://globalforum.diaglobal.org/issue/december-2021/key-fe ... OK (2024 chars)
+  [18/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [19/957] (Singapore) Scraping https://www.pacificbridgemedical.com/ufaq/how-does-singapore ... OK (3521 chars)
+  [19/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [20/957] (Singapore) Scraping https://theregconsultants.com/news-articles/why-some-drugs-a ... OK (2207 chars)
+  [16/957] Analysing ... LEAD: SCG Cell Therapy Pte Ltd [Biopharma, Vaccines & Advanced Therapeutics] relevance=strong
+  [21/957] (Singapore) Scraping https://www.remedy-company.com/en/column/global_nl/202108_or ... OK (233 chars)
+  [17/957] Analysing ... OK (3521 chars)
+  [20/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [22/957] (Singapore) Scraping https://lkyspp.nus.edu.sg/docs/cases/financerarediseasesgp_s ... LEAD: The Reg Consultants Pte Ltd [Enabling Platforms, CROs & B2B Services (incl. CDMOs, suppliers)] relevance=medium
+  [23/957] (Singapore) Scraping https://link.springer.com/article/10.1186/s13561-024-00519-1 ... OK (3521 chars)
+  [21/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [24/957] (Singapore) Scraping https://www.terrapinn.com/conference/world-orphan-drug-congr ... OK (3521 chars)
+  [22/957] Analysing ... OK (2896 chars)
+  [23/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [25/957] (Singapore) Scraping https://sso.agc.gov.sg/SL-Rev/MA1975-OR12/Published/20050331 ... OK (3521 chars)
+  [24/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [26/957] (Singapore) Scraping https://www.marketdataforecast.com/market-reports/asia-pacif ... OK (1379 chars)
+  [25/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [27/957] (Singapore) Scraping https://www.kkh.com.sg/giving/rare-disease-fund ... SKIP (model_flagged_not_relevant)
+  [28/957] (Singapore) Scraping https://rdss.org.sg/ ... OK (3521 chars)
+  [26/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [29/957] (Singapore) Scraping https://www.sma.org.sg/news/2024/February/Rare-but-Real-Sing ... OK (3521 chars)
+  [27/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [30/957] (Singapore) Scraping https://isomer-user-content.by.gov.sg/68/26a58764-19ac-482e- ... SKIP (no content)
+  [31/957] (Singapore) Scraping https://www.pfizer.com.sg/our-science/focus-areas/rare-disea ... OK (258 chars)
+  [28/957] Analysing ... LEAD: Rare Disorders Society (Singapore) [Patient Communities & Support Platforms] relevance=medium
+  [32/957] (Singapore) Scraping https://www.moh.gov.sg/newsroom/rare-disease-fund-to-provide ... OK (2454 chars)
+  [31/957] Analysing ... SKIP (no content)
+  [33/957] (Singapore) Scraping https://www.singhealth.com.sg/our-specialties/genomic-medici ... SKIP (model_flagged_not_relevant)
+  [34/957] (Singapore) Scraping https://www.cambridge.org/core/journals/international-journa ... OK (7581 chars)
+  [29/957] Analysing ... SKIP (no content)
+  [35/957] (Singapore) Scraping https://www.nrf.gov.sg/ ... SKIP (model_flagged_not_relevant)
+  [36/957] (Singapore) Scraping https://www.tanotofoundation.org/tanoto-foundation-donates-t ... SKIP (no content)
+  [37/957] (Singapore) Scraping https://rdss.org.sg/rare-disease-fund/ ... OK (3521 chars)
+  [35/957] Analysing ... OK (3521 chars)
+  [34/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [38/957] (Singapore) Scraping https://www.moh.gov.sg/newsroom/rare-disease-fund/ ... SKIP (model_flagged_not_relevant)
+  [39/957] (Singapore) Scraping https://www.giving.sg/organisation/profile/61733edd-7387-484 ... OK (3408 chars)
+  [38/957] Analysing ... OK (276 chars)
+  [37/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [40/957] (Singapore) Scraping https://www.sfspharma.com/ ... LEAD: Rare Disease Society Singapore (RDSS) [Healthcare NGOs & Foundations] relevance=medium
+  [41/957] (Singapore) Scraping https://sts.com.sg/pharma-cold-chain-logistics/ ... SKIP (no content)
+  [42/957] (Singapore) Scraping https://cryopdp.com/network-and-locations/cryopdp-singapore/ ... OK (3467 chars)
+  [39/957] Analysing ... LEAD: Rare Disease Fund [Healthcare NGOs & Foundations] relevance=medium
+  [43/957] (Singapore) Scraping https://www.dhl.com/sg-en/home/life-sciences-and-healthcare- ... SKIP (no content)
+  [44/957] (Singapore) Scraping https://www.biocair.com/en/blog/singapore-pharma ... OK (25539 chars)
+  [40/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [45/957] (Singapore) Scraping https://www.kuehne-nagel.com/sg/industry-solutions/healthcar ... OK (3521 chars)
+  [44/957] Analysing ... OK (3521 chars)
+  [45/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [46/957] (Singapore) Scraping https://ensun.io/search/pharmaceutical-logistics/singapore ... SKIP (model_flagged_not_relevant)
+  [47/957] (Singapore) Scraping https://www.zhenghelogistics.com/post/zhenghe-logistics-the- ... OK (3521 chars)
+  [42/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [48/957] (Singapore) Scraping https://www.ups.com/sg/en/healthcare/solutions/pharma ... SKIP (no content)
+  [49/957] (Singapore) Scraping https://www.clarionshipping.com/en-sg/blog/cold-chain-growth ... SKIP (no content)
+  [50/957] (Singapore) Scraping https://www.singpost.com/enterprise/delivery-solutions/domes ... OK (3521 chars)
+  [47/957] Analysing ... OK (264 chars)
+  [46/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [51/957] (Singapore) Scraping https://www.dhl.com/sg-en/campaign/csi/we-care/cold-chain-wh ... SKIP (model_flagged_not_relevant)
+  [52/957] (Singapore) Scraping https://tla.edu.sg/course/specialist-certificate-cold-chain- ... SKIP (no content)
+  [53/957] (Singapore) Scraping https://sts.com.sg/7-tips-for-improving-cold-chain-managemen ... OK (3369 chars)
+  [50/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [54/957] (Singapore) Scraping https://sg.finance.yahoo.com/news/singapores-cold-chain-logi ... OK (3521 chars)
+  [52/957] Analysing ... SKIP (no content)
+  [55/957] (Singapore) Scraping https://gs1.org.sg/about-sccc/ ... LEAD: The Logistics Academy (TLA) [Healthcare Education & Training Providers] relevance=medium
+  [56/957] (Singapore) Scraping https://sg.linkedin.com/company/globalcoldchainsolutionsg ... OK (3521 chars)
+  [53/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [57/957] (Singapore) Scraping https://www.sdt-molecular.com/ ... OK (3521 chars)
+  [55/957] Analysing ... OK (3521 chars)
+  [56/957] Analysing ... OK (3521 chars)
+  [57/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [58/957] (Singapore) Scraping https://www.a-star.edu.sg/gis/our-science/molecular-diagnost ... LEAD: Global Cold Chain Solutions Pte Ltd [Pharma Distribution & Logistics] relevance=medium
+  [59/957] (Singapore) Scraping https://www.innoquest.com.sg/ ... OK (2685 chars)
+  [58/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [60/957] (Singapore) Scraping https://www.sgh.com.sg/our-specialties/pathology/pathology-l ... OK (1334 chars)
+  [59/957] Analysing ... LEAD: Innoquest Diagnostics Pte Ltd [Diagnostics & Genomics] relevance=medium
+  [61/957] (Singapore) Scraping https://www.credodxbiomed.com/ ... SKIP (model_flagged_not_relevant)
+  [62/957] (Singapore) Scraping https://app.biopharmiq.com/company-lists-all/list-of-diagnos ... OK (3521 chars)
+  [60/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [63/957] (Singapore) Scraping https://www.hologic.com.sg/en-sg/molecular-diagnostics ... OK (3521 chars)
+  [61/957] Analysing ... OK (293 chars)
+  [62/957] Analysing ... LEAD: Credo Diagnostics Biomedical [Diagnostics & Genomics] relevance=strong
+  [64/957] (Singapore) Scraping https://www.camtechlab.com/ ... SKIP (model_flagged_not_relevant)
+  [65/957] (Singapore) Scraping https://www.novogene.com/us-en/about/news/novogeneait-genomi ... OK (3521 chars)
+  [65/957] Analysing ... OK (3521 chars)
+  [63/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [66/957] (Singapore) Scraping https://npm.sg/ ... SKIP (model_flagged_not_relevant)
+  [67/957] (Singapore) Scraping https://frontlinegenomics.com/world-of-genomics-singapore/ ... OK (9011 chars)
+  [64/957] Analysing ... SKIP (no content)
+  [68/957] (Singapore) Scraping https://www.dbs.nus.edu.sg/research/centres-museum-and-facil ... LEAD: Camtech Laboratory [Diagnostics & Genomics] relevance=medium
+  [69/957] (Singapore) Scraping https://genesolutions.com/our-laboratories ... SKIP (no content)
+  [70/957] (Singapore) Scraping https://www.nccs.com.sg/research-innovation/research-labs/me ... OK (3521 chars)
+  [66/957] Analysing ... OK (3521 chars)
+  [68/957] Analysing ... OK (3521 chars)
+  [70/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [71/957] (Singapore) Scraping https://nextlevelgenomics.com/ ... SKIP (model_flagged_not_relevant)
+  [72/957] (Singapore) Scraping https://www.mirxes.com/discovery-genomics/ ... SKIP (model_flagged_not_relevant)
+  [73/957] (Singapore) Scraping https://www.a-star.edu.sg/gis/our-science/sequencing-platfor ... OK (3521 chars)
+  [71/957] Analysing ... LEAD: Next Level Genomics [Diagnostics & Genomics] relevance=strong
+  [74/957] (Singapore) Scraping https://www.edb.gov.sg/en/our-industries/medical-technology. ... OK (3521 chars)
+  [72/957] Analysing ... SKIP (no content)
+  [75/957] (Singapore) Scraping https://www.singaporemedtech.com/ ... LEAD: MiRXES [Diagnostics & Genomics] relevance=strong
+  [76/957] (Singapore) Scraping https://www.merit.com/careers/merit-facilities/singapore/ ... OK (3521 chars)
+  [73/957] Analysing ... OK (1008 chars)
+  [75/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [77/957] (Singapore) Scraping https://dpseng.com.sg/definitive-singapore-pharma-job-websit ... SKIP (model_flagged_not_relevant)
+  [78/957] (Singapore) Scraping https://www.hsa.gov.sg/medical-devices/md/ ... OK (3521 chars)
+  [77/957] Analysing ... OK (3521 chars)
+  [76/957] Analysing ... LEAD: DPS Education [Healthcare Education & Training Providers] relevance=medium
+  [79/957] (Singapore) Scraping https://www.straitstimes.com/singapore/singapore-s-medtech-s ... OK (3405 chars)
+  [78/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [80/957] (Singapore) Scraping https://sgmedtech.com.sg/ ... SKIP (model_flagged_not_relevant)
+  [81/957] (Singapore) Scraping https://www.glassdoor.sg/Explore/top-health-care-products-ma ... OK (3521 chars)
+  [79/957] Analysing ... OK (3521 chars)
+  [81/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [82/957] (Singapore) Scraping https://www.genesismedtech.com/portfolio/ ... OK (3521 chars)
+  [80/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [83/957] (Singapore) Scraping https://nhic.sg/innovation-portfolio/startups/startups-1/ ... LEAD: SG MedTech (SMC) [Medical Devices & MedTech Solutions] relevance=medium
+  [84/957] (Singapore) Scraping https://www.lusha.com/company-search/medical-equipment-manuf ... OK (3521 chars)
+  [83/957] Analysing ... OK (3436 chars)
+  [82/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [85/957] (Singapore) Scraping https://scopicsoftware.com/blog/medtech-startups-from-singap ... LEAD: Genesis MedTech [Medical Devices & MedTech Solutions] relevance=strong
+  [86/957] (Singapore) Scraping https://singapore.acclime.com/guides/medtech-startups/ ... OK (3521 chars)
+  [84/957] Analysing ... OK (1875 chars)
+  [86/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [87/957] (Singapore) Scraping https://scaler8.com/insights/meet-the-singapore-startups-in- ... SKIP (model_flagged_not_relevant)
+  [88/957] (Singapore) Scraping https://www.startupsg.gov.sg/profiles/33897 ... OK (3521 chars)
+  [85/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [89/957] (Singapore) Scraping https://www.stemcell.com/locations/asia/singapore ... OK (3521 chars)
+  [87/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [90/957] (Singapore) Scraping https://www.betalife.sg/ ... OK (1883 chars)
+  [88/957] Analysing ... OK (2784 chars)
+  [90/957] Analysing ... LEAD: NousQ Pte. Ltd. [Medical Devices & MedTech Solutions] relevance=strong
+  [91/957] (Singapore) Scraping https://www.drandrewdutton.com/stem-cell-therapy/ ... LEAD: BetaLife Pte Ltd [Regenerative Medicine & 3D Bioprinting Startups] relevance=strong
+  [92/957] (Singapore) Scraping https://www.stemcell.org.sg/ ... OK (3521 chars)
+  [89/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [93/957] (Singapore) Scraping https://www.health365.asia/stem-cell-singapore-treatments-co ... SKIP (no content)
+  [94/957] (Singapore) Scraping https://www.parkwaycancercentre.com/sg/treatments/stem-cell- ... OK (1867 chars)
+  [91/957] Analysing ... LEAD: Dr Andrew Dutton Orthopaedic & Sports Clinic (Elite Ortho) [Medical Devices & MedTech Solutions] relevance=medium
+  [95/957] (Singapore) Scraping https://drdennisng.asianhealthcare.com.sg/stem-cell-therapy- ... OK (1382 chars)
+  [94/957] Analysing ... OK (9726 chars)
+  [92/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [96/957] (Singapore) Scraping https://medeze.sg/ ... LEAD: Stem Cell Society Singapore [Academic & Research Orgs] relevance=strong
+  [97/957] (Singapore) Scraping https://3dbots.sg/3d-bioprinting/ ... OK (2713 chars)
+  [96/957] Analysing ... LEAD: Medeze Group Pte Ltd [Regenerative Medicine & 3D Bioprinting Startups] relevance=strong
+  [98/957] (Singapore) Scraping https://www.ntu.edu.sg/sc3dp ... OK (3521 chars)
+  [95/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [99/957] (Singapore) Scraping https://www.sgh.com.sg/news/lighternotes/using-3d-printing-t ... OK (3521 chars)
+  [97/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [100/957] (Singapore) Scraping https://www.zelta3d.com/ ... OK (3521 chars)
+  [99/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [101/957] (Singapore) Scraping https://builtinsingapore.com/articles/singapore-3d-printing- ... OK (3521 chars)
+  [101/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [102/957] (Singapore) Scraping https://namic.sg/am_directory/additive3d-asia/ ... OK (3521 chars)
+  [98/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [103/957] (Singapore) Scraping https://www.chemtron.asia/ ... OK (3521 chars)
+  [102/957] Analysing ... OK (3521 chars)
+  [100/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [104/957] (Singapore) Scraping https://news.nus.edu.sg/combining-3d-bioprinting-with-ai-to- ... SKIP (model_flagged_not_relevant)
+  [105/957] (Singapore) Scraping https://www.sginnovate.com/event/3d-printed-tissues-and-biop ... OK (3521 chars)
+  [104/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [106/957] (Singapore) Scraping https://www.sotatek.com/blogs/software-development/healthtec ... OK (3521 chars)
+  [103/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [107/957] (Singapore) Scraping https://www.biospectrumasia.com/news/54/24876/singapore-base ... OK (3521 chars)
+  [106/957] Analysing ... OK (3521 chars)
+  [105/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [108/957] (Singapore) Scraping https://hivelife.com/healthtech-startups-singapore/ ... OK (3521 chars)
+  [107/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [109/957] (Singapore) Scraping https://www.synapxe.sg/healthtech/health-ai ... LEAD: Qritive [AI, Data Science & Predictive Analytics in Healthcare] relevance=strong
+  [110/957] (Singapore) Scraping https://www.qritive.com/ ... OK (3521 chars)
+  [108/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [111/957] (Singapore) Scraping https://builtinsingapore.com/companies/type/healthtech-compa ... OK (3521 chars)
+  [110/957] Analysing ... OK (3521 chars)
+  [111/957] Analysing ... LEAD: Qritive [Diagnostics & Genomics] relevance=strong
+  [112/957] (Singapore) Scraping https://www.moh.gov.sg/newsroom/ai-based-diagnostic-solution ... OK (3521 chars)
+  [109/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [113/957] (Singapore) Scraping https://gitexasia.com/gitexdigihealthsingapore ... SKIP (model_flagged_not_relevant)
+  [114/957] (Singapore) Scraping https://asiaactual.com/blog/singapore-hsa-issues-new-samd-gu ... OK (3361 chars)
+  [112/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [115/957] (Singapore) Scraping https://apacmed.org/wp-content/uploads/2024/05/Singapore_Mar ... OK (3521 chars)
+  [113/957] Analysing ... OK (3521 chars)
+  [115/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [116/957] (Singapore) Scraping https://www.fortunesoftit.com/sg/life-sciences/medical-devic ... OK (3521 chars)
+  [114/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [117/957] (Singapore) Scraping https://innovenn.com/software-as-a-medical-device-samd/clini ... SKIP (model_flagged_not_relevant)
+  [118/957] (Singapore) Scraping https://seedscapital.sg/portfolio-companies/hbms/ ... OK (3521 chars)
+  [116/957] Analysing ... OK (3521 chars)
+  [117/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [119/957] (Singapore) Scraping https://evidence.care/clinical-decision-support-companies/ ... OK (2820 chars)
+  [118/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [120/957] (Singapore) Scraping https://www.wolterskluwer.com/en-sg/news/wolters-kluwer-laun ... SKIP (model_flagged_not_relevant)
+  [121/957] (Singapore) Scraping https://www.epicshare.org/share-and-learn/juronghealth-bpa-o ... OK (3521 chars)
+  [119/957] Analysing ... OK (3521 chars)
+  [120/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [122/957] (Singapore) Scraping https://www.synapxe.sg/healthtech/telehealth/video-consultat ... SKIP (model_flagged_not_relevant)
+  [123/957] (Singapore) Scraping https://speedoc.com/ ... OK (3521 chars)
+  [123/957] Analysing ... LEAD: Speedoc [Telemedicine & Remote Care Ecosystem] relevance=medium
+  [124/957] (Singapore) Scraping https://mantra.care/singapore/virtual-care-telehealth-singap ... OK (253 chars)
+  [121/957] Analysing ... OK (3521 chars)
+  [122/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [125/957] (Singapore) Scraping https://sg.linkedin.com/company/teladochealthasia ... OK (3521 chars)
+  [124/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [126/957] (Singapore) Scraping https://www.nuhs.edu.sg/patient-care/teleconsult ... SKIP (model_flagged_not_relevant)
+  [127/957] (Singapore) Scraping https://www.cigna.com.sg/health-content-hub/health-insights/ ... OK (3521 chars)
+  [126/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [128/957] (Singapore) Scraping https://www.hospitalmanagementasia.com/patient-experience/ho ... OK (3521 chars)
+  [125/957] Analysing ... OK (3521 chars)
+  [128/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [129/957] (Singapore) Scraping https://doctoranywhere.com/ ... LEAD: Speedoc [Telemedicine & Remote Care Ecosystem] relevance=medium
+  [130/957] (Singapore) Scraping https://www.ah.com.sg/for-patients-and-visitors/vcare-teleco ... OK (3521 chars)
+  [130/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [131/957] (Singapore) Scraping https://www.synapxe.sg/healthtech/telehealth/remote-clinical ... OK (3521 chars)
+  [127/957] Analysing ... OK (3521 chars)
+  [129/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [132/957] (Singapore) Scraping https://www.capterra.com.sg/directory/31935/remote-patient-m ... SKIP (model_flagged_not_relevant)
+  [133/957] (Singapore) Scraping https://www.hospitalmanagementasia.com/tech-innovation/top-c ... OK (1018 chars)
+  [132/957] Analysing ... OK (3521 chars)
+  [131/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [134/957] (Singapore) Scraping https://www.sginnovate.com/event/improving-patient-outcomes- ... SKIP (model_flagged_not_relevant)
+  [135/957] (Singapore) Scraping https://www.singhealthdukenus.com.sg/amii/success-stories ... OK (3521 chars)
+  [133/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [136/957] (Singapore) Scraping https://www.mobihealthnews.com/news/asia/temasek-backed-star ... OK (3521 chars)
+  [135/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [137/957] (Singapore) Scraping https://www.imda.gov.sg/resources/blog/blog-articles/2025/02 ... OK (3521 chars)
+  [136/957] Analysing ... OK (3521 chars)
+  [134/957] Analysing ... OK (2912 chars)
+  [137/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [138/957] (Singapore) Scraping https://www.sma.org.sg/news/2017/January/mobile-health-in-ch ... SKIP (model_flagged_not_relevant)
+  [139/957] (Singapore) Scraping https://healthwaymedical.com/government-schemes/chronic-dise ... SKIP (model_flagged_not_relevant)
+  [140/957] (Singapore) Scraping https://www.homage.sg/resources/chronic-disease-management-p ... OK (7493 chars)
+  [138/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [141/957] (Singapore) Scraping https://www.digitalhealth.sg/app ... OK (6998 chars)
+  [139/957] Analysing ... OK (14297 chars)
+  [140/957] Analysing ... OK (3521 chars)
+  [141/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [142/957] (Singapore) Scraping https://www.nuhs.edu.sg/patient-care/champ ... SKIP (model_flagged_not_relevant)
+  [143/957] (Singapore) Scraping https://www.rafflesmedicalgroup.com/raffles-connect/chronic- ... LEAD: Digital Health (Singapore) [AI, Data Science & Predictive Analytics in Healthcare] relevance=strong
+  [144/957] (Singapore) Scraping https://aisingapore.org/tech-offers/empower-ai-enabled-mobil ... OK (3521 chars)
+  [142/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [145/957] (Singapore) Scraping https://www.healthhub.sg/support-and-tools/costs-and-financi ... OK (3521 chars)
+  [143/957] Analysing ... OK (3521 chars)
+  [144/957] Analysing ... OK (3521 chars)
+  [145/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [146/957] (Singapore) Scraping https://www.primarycarepages.sg/schemes-and-programmes/chron ... SKIP (model_flagged_not_relevant)
+  [147/957] (Singapore) Scraping https://www.mobihealthnews.com/news/asia/personalized-health ... SKIP (model_flagged_not_relevant)
+  [148/957] (Singapore) Scraping https://www.duke-nus.edu.sg/core/think-tank/coalition-to-acc ... OK (3521 chars)
+  [148/957] Analysing ... OK (3521 chars)
+  [147/957] Analysing ... OK (3521 chars)
+  [146/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [149/957] (Singapore) Scraping https://www.fortunesoftit.com/sg/healthcare/patient-engageme ... LEAD: Mobile Health (MaNaDr) [Telemedicine & Remote Care Ecosystem] relevance=medium
+  [150/957] (Singapore) Scraping https://www.healthtechx-asia.com/startups/zeya-health ... SKIP (model_flagged_not_relevant)
+  [151/957] (Singapore) Scraping https://trustplatform.sg/about-us/public-involvement-and-eng ... OK (3521 chars)
+  [149/957] Analysing ... OK (3521 chars)
+  [150/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [152/957] (Singapore) Scraping https://www.getapp.sg/directory/1359/patient-engagement/soft ... OK (3521 chars)
+  [151/957] Analysing ... LEAD: Zeya Health [AI, Data Science & Predictive Analytics in Healthcare] relevance=medium
+  [153/957] (Singapore) Scraping https://medium.com/@marymountlabs/honest-reflections-from-jo ... LEAD: TRUST (Trusted Research and Real World Data Utilisation) [AI, Data Science & Predictive Analytics in Healthcare] relevance=strong
+  [154/957] (Singapore) Scraping https://www.clinactis.com/ ... OK (969 chars)
+  [152/957] Analysing ... OK (3521 chars)
+  [153/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [155/957] (Singapore) Scraping https://novotech-cro.com/locations/singapore ... OK (3521 chars)
+  [154/957] Analysing ... LEAD: Marymount Labs [AI, Data Science & Predictive Analytics in Healthcare] relevance=medium
+  [156/957] (Singapore) Scraping https://cris.sg/our-programmes/scri/ ... OK (3521 chars)
+  [155/957] Analysing ... LEAD: ClinActis Pte Ltd [Enabling Platforms, CROs & B2B Services (incl. CDMOs, suppliers)] relevance=medium
+  [157/957] (Singapore) Scraping https://www.scri.edu.sg/ ... SKIP (model_flagged_not_relevant)
+  [158/957] (Singapore) Scraping https://www.sgs.com/en-sg/service-groups/clinical-research ... OK (3521 chars)
+  [156/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [159/957] (Singapore) Scraping https://www.sofpromed.com/cro-singapore-clinical-research-or ... OK (3521 chars)
+  [157/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [160/957] (Singapore) Scraping https://www.iqvia.com/locations/singapore ... SKIP (no content)
+  [161/957] (Singapore) Scraping https://credevo.com/ ... OK (379 chars)
+  [158/957] Analysing ... OK (3521 chars)
+  [159/957] Analysing ... SKIP (no content)
+  [162/957] (Singapore) Scraping https://clinicaltrials.sg/ ... SKIP (model_flagged_not_relevant)
+  [163/957] (Singapore) Scraping https://www.jtc.gov.sg/about-jtc/news-and-stories/feature-st ... SKIP (model_flagged_not_relevant)
+  [164/957] (Singapore) Scraping https://www.abbvie.com.sg/ ... OK (3521 chars)
+  [162/957] Analysing ... OK (3521 chars)
+  [164/957] Analysing ... LEAD: Singapore Clinical Research Institute (SCRI) / CTSG [Enabling Platforms, CROs & B2B Services (incl. CDMOs, suppliers)] relevance=medium
+  [165/957] (Singapore) Scraping https://www.lonza.com/about-us/our-locations/singapore ... SKIP (model_flagged_not_relevant)
+  [166/957] (Singapore) Scraping https://www.borabiologics.com/events/biologics-contract-manu ... OK (3521 chars)
+  [166/957] Analysing ... OK (371 chars)
+  [165/957] Analysing ... OK (3521 chars)
+  [163/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [167/957] (Singapore) Scraping https://biopharmguy.com/links/company-by-location-cm-biologi ... SKIP (model_flagged_not_relevant)
+  [168/957] (Singapore) Scraping https://pharmasource.global/content/news/cdmo-news/abbvie-bo ... SKIP (model_flagged_not_relevant)
+  [169/957] (Singapore) Scraping https://www.singaporetech.edu.sg/careernexus/companies/wuxi- ... OK (3521 chars)
+  [167/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [170/957] (Singapore) Scraping https://biopharmaapac.com/news/48/8027/wuxi-biologics-comple ... OK (3521 chars)
+  [170/957] Analysing ... OK (3521 chars)
+  [168/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [171/957] (Singapore) Scraping https://www.gaiascience.com.sg/ ... SKIP (model_flagged_not_relevant)
+  [172/957] (Singapore) Scraping https://www.ittech.com.sg/ ... OK (2894 chars)
+  [169/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [173/957] (Singapore) Scraping https://www.labfriend.com.sg/?srsltid=AfmBOooi2vIPicNy0WQ90T ... OK (3521 chars)
+  [172/957] Analysing ... SKIP (no content)
+  [174/957] (Singapore) Scraping https://www.nea.gov.sg/our-services/pollution-control/chemic ... SKIP (model_flagged_not_relevant)
+  [175/957] (Singapore) Scraping https://www.aikmoh.com.sg/ ... OK (3521 chars)
+  [174/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [176/957] (Singapore) Scraping https://www.its-sciencemedical.com/ ... OK (3360 chars)
+  [175/957] Analysing ... OK (3521 chars)
+  [173/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [177/957] (Singapore) Scraping https://www.acescientific.com.sg/ ... SKIP (model_flagged_not_relevant)
+  [178/957] (Singapore) Scraping https://sci-hub.com/F_Supplier/index ... OK (3521 chars)
+  [176/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [179/957] (Singapore) Scraping https://asiafoodbeverages.com/lummus-partners-singapore-base ... OK (3521 chars)
+  [177/957] Analysing ... OK (4853 chars)
+  [178/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [180/957] (Singapore) Scraping https://www.a-star.edu.sg/sifbi/news-and-events/press-releas ... SKIP (model_flagged_not_relevant)
+  [181/957] (Singapore) Scraping https://grow.singlife.com/elevate/Unbiased-Insights/thematic ... OK (3521 chars)
+  [181/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [182/957] (Singapore) Scraping https://biomaxgreen.com/about/ ... OK (1242 chars)
+  [180/957] Analysing ... OK (3521 chars)
+  [179/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [183/957] (Singapore) Scraping https://listicle.sgpgrid.com/posts/biotechnology-companies-l ... SKIP (model_flagged_not_relevant)
+  [184/957] (Singapore) Scraping https://pharmacy.nus.edu.sg/wp-content/uploads/sites/6/2019/ ... OK (2906 chars)
+  [182/957] Analysing ... OK (3488 chars)
+  [184/957] Analysing ... LEAD: Biomax Green [Environmental & Sustainability Biotech] relevance=strong
+  [185/957] (Singapore) Scraping https://www.greenqueen.com.hk/singapore-greenitio-fungal-mus ... OK (32447 chars)
+  [183/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [186/957] (Singapore) Scraping https://www.pfizer.com.sg/our-purpose/protecting-people-and- ... SKIP (model_flagged_not_relevant)
+  [187/957] (Singapore) Scraping https://sg.linkedin.com/in/amit-kumar-khan ... OK (3204 chars)
+  [186/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [188/957] (Singapore) Scraping https://greenitio.com/technology/ ... OK (3521 chars)
+  [187/957] Analysing ... LEAD: Greenitio [Environmental & Sustainability Biotech] relevance=medium
+  [189/957] (Singapore) Scraping https://stemgenicglobal.com/new-specialty-chemical-plant-sta ... OK (3521 chars)
+  [189/957] Analysing ... OK (3521 chars)
+  [188/957] Analysing ... OK (3521 chars)
+  [185/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [190/957] (Singapore) Scraping https://seedscapital.sg/portfolio-companies/agri/ ... LEAD: Greenitio [Environmental & Sustainability Biotech] relevance=strong
+  [191/957] (Singapore) Scraping https://www.edb.gov.sg/en/business-insights/insights/from-pr ... LEAD: Greenitio [Environmental & Sustainability Biotech] relevance=strong
+  [192/957] (Singapore) Scraping https://www.scs.org.sg/articles/agri-tech ... OK (3521 chars)
+  [190/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [193/957] (Singapore) Scraping https://builtinsingapore.com/companies/type/biotech-companie ... OK (3521 chars)
+  [192/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [194/957] (Singapore) Scraping https://agrifoodinnovation.com/articles/meet-30-global-innov ... OK (3521 chars)
+  [193/957] Analysing ... SKIP (model_flagged_not_relevant)
+  [195/957] (Singapore) Scraping https://arianetech-sg.com/ ... OK (7455 chars)
+  [191/957] Analysing ...     [analyze] Error for https://www.edb.gov.sg/en/business-insights/insights/from-precision-fermentation-to-aquaculture-how-singapore-is-driving-innovation-in-food-production.html: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fGyayCGTUWqW5NTzk2"}
+SKIP (not relevant)
+  [196/957] (Singapore) Scraping https://www.croplifeasia.org/about-us/ ... OK (3521 chars)
+  [194/957] Analysing ...     [analyze] Error for https://agrifoodinnovation.com/articles/meet-30-global-innovators-disrupting-agri-food-landscape-asia: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fHDZr1n126354FgXuW"}
+SKIP (not relevant)
+  [197/957] (Singapore) Scraping https://www.labiotech.eu/best-biotech/biotech-companies-sing ... OK (3521 chars)
+  [195/957] Analysing ...     [analyze] Error for https://arianetech-sg.com/: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fHVu7ReJHB5FYL9tFf"}
+SKIP (not relevant)
+  [198/957] (Singapore) Scraping https://www.allozymes.com/ ... OK (3521 chars)
+  [196/957] Analysing ...     [analyze] Error for https://www.croplifeasia.org/about-us/: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fHoLc2WrDA19xdASTj"}
+SKIP (not relevant)
+  [199/957] (Singapore) Scraping https://biopharmguy.com/links/career-by-location-singapore.p ... OK (3521 chars)
+  [197/957] Analysing ...     [analyze] Error for https://www.labiotech.eu/best-biotech/biotech-companies-singapore/: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fHtSw1d2wH6G1AU7jS"}
+SKIP (not relevant)
+  [200/957] (Singapore) Scraping https://ensun.io/search/enzyme/singapore ... SKIP (no content)
+  [201/957] (Singapore) Scraping https://www.startupsg.gov.sg/profiles/38296 ... OK (3521 chars)
+  [199/957] Analysing ...     [analyze] Error for https://biopharmguy.com/links/career-by-location-singapore.php: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fJPFnW68xS3M2jZGS6"}
+SKIP (not relevant)
+  [202/957] (Singapore) Scraping https://www.businesstimes.com.sg/singapore/smes/safer-way-sa ... SKIP (no content)
+  [203/957] (Singapore) Scraping https://www.rp.edu.sg/industry/solutions/centres/sustainable ... OK (8153 chars)
+  [198/957] Analysing ...     [analyze] Error for https://www.allozymes.com/: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fKh96XUgivJLTKhjcT"}
+SKIP (not relevant)
+  [204/957] (Singapore) Scraping https://thefishsite.com/articles/hatchs-latest-singapore-inn ... OK (3521 chars)
+  [202/957] Analysing ...     [analyze] Error for https://www.businesstimes.com.sg/singapore/smes/safer-way-save-farmed-fish: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fKvM6D7n5Mfz1T8VEY"}
+SKIP (not relevant)
+  [205/957] (Singapore) Scraping https://sat.com.sg/ ... OK (3521 chars)
+  [204/957] Analysing ...     [analyze] Error for https://thefishsite.com/articles/hatchs-latest-singapore-innovation-studio-cohort-set-to-make-waves-at-word-aquaculture-singapore-2022: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fLRCvHYKrti4qGyBoZ"}
+SKIP (not relevant)
+  [206/957] (Singapore) Scraping https://www.plugandplayapac.com/post/teora-and-atlas-aquacul ... OK (3521 chars)
+  [203/957] Analysing ...     [analyze] Error for https://www.rp.edu.sg/industry/solutions/centres/sustainable-aquaculture-innovation-lab/: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fMEQZWjcWtqf2jP1LU"}
+SKIP (not relevant)
+  [207/957] (Singapore) Scraping https://pfspl.com.sg/ ... OK (2579 chars)
+  [205/957] Analysing ...     [analyze] Error for https://sat.com.sg/: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fMRCCtQ69a6zmZqbiL"}
+SKIP (not relevant)
+  [208/957] (Singapore) Scraping https://ensun.io/search/facility-management/singapore ... OK (3521 chars)
+  [206/957] Analysing ...     [analyze] Error for https://www.plugandplayapac.com/post/teora-and-atlas-aquaculture-signs-mou-to-bring-new-technologies-into-aquaculture-industry?utm_source=linkedin&utm_medium=social&utm_campaign=portfolio_highlights: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fMeWQDNi3qpydZjxiT"}
+SKIP (not relevant)
+  [209/957] (Singapore) Scraping https://ocs.com/sg/services/facilities-management/ ... SKIP (no content)
+  [210/957] (Singapore) Scraping https://www.cushmanwakefield.com/en/singapore/services/facil ... OK (3521 chars)
+  [207/957] Analysing ...     [analyze] Error for https://pfspl.com.sg/: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fNBCcEf9e6mdWvQd8f"}
+SKIP (not relevant)
+  [211/957] (Singapore) Scraping https://www.3m.com.sg/3M/en_SG/facility-management-sg/soluti ... SKIP (no content)
+  [212/957] (Singapore) Scraping https://sbr.com.sg/markets-investing/news/malaysia-listed-fi ... OK (3521 chars)
+  [209/957] Analysing ...     [analyze] Error for https://ocs.com/sg/services/facilities-management/: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fNk9Fth6jBFd2xFN3a"}
+SKIP (not relevant)
+  [213/957] (Singapore) Scraping https://sg.indeed.com/q-facilities-management-hospital-jobs. ... SKIP (no content)
+  [214/957] (Singapore) Scraping https://www.bca.gov.sg/eBACS/BCA_DIRECTORY/Filter/GetCRSComp ... SKIP (no content)
+  [215/957] (Singapore) Scraping https://sg.linkedin.com/jobs/view/assistant-manager-manager- ... OK (12267 chars)
+  [210/957] Analysing ...     [analyze] Error for https://www.cushmanwakefield.com/en/singapore/services/facilities-services: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fPoSE2mG4ySgTvTnh4"}
+SKIP (not relevant)
+  [216/957] (Singapore) Scraping https://www.mohh.com.sg/what-we-do/building-healthcare-infra ... OK (3521 chars)
+  [215/957] Analysing ...     [analyze] Error for https://sg.linkedin.com/jobs/view/assistant-manager-manager-%E2%80%93-project-development-healthcare-infrastructure-projects-division-at-moh-holdings-pte-ltd-singapore-4102699563: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fPsouAju2QxKRT6H69"}
+SKIP (not relevant)
+  [217/957] (Singapore) Scraping https://sg.jobstreet.com/healthcare-infrastructure-planning- ... SKIP (no content)
+  [218/957] (Singapore) Scraping https://www.moh.gov.sg/about-us/join-us/careers/ ... OK (3521 chars)
+  [212/957] Analysing ...     [analyze] Error for https://sbr.com.sg/markets-investing/news/malaysia-listed-firm-buy-singapore-based-facilities-management-company-1859m: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fQBCfJ7AnfCo6v9sf9"}
+SKIP (not relevant)
+  [219/957] (Singapore) Scraping https://sg.indeed.com/Healthcare-Facilities-Development-Infr ... OK (3087 chars)
+  [219/957] Analysing ...     [analyze] Error for https://sg.indeed.com/Healthcare-Facilities-Development-Infrastructure-jobs: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fR5QBxa4wyTNBEmLaB"}
+SKIP (not relevant)
+  [220/957] (Singapore) Scraping https://sg.linkedin.com/jobs/view/senior-executive-healthcar ... SKIP (no content)
+  [221/957] (Singapore) Scraping https://www.nexdigm.com/market-research/report-store/singapo ... SKIP (no content)
+  [222/957] (Singapore) Scraping https://www.fullertonhealth.com/ ... OK (3359 chars)
+  [218/957] Analysing ...     [analyze] Error for https://www.moh.gov.sg/about-us/join-us/careers/: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fRjtxVAXzSFGQ1A4iV"}
+SKIP (not relevant)
+  [223/957] (Singapore) Scraping https://www.ihhhealthcare.com/sg ... OK (3651 chars)
+  [216/957] Analysing ...     [analyze] Error for https://www.mohh.com.sg/what-we-do/building-healthcare-infrastructure.html: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fRsDF2wJRwm1xcJ6Sc"}
+SKIP (not relevant)
+  [224/957] (Singapore) Scraping https://www.singhealth.com.sg/ ... SKIP (no content)
+  [225/957] (Singapore) Scraping https://www.ouehealthcare.com/singapore.html ... SKIP (no content)
+  [226/957] (Singapore) Scraping https://www.parkwayshenton.com.sg/why-choose-us/ihh-healthca ... SKIP (no content)
+  [227/957] (Singapore) Scraping https://www.primarycarepages.sg/schemes-and-programmes/prima ... OK (3521 chars)
+  [223/957] Analysing ...     [analyze] Error for https://www.ihhhealthcare.com/sg: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cd1fSUfhLT5dQ1G36mVHY"}
+SKIP (not relevant)
+  [228/957] (Singapore) Scraping https://www.hospitalsofsingapore.sg/about-us/about-us/ ... OK (1371 chars)
+  [226/957] Analysing ... SKIP (no content)
+  [229/957] (Singapore) Scraping https://www.skh.com.sg/community-care/community-health-servi ... SKIP (no content)
+  [230/957] (Singapore) Scraping https://oue.com.sg/oue-healthcare ...     [analyze] Error for https://www.parkwayshenton.com.sg/why-choose-us/ihh-healthcare: Connection error.
+SKIP (not relevant)
+  [231/957] (Singapore) Scraping https://www.singhealth.com.sg/sch ... SKIP (no content)
+  [232/957] (Singapore) Scraping https://www.jch.com.sg/ ... SKIP (no content)
+  [233/957] (Singapore) Scraping https://www.homage.sg/resources/community-hospital-singapore ... SKIP (no content)
+  [234/957] (Singapore) Scraping https://www.nhghealth.com.sg/ych ... SKIP (no content)
+  [235/957] (Singapore) Scraping https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or ... SKIP (no content)
+  [236/957] (Singapore) Scraping https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore ... 

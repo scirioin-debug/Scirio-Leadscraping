@@ -1,0 +1,5780 @@
+[
+  {
+    "company_name": "A. G. Organica Pvt Ltd",
+    "booth": "2I02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "A R Life sciences Pvt Ltd",
+    "booth": "2G07",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "3F Industries Limited",
+    "booth": "1M58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aadi Giri Pvt Ltd",
+    "booth": "2K21",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "AAK India Private Limited",
+    "booth": "1J43",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "A&C Pharma Specialities LLP",
+    "booth": "2B25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aarambh Life Sciences",
+    "booth": "2M44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aalidhra Pharmachem Pvt. Ltd.",
+    "booth": "2A59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aastrid International Private Limited.",
+    "booth": "2D48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Abhisheik Formulations Pvt Ltd",
+    "booth": "1C63",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Abhaya International LLP",
+    "booth": "2J16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Able Pharma",
+    "booth": "1C58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aarti Pharmalabs Ltd",
+    "booth": "2F38",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Accent Biosciences Pvt Ltd",
+    "booth": "2M43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Accuprec Research Labs Pvt Ltd",
+    "booth": "2O57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Accent Microcell Limited",
+    "booth": "1K19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "ACG Associated Capsules Pvt. Ltd.",
+    "booth": "1J10",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Equipment/Tech",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Acme Lifetech LLP",
+    "booth": "1B56",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "ACE International Limited",
+    "booth": "2F18",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Activin Chemicals and Pharmaceuticals Pvt Ltd",
+    "booth": "1B64",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Actylis",
+    "booth": "1M62",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Acutaas Chemicals Ltd",
+    "booth": "2B15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Admac Lifesciences Ltd",
+    "booth": "1C56",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Addii Biotech Pvt Ltd",
+    "booth": "1A30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aditya Chemicals",
+    "booth": "2K26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Advent Chembio Pvt Ltd",
+    "booth": "1M53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Advanced Enzyme Technologies Ltd",
+    "booth": "2C25",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Biotech/R&D",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Advenza Global Limited",
+    "booth": "1F57",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "AGC Asia Pacific India Pvt. Ltd.",
+    "booth": "2B43",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aether Industries Limited",
+    "booth": "1D44",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Agron Remedies Pvt. Ltd.",
+    "booth": "1F60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aggarwwal Exports",
+    "booth": "1J64",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Akshar Molecules",
+    "booth": "1C57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Akums Drugs & Pharmaceuticals Limited",
+    "booth": "1D01",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Akron Pharma Inc",
+    "booth": "1F30",
+    "country": "United States",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 58,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Alcedo Pharma Chem Pvt Ltd",
+    "booth": "1J26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Al-Can Exports (P) Ltd.",
+    "booth": "2K55",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Alchem International Private Limited",
+    "booth": "2I34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Alder Biochem Pvt Ltd",
+    "booth": "1B14",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Alembic Pharmaceuticals Limited",
+    "booth": "2H33",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Alex Pharmachem Pvt Ltd",
+    "booth": "2C57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Alka Laboratories Private Ltd.",
+    "booth": "2F59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Alivus Lifesciences Ltd",
+    "booth": "2D05",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Alkali Metals Ltd.",
+    "booth": "1I50",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Alkaloids Pvt Ltd",
+    "booth": "2F47",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Alkaloids Bioactives Pvt Ltd",
+    "booth": "2G56",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Allchem Lifescience Ltd",
+    "booth": "1H54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Allcure Remedies",
+    "booth": "1C49",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Allastir Pvt Ltd",
+    "booth": "2J30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Amano Enzyme Asia Pacific Co., Ltd",
+    "booth": "2J12",
+    "country": "Thailand",
+    "business_scale": "Enterprise",
+    "company_type": "Biotech/R&D",
+    "fit_score": 63,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "AMGIS LIFESCIENCE LTD",
+    "booth": "2K52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Ami Lifescience Pvt. Ltd.",
+    "booth": "2C19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Ambe Phytoextracts Pvt Ltd",
+    "booth": "2J15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Amnos Lifescience Pvt Ltd",
+    "booth": "1F50",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Amoli Enterprises Ltd",
+    "booth": "2I56",
+    "country": "Hong Kong",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 48,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Amster Microcell Private Limited",
+    "booth": "1L38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Amvigor Organics Pvt Ltd",
+    "booth": "2K13",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Androst Biotech India Pvt Ltd",
+    "booth": "2K58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "AMN Life Science pvt ltd",
+    "booth": "1F33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Angia Rx Life Sciences Pvt Ltd",
+    "booth": "1B51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Ankit Pulps & Boards Pvt. Ltd.",
+    "booth": "1H11",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Anmol Chemicals Pvt Ltd",
+    "booth": "1L41",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Anlon Healthcare Pvt. Ltd.",
+    "booth": "2B19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "ANNEXE CHEM PVT LTD",
+    "booth": "2B33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Anshul Specialty Molecules Pvt Ltd",
+    "booth": "2C26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Anthem Biosciences Pvt Ltd",
+    "booth": "2C02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Anupam Rasayan India Ltd",
+    "booth": "1J46",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "APC Pharmaceuticals & Chemicals",
+    "booth": "2J27",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "AOS Products Pvt. Ltd.",
+    "booth": "1G34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Apitoria Pharma Pvt Ltd",
+    "booth": "2H18",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aptar Pharma India Pvt.Ltd",
+    "booth": "1C25",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Equipment/Tech",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "ARBROWN India Trading Pvt. Ltd.",
+    "booth": "2C44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Anuh Pharma Ltd",
+    "booth": "2H29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Arihant Innochem Pvt. Ltd.",
+    "booth": "1H02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aquadry Pharma Pvt Ltd",
+    "booth": "1H29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Archerchem Healthcare Ltd",
+    "booth": "2L52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Arihantanam Lifecare Pvt Ltd",
+    "booth": "2I57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aril Bioscience Pvt Ltd",
+    "booth": "2L09",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aromatics",
+    "booth": "1L42",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "ASG Biochem Pvt. Ltd.",
+    "booth": "2M38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Asian Flavours & Fragrances Bombay",
+    "booth": "1K28",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Atlas Chemical Industries",
+    "booth": "1H49",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Atul Limited",
+    "booth": "1H46",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aurochem Laboratories (I) Pvt. Ltd",
+    "booth": "1B44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Auro Laboratories Limited",
+    "booth": "2B30",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aviran Pharmachem Pvt Ltd",
+    "booth": "2A63",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Axa Parenterals Ltd",
+    "booth": "1C44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Aykon Bioscience Pvt Ltd",
+    "booth": "1C41",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Azelis (India) Pvt Ltd",
+    "booth": "1H38",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bacfo Pharmaceuticals India Ltd",
+    "booth": "1D43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bachem",
+    "booth": "2F54",
+    "country": "Switzerland",
+    "business_scale": "Enterprise",
+    "company_type": "CDMO/CRO",
+    "fit_score": 68,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Avantika Medex Pvt Ltd",
+    "booth": "1C54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Bajaj Healthcare Ltd",
+    "booth": "2H06",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Balaji Steroids & Hormones Pvt Ltd",
+    "booth": "2L59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bal Pharma Ltd",
+    "booth": "1A36",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Barentz India Pvt Ltd",
+    "booth": "1I02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "BASF India Limited",
+    "booth": "1H30",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Basil Drugs and Pharmaceuticals Pvt",
+    "booth": "2G55",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "BCM Corporation",
+    "booth": "2B44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "BDR Pharmaceuticals International Pvt Ltd",
+    "booth": "2F26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Beta Drugs Ltd",
+    "booth": "1C03",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Beijing Lunarsun Pharmaceutical Co., Ltd.",
+    "booth": "2A47",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 78,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bharat Coats",
+    "booth": "1L44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bills Biotech Pvt Ltd",
+    "booth": "2J56",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bharat Rasayan",
+    "booth": "1J61",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bioaltus Laboratories Pvt Ltd",
+    "booth": "2H53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bio-gen Extracts Pvt Ltd",
+    "booth": "2I10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bharat Sterile Pvt Ltd",
+    "booth": "2N47",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bioaltus Pharmaceuticals Pvt Ltd",
+    "booth": "1B13",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Biodeal Pharmaceuticals Ltd.",
+    "booth": "1B15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Biophore Pharma Inc",
+    "booth": "2D03",
+    "country": "United States",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 58,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Biolaxi Enzymes Pvt. Ltd",
+    "booth": "2O51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bioextract",
+    "booth": "2J02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Biozenta Lifescience Pvt. Ltd.",
+    "booth": "1C27",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "BLD Pharmatech (India) Pvt Ltd",
+    "booth": "1H50",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 78,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Bliss GVS Pharma Ltd.",
+    "booth": "1C34",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Boai NKY Pharmaceuticals Ltd",
+    "booth": "2A45",
+    "country": "China",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 58,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Bluecraft Agro Pvt Ltd",
+    "booth": "1K16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Botanic Healthcare Pvt. Ltd.",
+    "booth": "2K17",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Brooks Laboratories Limited",
+    "booth": "1C40",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Cadchem Laboratories Ltd",
+    "booth": "2J44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Brenntag Ingredients (India) Pvt Ltd",
+    "booth": "1J30",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Calibre Chemicals Pvt Ltd",
+    "booth": "1D38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Cadila Pharmaceuticals Limited",
+    "booth": "2K54",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Calyx Chemicals & Pharmaceuticals Ltd",
+    "booth": "2M47",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Calrax Healthcare Pvt Ltd",
+    "booth": "1C63",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Cambrex IEP GmBH",
+    "booth": "2D54",
+    "country": "Germany",
+    "business_scale": "Enterprise",
+    "company_type": "CDMO/CRO",
+    "fit_score": 68,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Canberra Chemicals",
+    "booth": "1G15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Capsugel Healthcare Private Limited",
+    "booth": "1H10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Catalogic Technologies LLP",
+    "booth": "1H64",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Canton Laboratories Pvt. Ltd",
+    "booth": "2C48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Captavis Biocare Pvt Ltd",
+    "booth": "1A37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "CBC Corporation (I) Pvt. Ltd.",
+    "booth": "2G02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "CCCMHPIE",
+    "booth": "2G38 & 2G44",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 83,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "CCPIT Sub-Council of Chemical Industry",
+    "booth": "Pavilion",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 48,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Cdymax (India) Pharma Pvt. Ltd.",
+    "booth": "2J48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Cellutech Pharma Pvt Ltd",
+    "booth": "1M36",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Central Drug House",
+    "booth": "2F44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Central Drug House (P) Ltd",
+    "booth": "1L46",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Century Pharmaceuticals Ltd",
+    "booth": "2G33",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Cerata Pharmaceuticals LLP",
+    "booth": "2L47",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Chematek Finechemicals India Pvt. Limited",
+    "booth": "1K46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Chemclone Industries Pvt Ltd",
+    "booth": "1K50",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Chemet",
+    "booth": "2G16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Chemex Global",
+    "booth": "2M56",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Chemino Pharma Ltd",
+    "booth": "2N51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Chemkart India Ltd",
+    "booth": "2J04",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Chemox Pharma Pvt Ltd",
+    "booth": "2H54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Chemtrade Global Impex LLP",
+    "booth": "2B29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Chori Co Ltd",
+    "booth": "2D55",
+    "country": "Japan",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 63,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Chromachemie Laboratory Private Limited",
+    "booth": "1G42",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Chukan Butsu (Exim) India Pvt Ltd",
+    "booth": "1L52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Ciron Drugs & Pharmaceuticals Pvt Ltd",
+    "booth": "1F45",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "CJS Speciality Chemicals Pvt Ltd",
+    "booth": "1K49",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Clariant India Pvt Ltd",
+    "booth": "1I16",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Clarivate",
+    "booth": "2K57",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Equipment/Tech",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "CleanChem Laboratories LLP",
+    "booth": "1G57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Cleargreens Pharmaceuticals Pvt. Ltd.",
+    "booth": "2K10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Clearsynth",
+    "booth": "2J10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "CMG Herbals",
+    "booth": "2K59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Coat & Coat Pharma Pvt Ltd",
+    "booth": "1M33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Cocreate Global Technologies Pvt Ltd",
+    "booth": "1A51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Combitic Global Caplet Pvt Ltd",
+    "booth": "1C21",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Colorcon Asia Pvt Ltd",
+    "booth": "1I04",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Concord Biotech Ltd",
+    "booth": "2J29",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Consern Pharma Ltd",
+    "booth": "1G45",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Connell Bros Company (India) Pvt Ltd",
+    "booth": "1K25",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Trading/Distribution",
+    "fit_score": 40,
+    "fit_tier": "C - Low fit"
+  },
+  {
+    "company_name": "Copmed Pharmaceuticals Pvt Ltd",
+    "booth": "1C16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Coral Drugs Pvt. Ltd.",
+    "booth": "2F48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Corel Pharma Chem",
+    "booth": "1J22",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Cosmas Research Lab Ltd",
+    "booth": "1C37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Cosmos International",
+    "booth": "2B45",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Crius Life Science Pvt Ltd",
+    "booth": "1C39",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "CRO Splendid Lab Pvt. Ltd.",
+    "booth": "1K64",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "CTX Life Sciences Pvt Ltd",
+    "booth": "2C55",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Curetech Formulations Pvt Ltd",
+    "booth": "1A62",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "CU-V-KAR Genetic Medicine Pvt. Ltd.",
+    "booth": "1B10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Croda India Company Pvt. Ltd.",
+    "booth": "1H21",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "D. R. Johns Lab Pvt Ltd",
+    "booth": "1D64",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Daffodil Pharmachem Pvt Ltd",
+    "booth": "1I43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Dayaram Healthcare",
+    "booth": "1I38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Daicel Chiral Technologies (India) Pvt Ltd",
+    "booth": "1A34",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "CDMO/CRO",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Del Trade International Pvt Ltd",
+    "booth": "2D09",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Daga Global Chemicals Pvt Ltd",
+    "booth": "1L53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Deepak Fertilisers and Petrochemicals Corp Ltd",
+    "booth": "1K29",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "DFE Pharma GMBH & Co. KG",
+    "booth": "1G16",
+    "country": "Germany",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 63,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Dhara Lifescience Pvt Ltd",
+    "booth": "1H26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Devson Impex Pvt Ltd",
+    "booth": "1I19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Dhruv Remedies Pvt Ltd",
+    "booth": "1L58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Divis Laboratories Limited",
+    "booth": "2J38",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Doshion Polyscience Pvt. Ltd.",
+    "booth": "1J19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "DKSH India Pvt. Ltd.",
+    "booth": "1H15",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Trading/Distribution",
+    "fit_score": 40,
+    "fit_tier": "C - Low fit"
+  },
+  {
+    "company_name": "Diligent Life Care",
+    "booth": "2C51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "DPB Pharmaceuticals Ltd",
+    "booth": "2G26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Doyo Remedies Pvt Ltd",
+    "booth": "1A29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Dr. Reddys Laboratories Ltd",
+    "booth": "2G02",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "DuPont",
+    "booth": "1J37",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Dynarx Technology (India) Ltd",
+    "booth": "2K30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "East African India Overseas",
+    "booth": "1D33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "EDQM - Council of Europe",
+    "booth": "2F02",
+    "country": "France",
+    "business_scale": "Enterprise",
+    "company_type": "Other",
+    "fit_score": 33,
+    "fit_tier": "C - Low fit"
+  },
+  {
+    "company_name": "Eastern Chemicals",
+    "booth": "2H26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Elsevier",
+    "booth": "1B24",
+    "country": "Netherlands",
+    "business_scale": "Enterprise",
+    "company_type": "Equipment/Tech",
+    "fit_score": 48,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Elppe Chemicals Pvt Ltd",
+    "booth": "2O53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Elvia Care Pvt Ltd",
+    "booth": "1A25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Element Chemilink Pvt Ltd",
+    "booth": "2B38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Ennature Biopharma, A division of India Glycols Ltd",
+    "booth": "2B36",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Biotech/R&D",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Envee Drugs Pvt Ltd.",
+    "booth": "2B01",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Esschem Pvt. Ltd.",
+    "booth": "2B03",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Embellish Pharmatech Pvt. Ltd.",
+    "booth": "1K30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Esson Pharma Pvt Ltd",
+    "booth": "2K53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Eurocrit Labs International Pvt Ltd",
+    "booth": "1B20",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Eurofins",
+    "booth": "2D44",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Equipment/Tech",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Euploid Pharmaceuticals Pvt Ltd",
+    "booth": "1A52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Evolet Pharmaceutical Pvt Ltd",
+    "booth": "1C48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Exemed Pharmaceuticals",
+    "booth": "1C38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Expresolv Limited",
+    "booth": "1H44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Farmachem Life Pvt Ltd",
+    "booth": "2D60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Evonik India Pvt. Ltd.",
+    "booth": "1J15",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Fermentis Life Sciences Pvt. Ltd.",
+    "booth": "2L11",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Fermenta Biotech Limited",
+    "booth": "2K38",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Biotech/R&D",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Finecure Pharmaceuticals Ltd.",
+    "booth": "1B16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Flagship Biotech International Pvt. Ltd.",
+    "booth": "1G59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Fido Pharma Pvt. Ltd.",
+    "booth": "2A20",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Flavaroma Flavours & Fragrances Pvt Ltd",
+    "booth": "1J34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Flax Laboratories Pvt Ltd",
+    "booth": "2B37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "G. C. INT'L",
+    "booth": "1J49",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Fortune Pharmaceuticals India Pvt Ltd",
+    "booth": "1A45",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Galaxy Laboratories Pvt Ltd",
+    "booth": "1H59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Gangwal Healthcare Private Limited",
+    "booth": "1I10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Gangotri Inorganic Pvt Ltd",
+    "booth": "1J38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Gandhar Oil Refinery (India) Ltd",
+    "booth": "1J57",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Generex Pharmassist Pvt Ltd",
+    "booth": "2D19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Gattefosse India Pvt. Ltd.",
+    "booth": "1H25",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Getwell Pharma India Pvt Ltd",
+    "booth": "1A41",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Global Pharma",
+    "booth": "2J52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Globela Pharma Pvt Ltd",
+    "booth": "1C33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Global Calcium",
+    "booth": "2I48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "GLP Pharma Standards",
+    "booth": "2N55",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Glukem Biocare Pvt Ltd",
+    "booth": "2D53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Gonane Pharma",
+    "booth": "2M48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Glowria Lifecare Pvt Ltd",
+    "booth": "1C57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Gopaldas Visram & Co. Ltd.",
+    "booth": "1C50",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "GPHC / Glocare",
+    "booth": "1f20",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Gorang International",
+    "booth": "2G18",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Gracious Pharmaceuticals Pvt Ltd",
+    "booth": "1F56",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Grodium Technologies Pvt Ltd",
+    "booth": "1B54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "GTZ (India) Pvt Ltd",
+    "booth": "2I51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Gufic Biosciences Ltd",
+    "booth": "1B09",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hab Pharmaceuticals and Research Ltd",
+    "booth": "1B39",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hamdard Laboratories India",
+    "booth": "1B50",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hangzhou Proserre Chemical Co.,Ltd.",
+    "booth": "2M54",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 83,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hari Orgochem Pvt Ltd",
+    "booth": "1M63",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hanuchem Laboratories",
+    "booth": "1D41",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Health Biotech Ltd",
+    "booth": "1A20",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Healthcaps India Ltd",
+    "booth": "1D39",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Harman Finochem Ltd.",
+    "booth": "2J47",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hema Pharmaceuticals Pvt. Ltd.",
+    "booth": "2M58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Herbal Creations",
+    "booth": "2J19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Herbo Nutra Extract Private Limited",
+    "booth": "2J17",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hetero Labs Limited",
+    "booth": "2H04",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hexagon Nutrition Ltd",
+    "booth": "1A64",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 55,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "HFL Healthcare And Wellness Pvt Ltd",
+    "booth": "1A54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Higgs Healthcare Ltd",
+    "booth": "1A46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Himachal Polyolefins Ltd",
+    "booth": "1K38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hi Tech BioSciences India Pvt Ltd",
+    "booth": "1B37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Himalayan Nutraceuticals Pvt Ltd",
+    "booth": "2K11",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Himedia Laboratories Pvt. Ltd.",
+    "booth": "1D42",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hindustan Mint & Agro Products Pvt. Ltd.",
+    "booth": "2K06",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hindustan Phosphates Pvt Ltd.",
+    "booth": "1K02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hindustan Platinum",
+    "booth": "2I08",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hiral Labs Ltd",
+    "booth": "1B41",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hitech Formulation Pvt Ltd",
+    "booth": "1C46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "HNV Pharma Limited",
+    "booth": "1B52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Honour Lab Limited",
+    "booth": "2K16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Horster Lifescience Pvt Ltd",
+    "booth": "2N56",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "HOF Pharmaceuticals Ltd",
+    "booth": "1B58",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Hovid",
+    "booth": "1F02",
+    "country": "Malaysia",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 58,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Hovione",
+    "booth": "1F34",
+    "country": "Portugal",
+    "business_scale": "Enterprise",
+    "company_type": "CDMO/CRO",
+    "fit_score": 68,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "HRV Global Lifesciences Pvt Ltd",
+    "booth": "2I26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "HYGRO CHEMICALS PHARMTEK PVT LTD",
+    "booth": "2F53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "ICBio Clinical Research Pvt. Ltd.",
+    "booth": "1D62",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "ICE S.p.A",
+    "booth": "2G25",
+    "country": "Italy",
+    "business_scale": "Enterprise",
+    "company_type": "Equipment/Tech",
+    "fit_score": 48,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Ideal Cures Pvt Ltd",
+    "booth": "1G26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "I M Healthcare Pvt Ltd",
+    "booth": "1B29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "IFF Health Sciences",
+    "booth": "1D27",
+    "country": "United States",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 63,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "IMCD",
+    "booth": "2D26",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Trading/Distribution",
+    "fit_score": 40,
+    "fit_tier": "C - Low fit"
+  },
+  {
+    "company_name": "Indisuan Pharmaceuticals Pvt Ltd",
+    "booth": "2A29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Indivirtus Healthcare Services Pvt Ltd",
+    "booth": "1A19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Imkemex Life Science Pvt Ltd",
+    "booth": "1H20",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Indo Amines Ltd",
+    "booth": "1I66",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Indo Rama Engineers",
+    "booth": "1B27",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Infinium Pharmachem Ltd",
+    "booth": "2K60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Industrial Metal Powders ( I ) Pvt.Ltd",
+    "booth": "2A32",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Influx Healthtech Ltd.",
+    "booth": "2C43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Innova Captab Ltd",
+    "booth": "1F21",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Intech Organics Ltd",
+    "booth": "1M51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Inventys Research Company Pvt. Ltd.",
+    "booth": "2K29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Invision Pharma Ltd",
+    "booth": "1B25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Inhalation Health Pvt Ltd",
+    "booth": "2G30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "IOL Chemicals and Pharmaceuticals Limited",
+    "booth": "2H10",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Iris Ingredients",
+    "booth": "1K44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Jai Lara Drugs Private Limited",
+    "booth": "2J53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Jamkas Pharmaceuticals Pvt Ltd",
+    "booth": "1A58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Jay Finechem Private Limited",
+    "booth": "1L50",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Iskon Remedies",
+    "booth": "1A23",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Jigs Chemical Ltd",
+    "booth": "1G33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Jinay Pharmaceuticals Pvt Ltd",
+    "booth": "1H57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "JK Botanicals Pvt Ltd",
+    "booth": "2K10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Jenerx Pharma Soultions Pvt Ltd",
+    "booth": "2M53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "JRS Pharma",
+    "booth": "1H16",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Jubilant Ingrevia Ltd",
+    "booth": "1I26",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "K A Malle Pharmaceuticals Ltd.",
+    "booth": "2D29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "K. Patel Phyto Extractions Pvt Ltd",
+    "booth": "2I16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kalpsutra Chemicals Pvt Ltd",
+    "booth": "1G46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "K P Manish Global Ingredients Pvt Ltd",
+    "booth": "2B02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "K. Sevantilal & Co.",
+    "booth": "2I43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Kalyani Mine Products Pvt Ltd",
+    "booth": "1J33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kanchan Rasyan",
+    "booth": "1K42",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kekule Pharma Limited",
+    "booth": "2L37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kawarlal & Co",
+    "booth": "1G28",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Kerry",
+    "booth": "1I21 & 2I18",
+    "country": "Thailand",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 63,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Kenko Corporation India Pvt. Ltd",
+    "booth": "2H02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kesar Drugs Pvt Ltd",
+    "booth": "1L49",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kimia a Trading division of HG&Co Ltd",
+    "booth": "2F34",
+    "country": "United Kingdom",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 48,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "KK India Petroleum Specialties Pvt Ltd",
+    "booth": "1J28",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kimia Biosciences Limited",
+    "booth": "2C38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Koel Colours Pvt Ltd.",
+    "booth": "1I34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Konark Herbals & Health Care Pvt Ltd",
+    "booth": "2I20",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Knowell Pharma Solutions (LLP)",
+    "booth": "1J45",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kores(India) Limited - Pharmaceuticals & Chemicals Division",
+    "booth": "2I53",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Krishna Enzytech / Collagen Lifesciences",
+    "booth": "2L13",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Krisba Healthcare Pvt Ltd",
+    "booth": "2L05",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kronox Lab Sciences Ltd",
+    "booth": "1L61",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kumar Organics Products Ltd",
+    "booth": "2F43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "La Renon Healthcare Private Limited",
+    "booth": "1A38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Lactonova Nutripharm Pvt. Ltd.",
+    "booth": "1A61",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Lactose India Limited",
+    "booth": "1G29",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Kuraray India Pvt Ltd",
+    "booth": "1I63",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Lee Pharma Ltd.",
+    "booth": "2A15",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Life Chem Pharma",
+    "booth": "2A60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Lifescience Intellipedia Pvt Ltd",
+    "booth": "1F48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "LIFESPAN PRIVATE LIMITED",
+    "booth": "1F52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Linnea SA",
+    "booth": "2F08",
+    "country": "Switzerland",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 63,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Lake Chemicals Pvt Ltd",
+    "booth": "2B47",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Livlong Nutraceuticals Ltd",
+    "booth": "2K09",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Livkon Pharmaceuticals Pvt Ltd",
+    "booth": "1C28",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Livmore Life Sciences Pvt Ltd",
+    "booth": "2L54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Logos Pharma",
+    "booth": "1A26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Loxim Industries Limited",
+    "booth": "2N53",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Lohum Catalysts Pvt Ltd",
+    "booth": "2J25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Lotus Nutra Herbs",
+    "booth": "2J22",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Lucent Biotech Ltd",
+    "booth": "1C62",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "M.B. Sugars & Pharmaceuticals Pvt Ltd",
+    "booth": "1G20",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "MacChem Products (India) Pvt. Ltd.",
+    "booth": "2H51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Maharshi Pharma Chem Pvt Ltd",
+    "booth": "2H52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Mahima Life sciences Pvt Ltd",
+    "booth": "2K47",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Mahrshee Laboratories Pvt Ltd",
+    "booth": "2C60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Malhotra Organic Chemicals",
+    "booth": "1M45",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Lux Flavours",
+    "booth": "1G01",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Malladi Drugs and Pharmaceuticals Ltd.",
+    "booth": "2I29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Marc Laboratories Ltd.",
+    "booth": "1A28",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Maple Biotech Pvt Ltd",
+    "booth": "1I44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Marush Overseas Pvt Ltd",
+    "booth": "2A62",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Mascot Health Series Pvt. Ltd",
+    "booth": "1A42",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Maruti Petrochem",
+    "booth": "1M61",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Masuu Global Solutions",
+    "booth": "2I59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Marine Hydrocolloids",
+    "booth": "2J57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Maya Biotech Pvt Ltd",
+    "booth": "1D30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Matrix Pharma Corp",
+    "booth": "2H16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Meck Pharmaceuticals & Chemicals Pvt Ltd",
+    "booth": "2B46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Medilux Laboratories Pvt Ltd",
+    "booth": "2K34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Meenaxy Pharma Pvt Ltd",
+    "booth": "2N43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Medi Pharma Drug House",
+    "booth": "2G03",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Meghmani LLP",
+    "booth": "2I33",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Megsan Labs Pvt Ltd",
+    "booth": "1L64",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "MEHTA API PVT LTD",
+    "booth": "2M52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Mehta Medicare Pvt Ltd",
+    "booth": "2A25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Mehta Pharmaceutical Industries",
+    "booth": "2F29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Melody Healthcare Pvt. Ltd.",
+    "booth": "2K37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Merck Life Science Pvt Ltd",
+    "booth": "1I28",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Merit Organics Ltd",
+    "booth": "1G53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Meridian Medicare Ltd",
+    "booth": "1A33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Metalco-Alupack",
+    "booth": "2F55",
+    "country": "Italy",
+    "business_scale": "Enterprise",
+    "company_type": "Equipment/Tech",
+    "fit_score": 48,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Meteoric Biopharmaceuticals Pvt Ltd",
+    "booth": "2A10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Metrochem API Pvt Ltd.",
+    "booth": "2C29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Metina PharmConsulting Private Limited",
+    "booth": "1F46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Micron Platers",
+    "booth": "2L44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Microwin Labs Pvt Ltd",
+    "booth": "1B49",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Micro Orgo Chem",
+    "booth": "2A16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Mobelchem Specialty Pvt Ltd",
+    "booth": "1K62",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "MLA Industries Private Limited",
+    "booth": "1M54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "MLM Pharma (P) Ltd",
+    "booth": "2J58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Modern Fine Chemicals - Lanolin",
+    "booth": "1J41",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Mody Chemi Pharma Ltd",
+    "booth": "1I49",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Molkem Chemicals",
+    "booth": "2I25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Morepen Laboratories Limited",
+    "booth": "2A03",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "MSB Chemical Ltd",
+    "booth": "1M50",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Molsyns Research",
+    "booth": "2D57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "MSC Amino Pharma Pvt Ltd",
+    "booth": "2G17",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "MSC Chemicals",
+    "booth": "2G15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "MSN Laboratories Pvt. Ltd.",
+    "booth": "1D16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nagase India Pvt. Ltd.",
+    "booth": "2J28",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Trading/Distribution",
+    "fit_score": 40,
+    "fit_tier": "C - Low fit"
+  },
+  {
+    "company_name": "Multani Pharmaceuticals Ltd",
+    "booth": "1C52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nandlal Bankatlal Pvt Ltd",
+    "booth": "2K43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nam Group Of Industries Pvt Ltd",
+    "booth": "2L55",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nanz Med Science Pharma Pvt Ltd",
+    "booth": "1F25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Natural Remedies Pvt Ltd",
+    "booth": "2J18",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Natural Capsules Ltd",
+    "booth": "2I58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Naxcuure Healthcare Ltd",
+    "booth": "1C42",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Neelkanth Finechem LLP",
+    "booth": "1M51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Neelkanth Minechem",
+    "booth": "1L34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Neelikon Food Dyes And Chemicals Limited",
+    "booth": "1J44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Neer Chemicals",
+    "booth": "2O55",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Neogen Chemicals Ltd.",
+    "booth": "1H34",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Neocat Pvt Ltd",
+    "booth": "2J24",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Neon Laboratories Ltd",
+    "booth": "1D29",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "NGL Fine Chem Ltd",
+    "booth": "2L48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Neuland Laboratories Ltd.",
+    "booth": "2D38",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nifty Labs Pvt.Ltd",
+    "booth": "2I54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nishchem International Pvt Ltd",
+    "booth": "2J59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nixi Laboratories Pvt Ltd",
+    "booth": "1A10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nitta Gelatin India Ltd",
+    "booth": "1C29",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nitika Pharmaceutical Specialities Pvt Ltd",
+    "booth": "1I22",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Norex Flavours Pvt Ltd",
+    "booth": "2A33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nosch Labs Pvt. Ltd.",
+    "booth": "2H25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Novapure Healthcare Pvt Ltd",
+    "booth": "1I57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Novo Excipients Pvt Ltd.",
+    "booth": "1K21",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nutriley Healthcare Pvt. Ltd.",
+    "booth": "1A15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Nutralike Formulation Pvt Ltd",
+    "booth": "1A63",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Oceanic Pharmachem Pvt. Ltd.",
+    "booth": "2C15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Octapharma AG",
+    "booth": "1K41",
+    "country": "Switzerland",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 58,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Olon",
+    "booth": "2F04",
+    "country": "Italy",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 63,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Om Sai Pharma Pack",
+    "booth": "1B05",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Om Pharmaceutical Industries",
+    "booth": "2G54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Orex Pharma Pvt Ltd",
+    "booth": "2K12",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Orbit Lifescience",
+    "booth": "1B28",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Orgo Pharma & Fuels",
+    "booth": "2L56",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Osper Formulations Pvt Ltd",
+    "booth": "1C53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "P.D. Polychem Pvt. Ltd.",
+    "booth": "2I38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Pacific Agencies India Exim LLP",
+    "booth": "1J62",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Pacific Organics Pvt Ltd",
+    "booth": "1M57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Panchsheel Organics Ltd.",
+    "booth": "2K44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Patel Chem Specialities P Ltd",
+    "booth": "1M46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Percos India Pvt Ltd",
+    "booth": "1B42",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Pellucid Lifesciences Pvt Ltd",
+    "booth": "2A30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Pharmaffiliates Private Limited",
+    "booth": "2D37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Pharmonix Biologicals Pvt Ltd",
+    "booth": "1I15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Pioma Chemicals",
+    "booth": "1J02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Piramal Pharma Solutions",
+    "booth": "2C33",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "CDMO/CRO",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Plica Vaccines Pvt Ltd",
+    "booth": "1B46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Pontika Aerotech Limited",
+    "booth": "1D10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Praanaa Discoveries Pvt Ltd",
+    "booth": "1K26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Prachem Laboratories Pvt Ltd",
+    "booth": "2H56",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Prachin Pharmachem Pvt Ltd",
+    "booth": "1I06",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Prakruti Products Pvt Ltd",
+    "booth": "1C30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Pragna Group",
+    "booth": "1G54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Prasol Chemicals Pvt Ltd",
+    "booth": "1G43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Psychocare Health Pvt Ltd.",
+    "booth": "1B53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Premier Intermediates Ltd",
+    "booth": "1K61",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Qalys Pharma LLP",
+    "booth": "1A55",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Puresynth Research Chemicals Pvt Ltd",
+    "booth": "2H60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Pure Chem Pvt Ltd",
+    "booth": "2B60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Quad Lifesciences (P) Ltd",
+    "booth": "2N45",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Qualikems Lifesciences Pvt Ltd",
+    "booth": "1G64",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "R L Fine Chem Pvt. Ltd",
+    "booth": "2A19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "R. R. Innovative Pvt Ltd",
+    "booth": "1J58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "R.S. Foils Pvt Ltd",
+    "booth": "1B57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Equipment/Tech",
+    "fit_score": 80,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Raivat Impex Pvt Ltd",
+    "booth": "2K14",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Rajasthan Antibiotics Ltd.",
+    "booth": "2I52",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Rakshit Pharmaceuticals Limited",
+    "booth": "2F25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Rampex Labs Pvt Ltd",
+    "booth": "2C61",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Ratnatris Pharmaceuticals Pvt Ltd",
+    "booth": "1B30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Ravian Life Science Pvt. Ltd",
+    "booth": "1F64",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Raspa Pharma Pvt Ltd",
+    "booth": "2B62",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Real Chemsys Products Pvt Limited",
+    "booth": "1G58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Relco Pharma Chem Pvt Ltd",
+    "booth": "1I37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Resonance Laboratories Pvt. Ltd",
+    "booth": "2N57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "CDMO/CRO",
+    "fit_score": 100,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Rely Chem",
+    "booth": "2C58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Rihim Pharma Consultancy Pvt Ltd",
+    "booth": "1B30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Rivpra Formulations Pvt. Ltd.",
+    "booth": "1B01",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Roquette Health & Pharma Solutions",
+    "booth": "1I12",
+    "country": "United States",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 63,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Rosefinch Pharmaceutique Pvt Ltd",
+    "booth": "1A39",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Royal Pharma",
+    "booth": "2F56",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "RP Industries",
+    "booth": "2B59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Roha Dyechem Pvt Ltd",
+    "booth": "1I41",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Rraynex Pharmaceuticals Pvt Ltd",
+    "booth": "1A50",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Rumit Life Care",
+    "booth": "2C53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Ruskin ChemiPharm",
+    "booth": "2F33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "S. A. Ingredients Private Limited",
+    "booth": "1I29",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "S. A. Pharmachem Pvt. Ltd.",
+    "booth": "1G19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "S. K. CHEMICAL INDUSTRIES (MUMBAI) PVT LTD",
+    "booth": "1L63",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "S. D. Fine Chem Limited",
+    "booth": "1M32",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Sabiha Research & Development Ltd",
+    "booth": "1L62",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Safecon Lifesciences Pvt Ltd",
+    "booth": "1B21",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Salicylates & Chemicals (P) Ltd",
+    "booth": "1H09",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Sagar Life Sciences Pvt Ltd",
+    "booth": "1G50",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Salud Care Group of Companies",
+    "booth": "1B19",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Salus Pharmaceuticals",
+    "booth": "2J43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Salvavidas Pharmaceuticals Pvt Ltd",
+    "booth": "1F53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Sami-Sabinsa Group Limited",
+    "booth": "2K04",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Sanctus Global Formulations Ltd",
+    "booth": "1F16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Salvi Chemical Industries Ltd",
+    "booth": "2C55",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Sandhya Group",
+    "booth": "1H37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Sanjivani Pharma",
+    "booth": "2C52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Saptagir Laboratories Pvt. Ltd.",
+    "booth": "2I44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Sarv Bio Labs Pvt Ltd",
+    "booth": "2J37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Sanzyme Biologics Pvt Ltd",
+    "booth": "2F58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Biotech/R&D",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Scott-Edil Pharmacia Ltd",
+    "booth": "1D22",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Sekhmet Pharmaventures Pvt. Ltd.",
+    "booth": "2I06",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Scope Ingredients Pvt Ltd",
+    "booth": "1G10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "SFA Food And Pharma Ingredients Pvt Ltd",
+    "booth": "1K27",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Shah TC Distribution LLP",
+    "booth": "2C09",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Shah TC International LLP",
+    "booth": "2C47",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Trading/Distribution",
+    "fit_score": 60,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Shamshree Lifesciences Ltd",
+    "booth": "1D37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Shakti Lifescience Pvt Ltd",
+    "booth": "2F16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Shankar Nutricon Private Limited",
+    "booth": "2K15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Nutraceutical/Herbal",
+    "fit_score": 75,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Shilpa Pharma Lifesciences Ltd",
+    "booth": "1C26",
+    "country": "India",
+    "business_scale": "Enterprise",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 70,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Shivangan Food and Pharma",
+    "booth": "1J42",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Shodhana Laboratories Pvt Ltd",
+    "booth": "2G01",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Pharma/API Mfr",
+    "fit_score": 90,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Shree Ganesh Chemicals",
+    "booth": "1F44",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Ingredient/Supplier",
+    "fit_score": 95,
+    "fit_tier": "A - High fit"
+  },
+  {
+    "company_name": "Shree Ganesh Remedies Ltd",
+    "booth": "1H45",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Shree Venkatesh International Limited",
+    "booth": "1C51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Shreeji Industries",
+    "booth": "1L37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Shreya Life Science Pvt Ltd",
+    "booth": "1C64",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Shreenath Chemicals",
+    "booth": "1K54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Shubham Pharmachem Pvt. Ltd.",
+    "booth": "2D25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sigachi Industries Ltd",
+    "booth": "2A02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Signet Excipients Private Limited",
+    "booth": "1G02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sigma Softgel Pvt Ltd",
+    "booth": "1G49",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Singhania & Sons Pvt Ltd",
+    "booth": "1H22",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Simson Pharma Limited",
+    "booth": "1L57",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sinopharm Weiqida Pharmacuetical Co Ltd",
+    "booth": "2D33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Skanttr Lifescience LLP",
+    "booth": "2N52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "SKJ Healthcare Pvt Ltd",
+    "booth": "2D52",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Skymap Pharmaceuticals Pvt. Ltd.",
+    "booth": "1C15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "SMC Ltd",
+    "booth": "1F28",
+    "country": "United States",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Smilax Laboratories Ltd",
+    "booth": "2D43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Smruthi Organics Ltd",
+    "booth": "2A46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "SMS Corporation Company.,Ltd.",
+    "booth": "1K24",
+    "country": "Thailand",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sneha Medicare Pvt. Ltd.",
+    "booth": "2D34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "SMS Pharmaceuticals Ltd.",
+    "booth": "2G20",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Snesmi Techno Pvt Ltd",
+    "booth": "1K06",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sohan Healthcare Pvt Ltd",
+    "booth": "2A31",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "SNJ Labs Pvt Ltd",
+    "booth": "2F37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Soujanya Lifescience (A division of Soujanya Color Pvt Ltd)",
+    "booth": "2L39",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "SPC Lifesciences Ltd",
+    "booth": "2M37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Spectrasynth Pharmachem Pvt Ltd.",
+    "booth": "1L48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Spraycel Coatings",
+    "booth": "1G09",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Spectrochem Pvt Ltd",
+    "booth": "1D34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "SPI Pharma",
+    "booth": "1I20",
+    "country": "United States",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Spring Bio Solution",
+    "booth": "2L43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Star Bio Pharma",
+    "booth": "2L15",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Steerlife",
+    "booth": "1B61",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Steribio Lifescience Pvt Ltd",
+    "booth": "1A53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Stellar Formulations Industries Pvt Ltd",
+    "booth": "1F58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sterile India Pvt. Ltd.",
+    "booth": "2C37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sujata Nutri Pharma Pvt Ltd",
+    "booth": "2K48",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sudeep Pharma Ltd",
+    "booth": "1K34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sudarshan Pharma Industries Limited",
+    "booth": "2N37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sun Moon Pharmaceuticals Pvt Ltd",
+    "booth": "2D58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Sundyota Numandis Probioceuticals Pvt Ltd",
+    "booth": "1C43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Super Formulations Pvt Ltd",
+    "booth": "1C61",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Superchem Nutri Formulations",
+    "booth": "1F49",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Supermax Drugs & Pharmaceuticals Pvt Ltd",
+    "booth": "1B22",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Supermax Laboratories",
+    "booth": "1D26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Supriya Lifescience Ltd.",
+    "booth": "2C03",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Survival Technologies Limited",
+    "booth": "1I60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Surya Life Sciences Ltd",
+    "booth": "2I30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Swati Spentose Pvt. Ltd.",
+    "booth": "2B16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Swadev Chemicals Pvt Ltd",
+    "booth": "1I61",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Swiss Parenterals Limited",
+    "booth": "1C02",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Symbiotica Speciality Ingredient",
+    "booth": "2K56",
+    "country": "Malaysia",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Synokem Pharmaceuticals Ltd.",
+    "booth": "1A01",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Synergene Active Ingredients Pvt Ltd",
+    "booth": "2A64",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Synthgene Biotech (Yixing) Co., Ltd",
+    "booth": "2K61",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Synzeal Research Pvt Ltd",
+    "booth": "2J26",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Synthimed Labs Pvt Ltd",
+    "booth": "2H30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Tagoor Laboratories Pvt Ltd",
+    "booth": "2H55",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Tateyama Kasei Shoji Co Ltd",
+    "booth": "2F24",
+    "country": "Japan",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Tablets (India) Limited",
+    "booth": "1B40",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Teena Biolabs Pvt Ltd",
+    "booth": "2K32",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "TekNirvana",
+    "booth": "1G22",
+    "country": "United States",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Teva Pharmaceutical & Chemical Industries India Pvt. Ltd.",
+    "booth": "2I04",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Thykn (India) International",
+    "booth": "2L51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Theon Pharmaceuticals Ltd.",
+    "booth": "1A03",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "The Moleculez",
+    "booth": "2J54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Tirupati Lifesciences Pvt. Ltd.",
+    "booth": "1C04",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Tirumala Inorganics",
+    "booth": "2H59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Titan Biotech Ltd.",
+    "booth": "2B10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "TLC Pharmaceutical Standards Ltd",
+    "booth": "1F31",
+    "country": "Canada",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Tokyo Chemical Industry (India) Pvt Ltd",
+    "booth": "1M49",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Tooba Pharmaceuticals Pvt Ltd",
+    "booth": "2M46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Titan Laboratories Pvt. Ltd.",
+    "booth": "1B34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Tournaire",
+    "booth": "2I37",
+    "country": "France",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Transchem Corporation Pharma P.L.",
+    "booth": "1M37",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Ultima Speciality Chemicals Pvt Ltd",
+    "booth": "1K58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Unicure Remedies Pvt. Ltd.",
+    "booth": "1C60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Unichemie International Pvt Ltd",
+    "booth": "2A41",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Unilab Chemicals and Pharmaceuticals Pvt. Ltd.",
+    "booth": "2D47",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Unimark Remedies Ltd (Shamrock Group)",
+    "booth": "2M51",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Unique Biotech Limited",
+    "booth": "1G38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Unnati Pharmaceuticals Pvt Ltd",
+    "booth": "2B34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vaishali Pharma Ltd",
+    "booth": "1A16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Val Organics Pvt Ltd",
+    "booth": "1J50",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Valens Pharmachem Pvt Ltd",
+    "booth": "2J55",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vamsi Labs Ltd",
+    "booth": "2G59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vartika Chemicals & Pharmaceuticals Pvt. Ltd.",
+    "booth": "1F10",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vasudha Life Science Pvt Ltd",
+    "booth": "1B62",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Venkatasai Life Sciences Pvt Ltd",
+    "booth": "2G53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vasa Pharmachem Pvt Ltd",
+    "booth": "1K43",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vasudha Pharma Chem Limited",
+    "booth": "2L38",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vibcare Healthcare Pvt. Ltd.",
+    "booth": "1A22",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vikram Starch",
+    "booth": "1K22",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vidhi Specialty Food Ingredients Limited",
+    "booth": "1G27",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vikram Thermo India Ltd",
+    "booth": "1G30",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vineeth Precious Catalysts Pvt. Ltd.",
+    "booth": "1M41",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "VIMAL INTERTRADE PVT.LTD.",
+    "booth": "1J20",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Virchow Group",
+    "booth": "2B04",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Virupaksha Organics Ltd.",
+    "booth": "2H34",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Viswaat Chemicals Ltd.",
+    "booth": "1K53",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vital Chemtech Ltd",
+    "booth": "1I46",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vital Syntheticlabs Pvt Ltd",
+    "booth": "1H58",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Vital Therapeutics & Formulations Pvt. Ltd.",
+    "booth": "1D25",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "VXL Life Sciences",
+    "booth": "2D59",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "West Bengal Chemical Industries Ltd",
+    "booth": "2G04",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Wanksons Chemical Industries Pvt. Ltd.",
+    "booth": "1K63",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Xinxiang Runyu Material Co.,Ltd.",
+    "booth": "2A42",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Xinxiang Tuoxin Pharmaceutical Co.,Ltd.",
+    "booth": "2A44",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Yaksh Pharma",
+    "booth": "2H60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Yaxon Biocare Pvt. Ltd.",
+    "booth": "1A13",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Yashashvi Rasayan Pvt Ltd",
+    "booth": "1H60",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Yogi Intermediates Pvt Ltd",
+    "booth": "1J54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Zazen Healthcare Pvt Ltd",
+    "booth": "1G63",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Yasham Speciality Ingredients Pvt Ltd",
+    "booth": "1J16",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Zenzi Pharmaceuticals Ind Ltd",
+    "booth": "1F54",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Zeiss Pharmaceuticals Pvt Ltd",
+    "booth": "1D21",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Zeon Lifesciences Ltd",
+    "booth": "1B33",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Zhejiang Guobang Pharmaceutical Co. Ltd",
+    "booth": "2A37",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Zhejiang Shindai Chemicals Co Ltd",
+    "booth": "2N54",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Zhongnuo Caring Pharmaceutical Development(Suzhou)Co.,Ltd",
+    "booth": "2A48",
+    "country": "China",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Zytex Biotech Pvt Ltd",
+    "booth": "",
+    "country": "",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 53,
+    "fit_tier": "B - Medium fit"
+  },
+  {
+    "company_name": "Zim Laboratories Ltd",
+    "booth": "1C22",
+    "country": "India",
+    "business_scale": "SME",
+    "company_type": "Other",
+    "fit_score": 65,
+    "fit_tier": "B - Medium fit"
+  }
+]

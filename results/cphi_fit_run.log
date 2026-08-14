@@ -1,0 +1,44 @@
+Parsed 642 companies from results/cphi_india_2026_exhibitors_raw.txt
+
+  25/642
+  50/642
+  75/642
+  100/642
+  125/642
+  150/642
+  175/642
+  200/642
+  225/642
+  250/642
+  275/642
+  300/642
+  325/642
+  350/642
+  375/642
+  400/642
+  425/642
+  450/642
+  475/642
+  500/642
+  525/642
+  550/642
+  575/642
+  600/642
+  625/642
+
+Saved -> results/cphi_india_2026_scirio_fit.csv (642 companies)
+
+Fit tier breakdown:
+  A - High fit: 457
+  B - Medium fit: 180
+  C - Low fit: 5
+
+Company-type breakdown:
+  CDMO/CRO: 21
+  Ingredient/Supplier: 158
+  Biotech/R&D: 39
+  Pharma/API Mfr: 209
+  Equipment/Tech: 22
+  Nutraceutical/Herbal: 32
+  Other: 128
+  Trading/Distribution: 33

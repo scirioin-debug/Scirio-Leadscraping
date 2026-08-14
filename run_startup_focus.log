@@ -1,0 +1,637 @@
+=== SciRio Lead Generation Tool ===
+
+[Run Brief] Tracks: T1, T2, T3, T4, T5, T6, T7, T8 | Geo: India | Quota: 100
+            Stage focus: Startup
+            Employee-count cap: <= 200
+            Budget: $5 (~333 URLs analyzed, at ~$0.015/URL)
+            Notes: Budget-capped run ($5, ~330 URLs analyzed) — startup-type search queries only, output filtered to 0-200 employees. All configured enrichment APIs (Apollo/Prospeo/PDL/Serper) still run on their own separate quotas, unaffected by the budget cap.
+
+[Master list] Loaded 427 known company domains from 6 prior-run CSV(s) (781 rows) — new leads will be checked against this.
+
+Running 83 search queries...
+
+  [1/83] biopharma startup India funded 2025 ... 6 results
+  [2/83] biopharma startup India funded 2024 ... 7 results
+  [3/83] biopharma startup India funded 2023 ... 8 results
+  [4/83] biopharma startup India 2025 ... 6 results
+  [5/83] biopharma startup India 2024 ... 6 results
+  [6/83] biopharma startup India 2023 ... 6 results
+  [7/83] rare disease orphan drug company India ... 9 results
+  [8/83] cell gene therapy company India ... 9 results
+  [9/83] genomics startup India next generation sequencing ... 7 results
+  [10/83] medtech startup India venture capital ... 8 results
+  [11/83] CRISPR gene editing startup India ... 6 results
+  [12/83] regenerative medicine bioprinting India ... 8 results
+  [13/83] point of care diagnostics India startup ... 8 results
+  [14/83] AI healthcare startup India funded ... 7 results
+  [15/83] patient platform India health data startup ... 7 results
+  [16/83] predictive analytics healthcare India startup ... 7 results
+  [17/83] health tech startup India raised 2025 ... 5 results
+  [18/83] health tech startup India raised 2024 ... 7 results
+  [19/83] health tech startup India raised 2023 ... 7 results
+  [20/83] agricultural biotech startup India funded ... 7 results
+  [21/83] synthetic biology startup India ... 7 results
+  [22/83] agritech biotech India research company ... 7 results
+  [23/83] nutrition wellness startup India research ... 5 results
+  [24/83] life sciences startup India raised funding 2025 ... 6 results
+  [25/83] life sciences startup India raised funding 2024 ... 7 results
+  [26/83] life sciences startup India raised funding 2023 ... 6 results
+  [27/83] biotech startup India funded 2025 ... 6 results
+  [28/83] biotech startup India funded 2024 ... 7 results
+  [29/83] biotech startup India funded 2023 ... 7 results
+  [30/83] bioinformatics startup India seed funding ... 8 results
+  [31/83] BioSpectrum 20 under 20 India biotech startup 2024 ... 7 results
+  [32/83] NSE SME listed life sciences company India research ... 8 results
+  [33/83] BIRAC BIG grant winner startup India biotech 2024 ... 4 results
+  [34/83] BIRAC LEAP accelerator India startup biotech 2024 ... 4 results
+  [35/83] synthetic biology startup India seed funding 2025 ... 7 results
+  [36/83] mRNA biotech startup India research ... 6 results
+  [37/83] microbiome biotech startup India research ... 8 results
+  [38/83] precision medicine startup India genomics diagnostics ... 7 results
+  [39/83] protein engineering startup India biotech ... 7 results
+  [40/83] biotech startup India incubated accelerator 2025 ... 8 results
+  [41/83] life sciences startup India seed funding 2025 ... 7 results
+  [42/83] deep tech biotech startup India founded 2024 2025 ... 5 results
+  [43/83] biotech startup Ahmedabad Gujarat India research ... 8 results
+  [44/83] biotech startup Noida Gurgaon Delhi NCR India research ... 4 results
+  [45/83] antibody discovery company India biotech ... 9 results
+  [46/83] vaccine biotech startup India research funded ... 7 results
+  [47/83] orphan drug rare disease biotech India small company ... 7 results
+  [48/83] drug discovery platform startup India AI ... 7 results
+  [49/83] agri biotech startup India seed funding sustainability ... 6 results
+  [50/83] biofertilizer biopesticide startup India research company ... 7 results
+  [51/83] waste to value biotech startup India research ... 5 results
+  [52/83] diagnostic kit manufacturer India startup research ... 6 results
+  [53/83] point of care testing company India small startup ... 8 results
+  [54/83] medical device startup India research prototype ... 7 results
+  [55/83] wearable health tech startup India research India ... 5 results
+  [56/83] telehealth startup India clinical research backed ... 6 results
+  [57/83] nutraceutical research company India small startup ... 7 results
+  [58/83] ayurveda research company India science backed startup ... 6 results
+  [59/83] bioincubator portfolio company India biotech startup list ... 7 results
+  [60/83] CCAMP incubated startup India biotech ... 9 results
+  [61/83] Venture Center Pune incubated biotech startup India ... 8 results
+  [62/83] T-Hub biotech startup India incubated ... 9 results
+  [63/83] biotech startup Hyderabad Genome Valley small company research ... 7 results
+  [64/83] biotech startup Bangalore Bengaluru small company founded ... 4 results
+  [65/83] founder led biotech startup India small team research ... 5 results
+  [66/83] bootstrapped biotech startup India research small company ... 5 results
+  [67/83] seed stage biotech startup India 2025 2026 small team ... 8 results
+  [68/83] two person biotech startup India founder scientist ... 5 results
+  [69/83] startup India hiring first marketing hire biotech ... 7 results
+  [70/83] early stage diagnostics startup India small team research ... 7 results
+  [71/83] college dropout founder biotech startup India ... 2 results
+  [72/83] PhD founder startup India biotech research small company ... 3 results
+  [73/83] NIDHI PRAYAS grant startup India biotech small company ... 8 results
+  [74/83] BIRAC funded small startup India 2025 research ... 3 results
+  [75/83] university incubated startup India biotech small team 2025 ... 4 results
+  [76/83] agritech biotech small startup India research founder ... 6 results
+  [77/83] small diagnostics kit company India founder research 2025 ... 7 results
+  [78/83] health tech small startup India founder team clinical backed ... 5 results
+  [79/83] women founder biotech startup India research small ... 4 results
+  [80/83] IIT alumni biotech startup India small team founder ... 3 results
+  [81/83] small vaccine biotech research company India founder ... 8 results
+  [82/83] small medical device startup India founder prototype 2025 ... 8 results
+  [83/83] nutraceutical small startup India founder research backed ... 3 results
+
+Total unique URLs: 386 (from 535 raw results)
+
+[Master list] Skipped 120 URLs from companies already in a prior run's output
+
+Pre-filter: 266 → 245 URLs (dropped 21 junk results)
+
+Scraping and analysing 245 URLs (concurrency: 3)...
+
+  [1/245] Scraping https://www.expresspharma.in/startups-indias-next-big-bet-on-phar ...   [2/245] Scraping https://growthlist.co/list-of-funded-pharma-startups/ ...   [3/245] Scraping https://www.ycombinator.com/companies/industry/biotech ... OK (3521 chars)
+  [3/245] Analysing ... SKIP (not relevant)
+  [4/245] Scraping https://fundraiseinsider.com/blog/biotech-startups/ ... OK (3521 chars)
+  [2/245] Analysing ... OK (3521 chars)
+  [4/245] Analysing ... SKIP (not relevant)
+  [5/245] Scraping https://www.indiascienceandtechnology.gov.in/funding-opportunitie ... OK (3521 chars)
+  [1/245] Analysing ... SKIP (not relevant)
+  [6/245] Scraping https://www.scispot.com/blog/top-10-emerging-biotech-companies-in ... SKIP (not relevant)
+  [7/245] Scraping https://omnivore.vc/uploads/Bio_Wave_report_final_2_6513a9b872.pd ... OK (3521 chars)
+  [6/245] Analysing ... SKIP (no content)
+  [8/245] Scraping https://growthlist.co/biotech-startups/ ... OK (3466 chars)
+  [7/245] Analysing ... SKIP (not relevant)
+  [9/245] Scraping https://www.failory.com/startups/biopharma ... OK (3521 chars)
+  [8/245] Analysing ... OK (3521 chars)
+  [9/245] Analysing ... LEAD: Omnivore [T8] [score 15/100, Tier C]
+  [10/245] Scraping https://www.biospectrumindia.com/features/20/25548/national-start ... SKIP (not relevant)
+  [11/245] Scraping https://www.startus-insights.com/innovators-guide/pharma-startups ... SKIP (not relevant)
+  [12/245] Scraping https://ddnews.gov.in/en/indian-biotech-startups-unveil-11-new-pr ... OK (3521 chars)
+  [11/245] Analysing ... SKIP (not relevant)
+  [13/245] Scraping https://www.f6s.com/companies/biotech/india/co ... OK (3521 chars)
+  [10/245] Analysing ... OK (892 chars)
+  [13/245] Analysing ... SKIP (not relevant)
+  [14/245] Scraping https://www.indiapharmaoutlook.com/pharma-equipment/ranking/top-1 ... SKIP (not relevant)
+  [15/245] Scraping https://www.f6s.com/companies/biotech/india/karnataka/bangalore/c ... OK (3521 chars)
+  [12/245] Analysing ... OK (912 chars)
+  [15/245] Analysing ... SKIP (not relevant)
+  [16/245] Scraping https://pmc.ncbi.nlm.nih.gov/articles/PMC10529578/ ... SKIP (not relevant)
+  [17/245] Scraping https://foxmandal.in/the-orphan-treatment-of-orphan-drugs/ ... OK (3521 chars)
+  [16/245] Analysing ... OK (3521 chars)
+  [17/245] Analysing ... SKIP (not relevant)
+  [18/245] Scraping https://www.gnhindia.com/services/orphan-drug-supply/ ... OK (2472 chars)
+  [14/245] Analysing ... SKIP (not relevant)
+  [19/245] Scraping https://www.asiapharmaceutics.info/index.php/ajp/article/view/559 ... OK (3521 chars)
+  [18/245] Analysing ... SKIP (not relevant)
+  [20/245] Scraping https://www.imarcgroup.com/india-orphan-drugs-market ... OK (3521 chars)
+  [20/245] Analysing ... LEAD: GNH India (GNH Pharmaceuticals Limited) [T1] [score 45/100, Tier C]
+  [21/245] Scraping https://rarediseases.mohfw.gov.in/uploads/Content/1624967837_Fina ... SKIP (not relevant)
+  [22/245] Scraping https://www.loestro.com/indias-cell-gene-therapy-landscape-promis ... OK (26390 chars)
+  [19/245] Analysing ... OK (3521 chars)
+  [22/245] Analysing ... SKIP (not relevant)
+  [23/245] Scraping https://www.theindiaforum.in/science-and-technology/building-indi ... SKIP (not relevant)
+  [24/245] Scraping https://www.imarcgroup.com/india-next-generation-sequencing-marke ... OK (3521 chars)
+  [24/245] Analysing ... SKIP (not relevant)
+  [25/245] Scraping https://www.marketsandmarkets.com/Market-Reports/geography/next-g ... OK (3521 chars)
+  [23/245] Analysing ... OK (3521 chars)
+  [25/245] Analysing ... OK (3521 chars)
+  [21/245] Analysing ... SKIP (not relevant)
+  [26/245] Scraping https://sapac.illumina.com/company/news-center/amea-news/India-Ge ... SKIP (not relevant)
+  [27/245] Scraping https://www.indianvcs.com/themes/sector-focus/healthcare-funds ... SKIP (not relevant)
+  [28/245] Scraping https://www.openvc.app/investor-lists/medtech-investors ... OK (3167 chars)
+  [27/245] Analysing ... OK (3521 chars)
+  [28/245] Analysing ... OK (3521 chars)
+  [26/245] Analysing ... SKIP (not relevant)
+  [29/245] Scraping https://shizune.co/investors/health-care-vc-funds-india ... SKIP (not relevant)
+  [30/245] Scraping https://fundtq.com/medical-startup-funding/?srsltid=AfmBOoo5vTb5- ... SKIP (not relevant)
+  [31/245] Scraping https://www.greenlight.guru/blog/top-50-venture-capital-firms-for ... OK (3521 chars)
+  [30/245] Analysing ... OK (199525 chars)
+  [29/245] Analysing ... OK (3521 chars)
+  [31/245] Analysing ... SKIP (not relevant)
+  [32/245] Scraping https://www.leadsquared.com/industries/healthcare/healthtech-star ... SKIP (not relevant)
+  [33/245] Scraping https://corporate.cyrilamarchandblogs.com/2025/03/crispr-the-new- ... SKIP (not relevant)
+  [34/245] Scraping https://dst.gov.in/new-light-track-gene-editing ... OK (3521 chars)
+  [33/245] Analysing ... OK (3521 chars)
+  [32/245] Analysing ... SKIP (not relevant)
+  [35/245] Scraping https://pubmed.ncbi.nlm.nih.gov/34021839/ ... SKIP (not relevant)
+  [36/245] Scraping https://frontiertech.niti.gov.in/story/printing-living-human-tiss ... OK (3521 chars)
+  [35/245] Analysing ... SKIP (not relevant)
+  [37/245] Scraping https://www.frontiersin.org/journals/medical-technology/articles/ ... OK (3521 chars)
+  [34/245] Analysing ... OK (3521 chars)
+  [36/245] Analysing ... SKIP (not relevant)
+  [38/245] Scraping https://www.sciencedirect.com/science/article/pii/S23523204210004 ... LEAD: Avay Biosciences [T2] [score 70/100, Tier B]
+  [39/245] Scraping https://www.deccanherald.com/india/karnataka/bengaluru/startups-t ... OK (3325 chars)
+  [38/245] Analysing ... OK (3521 chars)
+  [37/245] Analysing ... SKIP (not relevant)
+  [40/245] Scraping https://www.startus-insights.com/innovators-guide/discover-5-top- ... OK (3521 chars)
+  [39/245] Analysing ... OK (3521 chars)
+  [40/245] Analysing ... SKIP (not relevant)
+  [41/245] Scraping https://www.f6s.com/companies/diagnostics/india/co ... SKIP (not relevant)
+  [42/245] Scraping https://www.nanobioslab.com/startups ... SKIP (not relevant)
+  [43/245] Scraping https://www.pointofcaremicrofluidics.com/about-us ... OK (898 chars)
+  [41/245] Analysing ... OK (3521 chars)
+  [42/245] Analysing ... SKIP (not relevant)
+  [44/245] Scraping https://www.ycombinator.com/companies/industry/healthcare-it ... OK (368 chars)
+  [43/245] Analysing ... OK (3521 chars)
+  [44/245] Analysing ... LEAD: NanoBios Lab, IIT Bombay [T7] [score 59/100, Tier B]
+  [45/245] Scraping https://www.samridhimpact.com/apply-for-funding-new/ ... SKIP (not relevant)
+  [46/245] Scraping https://topstartups.io/?industries=Healthcare ... LEAD: Point-of-Care Microfluidics Private Limited [T2] [score 53/100, Tier B]
+  [47/245] Scraping https://accretiveedge.com/articles/digital-health-startups-india/ ... OK (3521 chars)
+  [45/245] Analysing ... SKIP (not relevant)
+  [48/245] Scraping https://frontiertech.niti.gov.in/story/a-patient-owned-digital-he ... OK (9016 chars)
+  [46/245] Analysing ... SKIP (not relevant)
+  [49/245] Scraping https://htic.iitm.ac.in/mti/portfolio/startups/ ... OK (3521 chars)
+  [48/245] Analysing ... SKIP (not relevant)
+  [50/245] Scraping https://nathealthindia.org/wp-content/uploads/2022/12/NATHEALTH-S ... OK (3521 chars)
+  [47/245] Analysing ... SKIP (not relevant)
+  [51/245] Scraping https://sgpgims.org.in/Home/Startups.html ... OK (3521 chars)
+  [50/245] Analysing ... OK (23487 chars)
+  [49/245] Analysing ... SKIP (not relevant)
+  [52/245] Scraping https://opendatascience.com/10-india-based-ai-startups-changing-h ... SKIP (not relevant)
+  [53/245] Scraping https://medium.com/@soumyadeeproy/top-medical-ai-startups-from-in ... OK (3521 chars)
+  [53/245] Analysing ... OK (218 chars)
+  [52/245] Analysing ... SKIP (not relevant)
+  [54/245] Scraping https://www.scribd.com/document/761395796/Leading-AI-Healthcare-S ... SKIP (not relevant)
+  [55/245] Scraping https://www.ycombinator.com/companies/industry/health-tech ... OK (3521 chars)
+  [55/245] Analysing ... OK (3521 chars)
+  [54/245] Analysing ... OK (10054 chars)
+  [51/245] Analysing ... SKIP (not relevant)
+  [56/245] Scraping https://www.f6s.com/companies/healthtech/india/co ... SKIP (not relevant)
+  [57/245] Scraping https://inc42.com/lists/30-healthtech-startups-by-funding/ ... SKIP (not relevant)
+  [58/245] Scraping https://entrackr.com/report/healthtech-startups-net-113-bn-in-202 ... OK (895 chars)
+  [56/245] Analysing ... SKIP (not relevant)
+  [59/245] Scraping https://www.startupblink.com/blog/top-healthtech-startups/ ... OK (3521 chars)
+  [57/245] Analysing ... OK (3521 chars)
+  [58/245] Analysing ... SKIP (not relevant)
+  [60/245] Scraping https://healthstart.co.in/ ... SKIP (not relevant)
+  [61/245] Scraping https://www.manage.gov.in/managecia/CIAFunding.aspx ... OK (20305 chars)
+  [59/245] Analysing ... SKIP (not relevant)
+  [62/245] Scraping https://bharatnxtwave.com/fund-for-agri/ ... OK (2755 chars)
+  [60/245] Analysing ... LEAD: HealthStart [T8] [score 24/100, Tier C]
+  [63/245] Scraping https://www.indiascienceandtechnology.gov.in/funding-opportunitie ... SKIP (no content)
+  [64/245] Scraping https://www.leadsquared.com/industries/agriculture/agritech-start ... SKIP (no content)
+  [65/245] Scraping https://seedfund.startupindia.gov.in/portfolio ... OK (3521 chars)
+  [62/245] Analysing ... OK (3521 chars)
+  [64/245] Analysing ... SKIP (not relevant)
+  [66/245] Scraping https://growthlist.co/agriculture-startups/ ... SKIP (not relevant)
+  [67/245] Scraping https://blog.igem.org/blog/2022/3/31/synthetic-biology-in-india ... OK (3521 chars)
+  [65/245] Analysing ... OK (3521 chars)
+  [66/245] Analysing ... OK (3521 chars)
+  [67/245] Analysing ... SKIP (not relevant)
+  [68/245] Scraping https://www.synbiobeta.com/read/jugaad-epitomized-a-deep-dive-int ... SKIP (not relevant)
+  [69/245] Scraping https://seedtable.com/best-synthetic-biology-startups ... SKIP (not relevant)
+  [70/245] Scraping https://abfindia.org/ ... OK (951 chars)
+  [69/245] Analysing ... OK (3521 chars)
+  [68/245] Analysing ... OK (3521 chars)
+  [70/245] Analysing ... SKIP (not relevant)
+  [71/245] Scraping https://www.f6s.com/companies/agritech/india/co ... SKIP (not relevant)
+  [72/245] Scraping https://www.f6s.com/companies/nutrition/india/co ... OK (894 chars)
+  [71/245] Analysing ... OK (895 chars)
+  [72/245] Analysing ... LEAD: Agri Biotech Foundation (ABF India) [T5] [score 57/100, Tier B]
+  [73/245] Scraping https://www.kenresearch.com/industry-reports/india-health-wellnes ... SKIP (not relevant)
+  [74/245] Scraping https://wework.co.in/blogs/startups-solving-india-protein-deficie ... SKIP (not relevant)
+  [75/245] Scraping https://seedtable.com/best-nutrition-startups ... OK (943 chars)
+  [75/245] Analysing ... SKIP (not relevant)
+  [76/245] Scraping https://nutrishiksha.in/blog/top-10-nutrition-companies-in-india- ... OK (3521 chars)
+  [73/245] Analysing ... OK (3521 chars)
+  [74/245] Analysing ... SKIP (not relevant)
+  [77/245] Scraping https://www.startup-movers.com/blog/most-funded-startups-of-2025 ... SKIP (not relevant)
+  [78/245] Scraping https://www.ipoplatform.com/best-startup-funding-india-list ... OK (3521 chars)
+  [76/245] Analysing ... OK (3521 chars)
+  [77/245] Analysing ... OK (3521 chars)
+  [78/245] Analysing ... SKIP (not relevant)
+  [79/245] Scraping https://xtalks.com/biotech-funding-2025-tracker-follow-the-latest ... SKIP (not relevant)
+  [80/245] Scraping https://shizune.co/investors/life-science-investors-india ... SKIP (not relevant)
+  [81/245] Scraping https://seedfund.startupindia.gov.in/ ... OK (3521 chars)
+  [79/245] Analysing ... SKIP (not relevant)
+  [82/245] Scraping https://www.big.venturecenter.co.in/news/ ... OK (3521 chars)
+  [81/245] Analysing ... OK (3521 chars)
+  [82/245] Analysing ... SKIP (not relevant)
+  [83/245] Scraping https://biovoicenews.com/elmed-life-sciences-raises-2-7-million-i ... OK (187305 chars)
+  [80/245] Analysing ... SKIP (not relevant)
+  [84/245] Scraping https://startuptalky.com/indian-startups-funding-investors-data-2 ... SKIP (not relevant)
+  [85/245] Scraping https://growthlist.co/india-startups/ ... OK (3521 chars)
+  [83/245] Analysing ... OK (3521 chars)
+  [85/245] Analysing ... LEAD: ELMED Life Sciences [T5] [score 49/100, Tier C]
+  [86/245] Scraping https://www.biospectrumindia.com/features/20/26054/ensuring-biote ... OK (3521 chars)
+  [84/245] Analysing ... SKIP (not relevant)
+  [87/245] Scraping https://www.myscheme.gov.in/schemes/sisfs-fs ... SKIP (not relevant)
+  [88/245] Scraping https://itic.iith.ac.in/SISFS.html ... OK (3521 chars)
+  [86/245] Analysing ... SKIP (not relevant)
+  [89/245] Scraping https://seedfund.startupindia.gov.in/about ... OK (3521 chars)
+  [88/245] Analysing ... OK (3521 chars)
+  [87/245] Analysing ... OK (3521 chars)
+  [89/245] Analysing ... SKIP (not relevant)
+  [90/245] Scraping https://dtuiif.co.in/?page_id=4918 ... SKIP (not relevant)
+  [91/245] Scraping https://kiitincubator.in/sisfs-3/ ... SKIP (not relevant)
+  [92/245] Scraping https://ahduni.edu.in/academics/schools-centres/venturestudio/pro ... OK (3521 chars)
+  [92/245] Analysing ... OK (5078 chars)
+  [90/245] Analysing ... SKIP (not relevant)
+  [93/245] Scraping https://www.psbloansin59minutes.com/knowledge-hub/sisfs-scheme-gu ... SKIP (not relevant)
+  [94/245] Scraping https://www.biospectrumindia.com/ ... OK (3521 chars)
+  [94/245] Analysing ... OK (3521 chars)
+  [93/245] Analysing ... SKIP (not relevant)
+  [95/245] Scraping https://www.biospectrumindia.com/news/96/27028/biospectrum-india- ... SKIP (not relevant)
+  [96/245] Scraping https://biospectrum.org/ ... OK (3521 chars)
+  [95/245] Analysing ... SKIP (no content)
+  [97/245] Scraping https://www.biospectrumindia.com/public/category/start-ups/page-2 ... OK (3521 chars)
+  [96/245] Analysing ... OK (3521 chars)
+  [97/245] Analysing ... SKIP (not relevant)
+  [98/245] Scraping https://www.kotakneo.com/stocks/sectors/pharma-stocks/ ... SKIP (not relevant)
+  [99/245] Scraping https://www.nseindia.com/get-quote/equity/CURIS/Curis-Lifescience ... SKIP (not relevant)
+  [100/245] Scraping https://www.nseindia.com/static/companies-listing/raising-capital ... SKIP (no content)
+  [101/245] Scraping https://www.tickertape.in/stocks/collections/life-science-compani ... SKIP (no content)
+  [102/245] Scraping https://www.nseindia.com/static/products-services/emerge-sme-mark ... SKIP (no content)
+  [103/245] Scraping https://www.screener.in/market/IN06/IN0601/IN060101/ ... OK (3521 chars)
+  [98/245] Analysing ... SKIP (not relevant)
+  [104/245] Scraping https://www.indiascienceandtechnology.gov.in/funding-opportunitie ... OK (3521 chars)
+  [101/245] Analysing ... SKIP (not relevant)
+  [105/245] Scraping https://cmie-aiims.in/big-scheme/ ... SKIP (no content)
+  [106/245] Scraping https://testbook.com/ias-preparation/startup-india-seed-fund-sche ... OK (3521 chars)
+  [106/245] Analysing ... OK (3439 chars)
+  [103/245] Analysing ... SKIP (not relevant)
+  [107/245] Scraping https://www.marketsandata.com/industry-reports/india-rna-therapeu ... SKIP (not relevant)
+  [108/245] Scraping https://www.wipo.int/en/web/wipo-magazine/articles/pioneering-ind ... OK (3521 chars)
+  [105/245] Analysing ... SKIP (not relevant)
+  [109/245] Scraping https://www.insideprecisionmedicine.com/topics/precision-medicine ... OK (3521 chars)
+  [107/245] Analysing ... SKIP (not relevant)
+  [110/245] Scraping https://microbiomecongress.org/report/india-human-microbiome-mark ... OK (6844 chars)
+  [108/245] Analysing ... OK (3521 chars)
+  [110/245] Analysing ... SKIP (not relevant)
+  [111/245] Scraping https://gutfoundation.org.in/ ... OK (3521 chars)
+  [109/245] Analysing ... LEAD: Xome Life Sciences Pvt. Ltd. [T2] [score 74/100, Tier B]
+  [112/245] Scraping https://genepowerx.com/ ... SKIP (not relevant)
+  [113/245] Scraping https://www.biospectrumindia.com/news/92/25618/centre-for-advance ... OK (3521 chars)
+  [113/245] Analysing ... LEAD: Centre for Advanced Genomics & Precision Medicine, AIIMS Jammu [T7] [score 68/100, Tier B]
+  [114/245] Scraping https://uncoded.in/genomics-in-india-unlocking-the-potential-of-p ... OK (24091 chars)
+  [112/245] Analysing ... OK (3521 chars)
+  [114/245] Analysing ... LEAD: Uncoded Omics [T2] [score 66/100, Tier B]
+  [115/245] Scraping https://app.dealroom.co/lists/57944 ... LEAD: GenepoweRx [T2] [score 80/100, Tier A]
+  [116/245] Scraping https://www.startus-insights.com/innovators-guide/protein-enginee ... OK (3521 chars)
+  [116/245] Analysing ... SKIP (not relevant)
+  [117/245] Scraping https://www.ynos.in/startup/protein-design-314119 ... OK (3521 chars)
+  [115/245] Analysing ... SKIP (not relevant)
+  [118/245] Scraping https://startup.google.com/programs/accelerator/india/ ... OK (3521 chars)
+  [117/245] Analysing ... OK (3521 chars)
+  [118/245] Analysing ... LEAD: Protein Design Private Limited [T1] [score 52/100, Tier B]
+  [119/245] Scraping https://www.iitmandicatalyst.in/ ... SKIP (not relevant)
+  [120/245] Scraping https://bionest.uohyd.ac.in/startup-india-seed-fund/ ... OK (7208 chars)
+  [111/245] Analysing ... OK (3521 chars)
+  [120/245] Analysing ... SKIP (not relevant)
+  [121/245] Scraping https://www.indiascienceandtechnology.gov.in/funding-opportunitie ... LEAD: Gut Microbiota and Probiotic Science Foundation (India) [T7] [score 45/100, Tier C]
+  [122/245] Scraping https://ramaiah-evolute.com/emerging-deep-tech-verticals-in-india ... OK (9603 chars)
+  [119/245] Analysing ... SKIP (no content)
+  [123/245] Scraping https://nasscom.in/deeptech/ ... LEAD: IIT Mandi Catalyst [T8] [score 26/100, Tier C]
+  [124/245] Scraping https://www.f6s.com/companies/deep-tech/india/co ... OK (3521 chars)
+  [122/245] Analysing ... OK (895 chars)
+  [124/245] Analysing ... SKIP (not relevant)
+  [125/245] Scraping https://idtalliance.org/ ... LEAD: Ramaiah Evolute [T8] [score 30/100, Tier C]
+  [126/245] Scraping https://www.impriindia.com/insights/india-deep-tech-funds/ ... OK (3521 chars)
+  [126/245] Analysing ... OK (24182 chars)
+  [125/245] Analysing ... OK (3521 chars)
+  [123/245] Analysing ... SKIP (not relevant)
+  [127/245] Scraping https://builtin.com/articles/biotech-companies-in-ahmedabad ... SKIP (not relevant)
+  [128/245] Scraping https://niperahm.ac.in/biopharma-incubation-center-bic/ ... SKIP (not relevant)
+  [129/245] Scraping https://www.zeonbiotech.com/ ... OK (2721 chars)
+  [127/245] Analysing ... OK (3521 chars)
+  [129/245] Analysing ... SKIP (not relevant)
+  [130/245] Scraping https://biopharmguy.com/links/career-by-name-india.php ... OK (3521 chars)
+  [128/245] Analysing ... OK (3521 chars)
+  [130/245] Analysing ... LEAD: Zeon Biotech [T4] [score 41/100, Tier C]
+  [131/245] Scraping https://www.investindia.gov.in/team-india-blogs/top-five-biotech- ... SKIP (not relevant)
+  [132/245] Scraping https://gbrc.gujarat.gov.in/ ... OK (1087 chars)
+  [131/245] Analysing ... LEAD: Biopharma Incubation Center (BIC) at NIPER Ahmedabad [T7] [score 43/100, Tier C]
+  [133/245] Scraping https://builtin.com/companies/location/as/india/gurgaon/type/biot ... SKIP (not relevant)
+  [134/245] Scraping https://builtindelhi.in/articles/biotech-companies-in-delhi ... OK (2721 chars)
+  [133/245] Analysing ... SKIP (not relevant)
+  [135/245] Scraping https://www.delveinsight.com/report-store/antibody-discovery-mark ... OK (3521 chars)
+  [134/245] Analysing ... SKIP (not relevant)
+  [136/245] Scraping https://www.marketresearchfuture.com/reports/india-antibody-drug- ... OK (19937 chars)
+  [132/245] Analysing ... OK (3521 chars)
+  [136/245] Analysing ... OK (3521 chars)
+  [135/245] Analysing ... SKIP (not relevant)
+  [137/245] Scraping https://www.vivabiotech.com/cro/antibodyproductionandcharacteriza ... LEAD: Gujarat Biotechnology Research Centre [T7] [score 67/100, Tier B]
+  [138/245] Scraping https://biotech-careers.org/business-area/antibodies ... SKIP (not relevant)
+  [139/245] Scraping https://shooliniuniversity.com/blog/biotech-startups-in-india-gro ... OK (3521 chars)
+  [137/245] Analysing ... OK (350 chars)
+  [138/245] Analysing ... SKIP (not relevant)
+  [140/245] Scraping https://pmc.ncbi.nlm.nih.gov/articles/PMC11222908/ ... LEAD: Viva Biotech [T4] [score 61/100, Tier B]
+  [141/245] Scraping https://greyb.com/blog/ai-drug-discovery-startups/ ... OK (3521 chars)
+  [140/245] Analysing ... OK (3521 chars)
+  [139/245] Analysing ... SKIP (not relevant)
+  [142/245] Scraping https://www.medvolt.ai/ ... SKIP (not relevant)
+  [143/245] Scraping https://www.ycombinator.com/companies/industry/drug-discovery-and ... OK (3521 chars)
+  [141/245] Analysing ... OK (3521 chars)
+  [142/245] Analysing ... OK (3521 chars)
+  [143/245] Analysing ... SKIP (not relevant)
+  [144/245] Scraping https://qubit.capital/blog/early-stage-funding-paths-agritech-foo ... OK (3521 chars)
+  [144/245] Analysing ... SKIP (not relevant)
+  [145/245] Scraping https://villgro.org/programs/startup-india-seed-fund-scheme/ ... LEAD: Medvolt [T3] [score 59/100, Tier B]
+  [146/245] Scraping https://startupmanipur.in/greenbiotech/ ... SKIP (not relevant)
+  [147/245] Scraping https://indextb.com/files/2024/6/da2b2278-4c37-423c-a0d3-9df44fa6 ... OK (3521 chars)
+  [145/245] Analysing ... OK (3521 chars)
+  [146/245] Analysing ... SKIP (not relevant)
+  [148/245] Scraping https://apbb.fftc.org.tw/article/306 ... LEAD: Green Biotech EcoSolutions Private Limited [T5] [score 37/100, Tier C]
+  [149/245] Scraping https://investuttarakhand.uk.gov.in/themes/backend/investible/IP% ... OK (932 chars)
+  [147/245] Analysing ... OK (3521 chars)
+  [148/245] Analysing ... SKIP (not relevant)
+  [150/245] Scraping https://www.niir.org/blog/how-to-start-biofertilizer-manufacturin ... SKIP (not relevant)
+  [151/245] Scraping https://www.6wresearch.com/market-takeaways-view/top-10-biopestic ... OK (3521 chars)
+  [150/245] Analysing ... OK (3521 chars)
+  [151/245] Analysing ... SKIP (not relevant)
+  [152/245] Scraping https://link.springer.com/article/10.1007/s43621-025-01473-6 ... SKIP (not relevant)
+  [153/245] Scraping https://pmc.ncbi.nlm.nih.gov/articles/PMC11743411/ ... OK (3521 chars)
+  [153/245] Analysing ... SKIP (no content)
+  [154/245] Scraping https://www.rural21.com/english/dossier/detail/article/indias-bio ... OK (2893 chars)
+  [152/245] Analysing ... SKIP (not relevant)
+  [155/245] Scraping https://dst.gov.in/rapid-diagnostic-kit-being-developed-pune-base ... OK (3521 chars)
+  [154/245] Analysing ... SKIP (not relevant)
+  [156/245] Scraping https://pmc.ncbi.nlm.nih.gov/articles/PMC3669049/ ... OK (3521 chars)
+  [156/245] Analysing ... SKIP (not relevant)
+  [157/245] Scraping https://www.researchandmarkets.com/report/india-rapid-test-market ... SKIP (not relevant)
+  [158/245] Scraping https://www.admi-india.org/ ... OK (3521 chars)
+  [157/245] Analysing ... SKIP (not relevant)
+  [159/245] Scraping https://biotech-careers.org/business-area/point-care-diagnostics ... OK (3521 chars)
+  [155/245] Analysing ... OK (7447 chars)
+  [158/245] Analysing ... OK (207 chars)
+  [159/245] Analysing ... LEAD: FastSense Diagnostics [T2] [score 64/100, Tier B]
+  [160/245] Scraping https://diagnostics.roche.com/global/en/products/product-category ... SKIP (not relevant)
+  [161/245] Scraping https://fundtq.com/medical-device-startup-funding/?srsltid=AfmBOo ... LEAD: Association of Diagnostics Manufacturers of India (ADMI) [T7] [score 35/100, Tier C]
+  [162/245] Scraping https://pharmadocx.com/14-tips-for-starting-a-medical-device-star ... OK (3521 chars)
+  [160/245] Analysing ... OK (3521 chars)
+  [162/245] Analysing ... SKIP (not relevant)
+  [163/245] Scraping https://apacmed.org/wp-content/uploads/2025/06/Innovation-Paper-v ... OK (3521 chars)
+  [161/245] Analysing ... SKIP (no content)
+  [164/245] Scraping https://www.f6s.com/companies/medical-equipment/india/co ... LEAD: Pharmadocx Consultants [T4] [score 37/100, Tier C]
+  [165/245] Scraping https://medicaldeviceregistration.com/mdr-startup-india/ ... SKIP (not relevant)
+  [166/245] Scraping https://www.dpiit.gov.in/static/uploads/2025/07/94392e6ddfc5a2539 ... OK (901 chars)
+  [164/245] Analysing ... SKIP (not relevant)
+  [167/245] Scraping https://omcmedical.com/service/medical-device-are-you-a-startup ... OK (429 chars)
+  [166/245] Analysing ... OK (3521 chars)
+  [165/245] Analysing ... OK (3521 chars)
+  [167/245] Analysing ... SKIP (not relevant)
+  [168/245] Scraping https://pmc.ncbi.nlm.nih.gov/articles/PMC9740494/ ... SKIP (not relevant)
+  [169/245] Scraping https://community.nasscom.in/communities/healthtech-and-life-scie ... OK (3521 chars)
+  [168/245] Analysing ... LEAD: OMC Medical Limited [T4] [score 34/100, Tier C]
+  [170/245] Scraping https://www.sciencedirect.com/science/article/pii/S13865056230006 ... OK (3322 chars)
+  [170/245] Analysing ... SKIP (not relevant)
+  [171/245] Scraping https://pubmed.ncbi.nlm.nih.gov/36963322/ ... SKIP (not relevant)
+  [172/245] Scraping https://medyseva.com/ ... OK (1925 chars)
+  [171/245] Analysing ... SKIP (not relevant)
+  [173/245] Scraping https://www.t-hub.co/healthcare ... OK (3521 chars)
+  [169/245] Analysing ... SKIP (not relevant)
+  [174/245] Scraping https://www.f6s.com/companies/nutraceuticals/india/co ... OK (3521 chars)
+  [173/245] Analysing ... OK (901 chars)
+  [174/245] Analysing ... SKIP (not relevant)
+  [175/245] Scraping https://www.bioxent.com/?srsltid=AfmBOooWqV_8KuU0wiPJusxK0KVehhAE ... LEAD: AIC T-Hub Foundation [T8] [score 26/100, Tier C]
+  [176/245] Scraping https://food.greyb.com/blog/nutraceutical-companies-and-startups/ ... OK (3521 chars)
+  [175/245] Analysing ... OK (8733 chars)
+  [172/245] Analysing ... LEAD: Bioxent [T4] [score 39/100, Tier C]
+  [177/245] Scraping https://biobiz.in/s/opp/bio-based-nutraceuticals-indian-market-sc ... LEAD: Medyseva [T3] [score 35/100, Tier C]
+  [178/245] Scraping https://aydis.in/20-best-nutraceutical-companies-in-india/ ... OK (19881 chars)
+  [176/245] Analysing ... SKIP (not relevant)
+  [179/245] Scraping https://www.expresspharma.in/kapiva-launches-rs-50-crore-innovati ... OK (3521 chars)
+  [178/245] Analysing ... OK (3521 chars)
+  [177/245] Analysing ... OK (3521 chars)
+  [179/245] Analysing ... LEAD: Aydis Labs Private Limited [T4] [score 47/100, Tier C]
+  [180/245] Scraping https://www.ipoplatform.com/startup-business-funding/transformati ... SKIP (not relevant)
+  [181/245] Scraping https://asic.ccras.org.in/ ... OK (3521 chars)
+  [180/245] Analysing ... LEAD: Kapiva [T6] [score 48/100, Tier C]
+  [182/245] Scraping https://innovation.kapiva.in/ ... OK (3521 chars)
+  [181/245] Analysing ... LEAD: Transformative Learning Solutions Private Limited (The Ayurveda Experience) [T6] [score 41/100, Tier C]
+  [183/245] Scraping https://www.newindianexpress.com/lifestyle/health/2026/Jan/21/ayu ... LEAD: Ayurvedic Sciences Incubation Center (ASIC), CCRAS-CARI Bengaluru [T7] [score 42/100, Tier C]
+  [184/245] Scraping https://www.tickertape.in/stocks/collections/biotech-stocks ... OK (3521 chars)
+  [182/245] Analysing ... OK (3521 chars)
+  [183/245] Analysing ... LEAD: Kapiva Innovation Fund [T6] [score 46/100, Tier C]
+  [185/245] Scraping https://www2.fundsforngos.org/innovation/c-camp-bioincubation-pro ... LEAD: Kapiva [T6] [score 62/100, Tier B]
+  [186/245] Scraping https://www.indiascienceandtechnology.gov.in/innovations/incubato ... OK (1737 chars)
+  [185/245] Analysing ... OK (3521 chars)
+  [184/245] Analysing ... SKIP (not relevant)
+  [187/245] Scraping https://www.t-hub.co/startups ... SKIP (not relevant)
+  [188/245] Scraping https://www.t-hub.co/ ... SKIP (no content)
+  [189/245] Scraping https://www.t-hub.co/programs ... OK (3521 chars)
+  [187/245] Analysing ... OK (3521 chars)
+  [188/245] Analysing ... SKIP (not relevant)
+  [190/245] Scraping https://invest.telangana.gov.in/t-hub/ ... OK (3521 chars)
+  [189/245] Analysing ... SKIP (not relevant)
+  [191/245] Scraping https://www.ynos.in/startups-supported-by-t-hub-hyderabad ... SKIP (not relevant)
+  [192/245] Scraping https://en.wikipedia.org/wiki/T%E2%80%93Hub ... OK (2589 chars)
+  [192/245] Analysing ... OK (3521 chars)
+  [191/245] Analysing ... SKIP (not relevant)
+  [193/245] Scraping https://aict-hub.co/ ... SKIP (not relevant)
+  [194/245] Scraping https://builtin.com/articles/biotech-companies-in-hyderabad ... OK (3521 chars)
+  [193/245] Analysing ... OK (2721 chars)
+  [194/245] Analysing ... SKIP (not relevant)
+  [195/245] Scraping https://en.wikipedia.org/wiki/Genome_Valley ... SKIP (not relevant)
+  [196/245] Scraping https://www.scribd.com/document/920891639/60-Biotech-Companies ... OK (2589 chars)
+  [195/245] Analysing ... OK (8664 chars)
+  [190/245] Analysing ... SKIP (not relevant)
+  [197/245] Scraping https://www.labiotech.eu/in-depth/genome-valley-india/ ... OK (3521 chars)
+  [196/245] Analysing ... SKIP (not relevant)
+  [198/245] Scraping https://www.scribd.com/document/335081296/List-of-Biotech-Compani ... SKIP (not relevant)
+  [199/245] Scraping https://www.bioinnovationcentre.com/en ... OK (3521 chars)
+  [197/245] Analysing ... OK (3521 chars)
+  [198/245] Analysing ... SKIP (not relevant)
+  [200/245] Scraping https://ableindia.in/aboutus ... SKIP (not relevant)
+  [201/245] Scraping https://www.indiascienceandtechnology.gov.in/funding-opportunitie ... SKIP (no content)
+  [202/245] Scraping https://www.failory.com/startups/india ... OK (3521 chars)
+  [202/245] Analysing ... OK (47270 chars)
+  [200/245] Analysing ... OK (3521 chars)
+  [199/245] Analysing ... SKIP (not relevant)
+  [203/245] Scraping https://www.smfgindiacredit.com/knowledge-center/startup-india-se ... OK (1645 chars)
+  [203/245] Analysing ... LEAD: Bangalore Bioinnovation Centre (BBC) [T8] [score 35/100, Tier C]
+  [204/245] Scraping https://www.ycombinator.com/companies/location/india/hiring ... LEAD: Association of Biotechnology Led Enterprises (ABLE) [T7] [score 37/100, Tier C]
+  [205/245] Scraping https://link.springer.com/chapter/10.1007/978-3-031-44123-3_9 ... SKIP (not relevant)
+  [206/245] Scraping https://www.ycombinator.com/companies/industry/diagnostics ... OK (3521 chars)
+  [204/245] Analysing ... OK (2893 chars)
+  [205/245] Analysing ... OK (3521 chars)
+  [206/245] Analysing ... SKIP (not relevant)
+  [207/245] Scraping https://ableindia.in/news/details/aarogyaai-innovations-from-indi ... SKIP (not relevant)
+  [208/245] Scraping https://www.towardshealthcare.com/news/swiss-ai-india-healthcare- ... SKIP (not relevant)
+  [209/245] Scraping https://pmc.ncbi.nlm.nih.gov/articles/PMC3570996/ ... OK (3521 chars)
+  [208/245] Analysing ... OK (3521 chars)
+  [209/245] Analysing ... SKIP (not relevant)
+  [210/245] Scraping https://www.startupcityindia.com/news/entrepreneurs/top-10-succes ... SKIP (not relevant)
+  [211/245] Scraping https://alejandrocremades.com/how-these-founders-went-from-colleg ... OK (3521 chars)
+  [210/245] Analysing ... OK (5088 chars)
+  [207/245] Analysing ... SKIP (not relevant)
+  [212/245] Scraping https://nidhi-prayas.org/ ... OK (3521 chars)
+  [211/245] Analysing ... LEAD: AarogyaAI Innovations Pvt. Ltd. [T2] [score 62/100, Tier B]
+  [213/245] Scraping https://www.guwahatibiotechpark.com/nidhiprayas/ ... SKIP (not relevant)
+  [214/245] Scraping https://nidhi.dst.gov.in/schemes-programmes/nidhiprayas/ ... OK (3521 chars)
+  [212/245] Analysing ... SKIP (not relevant)
+  [215/245] Scraping https://nidhi-prayas.org/innovators/ ... SKIP (no content)
+  [216/245] Scraping https://itic.iith.ac.in/downloads/Nidhi%20Prayas%20Policy.pdf ... OK (3521 chars)
+  [215/245] Analysing ... SKIP (not relevant)
+  [217/245] Scraping https://www.amritatbi.com/prayas.html ... OK (3521 chars)
+  [216/245] Analysing ... OK (3521 chars)
+  [214/245] Analysing ... SKIP (not relevant)
+  [218/245] Scraping https://msh.meity.gov.in/tide/incubatorslist ... SKIP (not relevant)
+  [219/245] Scraping https://www.sciencedirect.com/science/article/pii/S07430167260022 ... SKIP (no content)
+  [220/245] Scraping https://www.manage.gov.in/publications/discussion%20papers/MANAGE ... OK (3325 chars)
+  [219/245] Analysing ... OK (2718 chars)
+  [217/245] Analysing ... SKIP (not relevant)
+  [221/245] Scraping https://www.iid.org.in/blogs/future-of-agri-tech-startups-in-indi ... SKIP (not relevant)
+  [222/245] Scraping https://www.bennett.edu.in/media-center/blog/top-10-agri-startups ... OK (3521 chars)
+  [222/245] Analysing ... OK (3521 chars)
+  [221/245] Analysing ... SKIP (not relevant)
+  [223/245] Scraping https://psa.gov.in/CMS/web/sites/default/files/publication/agrite ... SKIP (not relevant)
+  [224/245] Scraping https://www.custommarketinsights.com/report/india-ai-in-medical-d ... OK (278 chars)
+  [220/245] Analysing ... SKIP (not relevant)
+  [225/245] Scraping https://www.grandviewresearch.com/industry-analysis/india-molecul ... OK (1075 chars)
+  [225/245] Analysing ... SKIP (not relevant)
+  [226/245] Scraping https://www.researchandmarkets.com/report/india-rapid-test-market ... OK (3521 chars)
+  [224/245] Analysing ... SKIP (not relevant)
+  [227/245] Scraping https://alpinebiomedicals.com/demand-is-rising-for-diagnostic-kit ... OK (3521 chars)
+  [226/245] Analysing ... OK (233 chars)
+  [227/245] Analysing ... SKIP (not relevant)
+  [228/245] Scraping https://www.camphorsolutions.com/top-10-health-tech-startups-in-i ... SKIP (not relevant)
+  [229/245] Scraping https://cutshort.io/companies/healthcare ... OK (3521 chars)
+  [228/245] Analysing ... SKIP (not relevant)
+  [230/245] Scraping https://builtin.com/articles/healthcare-technology-companies ... OK (3521 chars)
+  [223/245] Analysing ... OK (2721 chars)
+  [230/245] Analysing ... SKIP (not relevant)
+  [231/245] Scraping https://balrakshabharat.org/blog/others/10-inspiring-self-made-wo ... SKIP (not relevant)
+  [232/245] Scraping https://aim.gov.in/CTB-75-womenpreneurs-of-India.pdf ... OK (3521 chars)
+  [229/245] Analysing ... SKIP (not relevant)
+  [233/245] Scraping https://www.indiascienceandtechnology.gov.in/programme-schemes/wo ... OK (3521 chars)
+  [231/245] Analysing ... SKIP (no content)
+  [234/245] Scraping https://iitstartups.org/ ... SKIP (not relevant)
+  [235/245] Scraping https://iitianvibes.com/blog/iit-startup-founders-campus-to-compa ... OK (239 chars)
+  [232/245] Analysing ... OK (3521 chars)
+  [235/245] Analysing ... SKIP (not relevant)
+  [236/245] Scraping https://www.iitbombay.org/page/startup-101-panelists ... SKIP (not relevant)
+  [237/245] Scraping https://popvax.com/ ... OK (2793 chars)
+  [237/245] Analysing ... OK (8105 chars)
+  [234/245] Analysing ... OK (3521 chars)
+  [236/245] Analysing ... SKIP (not relevant)
+  [238/245] Scraping https://techinvention.biz/ ... SKIP (not relevant)
+  [239/245] Scraping https://en.wikipedia.org/wiki/Krishna_Ella ... OK (2589 chars)
+  [239/245] Analysing ... LEAD: PopVax Private Limited [T1] [score 84/100, Tier A]
+  [240/245] Scraping https://protomed.fr/how-to-launch-a-medical-device-startup-in-202 ... OK (3521 chars)
+  [238/245] Analysing ... SKIP (not relevant)
+  [241/245] Scraping https://omcmedical.com/blog/establish-a-medical-device-startup-co ... LEAD: TechInvention Lifecare [T4] [score 81/100, Tier A]
+  [242/245] Scraping https://fundtq.com/medical-device-startup-funding/?srsltid=AfmBOo ... OK (3521 chars)
+  [241/245] Analysing ... LEAD: OMC Medical Limited [T4] [score 42/100, Tier C]
+  [243/245] Scraping https://www.qualio.com/blog/medical-device-startups ... OK (3521 chars)
+  [242/245] Analysing ... SKIP (not relevant)
+  [244/245] Scraping https://arrotek.com/startups/ ... OK (3289 chars)
+  [243/245] Analysing ... SKIP (not relevant)
+  [245/245] Scraping https://english.rvo.nl/sites/default/files/2025-12/Technology%20a ... OK (3521 chars)
+  [244/245] Analysing ... OK (3521 chars)
+  [240/245] Analysing ... OK (3521 chars)
+  [245/245] Analysing ... LEAD: Protomed [T4] [score 47/100, Tier C]
+LEAD: Arrotek [T4] [score 54/100, Tier B]
+SKIP (not relevant)
+[Master list] Dropped 6 more leads matching a company already on file (name/email match)
+[Employee filter] Dropped 1 leads above 200 employees
+
+Enriching 13 Tier A/B leads via Apollo + Prospeo + PDL + LinkedIn-index+SMTP (free)...
+
+  [verify_email] Outbound port 25 appears blocked on this network — skipping SMTP verification for this run.
+  PopVax Private Limited → Syed Bukhari [unverified] [prospeo]
+  TechInvention Lifecare → Aziz Mandsaurwala [unverified] [prospeo]
+  GenepoweRx → Kalyan Uppaluri [unverified] [prospeo]
+  Centre for Advanced Genomics & Precision Medicine, AIIMS Jammu → Manbeena Chawla [unverified] [prospeo]
+  Gujarat Biotechnology Research Centre → Dr .Komal Sapara [unverified] [linkedin_search]
+  Uncoded Omics → Robin Naish [unverified] [prospeo]
+  AarogyaAI Innovations Pvt. Ltd. → Abel Orenge [unverified] [prospeo]
+  NanoBios Lab, IIT Bombay → Anjali Srivastava [unverified] [linkedin_search]
+  Medvolt → Ritvik Vipra [unverified] [prospeo]
+  Agri Biotech Foundation (ABF India) → Gopala Krishna [unverified] [prospeo]
+  Arrotek → Eamonn Stenson [unverified] [prospeo]
+  Point-of-Care Microfluidics Private Limited → Arunkumar Pitchaimani [unverified] [prospeo]
+  Protein Design Private Limited → Pradeep Kumar Venkataramu [unverified] [prospeo]
+
+Searching for timing signals on 4 leads with no news data...
+
+  Medvolt → Medvolt raised $250K in pre-seed funding in August 2024 and was recently featured in NASSCOM EMERGE 50 Compendium 2025, signaling active growth and increased visibility in the Indian startup ecosystem.
+  Arrotek → Arrotek expanded its global manufacturing footprint in 2024 with a new needle manufacturing facility in Costa Rica's Coyol Free Trade Zone.
+
+==================================================
+RUN SUMMARY
+==================================================
+URLs found          : 386
+After pre-filter    : 245
+Relevant leads      : 43
+After compliance    : 43 (0 suppressed)
+After deduplication : 34
+
+Tier A (75-100, priority) : 3
+Tier B (50-74, nurture)   : 10
+Tier C (<50, park/drop)   : 21
+
+Contacts found      : 14 / 34 leads
+Verified email rate : 21% (3 verified / 14 with contact)
+
+By campaign track:
+  T4: 8
+  T7: 7
+  T8: 6
+  T2: 4
+  T1: 3
+  T3: 2
+  T5: 2
+  T6: 2
+
+Dry tracks (0 Tier A/B leads) : T6, T8
+  → Consider broadening search queries or adjusting scoring for these tracks.
+CSV saved → scirio-leads.csv (177 leads)
+New leads this run  : 34
+Master sheet total  : 177 (was 143 before this run)
+
+Done. Open scirio-leads.csv in Google Sheets or Excel.
+
