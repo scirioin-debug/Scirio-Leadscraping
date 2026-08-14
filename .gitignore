@@ -3,3 +3,17 @@ node_modules/
 .claude/settings.local.json
 ~$*
 src/main.js
+src/search.js
+src/search_dubai.js
+src/search_overseas.js
+src/search_overseas_wave2.js
+src/scrape.js
+src/enrich.js
+src/enrich_contacts_only.js
+src/enrich_run.js
+src/guess_email.js
+src/verify_email.js
+src/main_dubai.js
+src/main_overseas.js
+src/config.js
+src/persona.js
